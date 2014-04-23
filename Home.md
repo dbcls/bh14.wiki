@@ -2,7 +2,7 @@ Welcome to the [BioHackathon 2014] (http://2014.biohackathon.org/) Wiki!
 
 ## Symposium slides
 
-* BioHackathon 2014 [[symposium slides]]
+* BioHackathon 2014 [[SymposiumSlides]]
 
 ## Preparing the Summary Publication
 
