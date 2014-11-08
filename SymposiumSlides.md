@@ -1,0 +1,47 @@
+## Symposium talks
+
+* Toshiaki Katayama (Database Center for Life Science, Japan)
+ * Introduction to the NBDC/DBCLS BioHackathon 2014
+* Masao Nagasaki (Tohoku Medical Megabank Organization, Japan)
+ * Introduction to the Tohoku Medical Megabank Organization
+* Soichi Ogishima (Tohoku Medical Megabank Organization, Japan)
+ * Integrated database and triplestore in prospective cohort study at the Tohoku Medical Megabank Project
+* Simon Jupp (European Bioinformatics Institute, UK)
+ * Embracing Semantic Web Technologies at the European Bioinformatics Institute
+* Sarala Wimalaratne (European Bioinformatics Institute, UK)
+ * Identifiers.org: new services to support the Semantic Web community
+* Leyla Jael Garcia Castro (European Bioinformatics Institute, UK)
+ * Introduction to BioJS
+* Hirokazu Chiba (National Institute for Basic Biology, Japan)
+ * Construction of ortholog database using the Semantic Web technology
+* Jesualdo Thomas Fernandez Breis (University of Murcia, Spain)
+ * Semantic integration of orthology resources: beyond the OGO experience
+* Jung-Jae Kim (Nanyang Technological University, Singapore)
+ * Text mining for ontology learning and matching
+* Thierry Lombardot (Swiss Institute of Bioinformatics, Switzerland)
+ * Rhea: a reactions database linking biology and chemistry
+* Yasset Perez-Riverol (European Bioinformatics Institute, UK)
+ * PRIDE and ProteomeXchange – Making proteomics data accessible and reusable
+* Evan Bolton (National Center for Biotechnology Information, US)
+ * PubChemRDF: Towards a semantic (web) description of PubChem
+* Robert Buels (Foundation Medicine, US)
+ * Challenges and Solutions for Data Integrity in Linked Data Systems
+
+## Lightning talks
+
+* Michel Dumontier
+ * Bio2RDF Release 3: A Larger Connected Network of Linked Data for the Life Sciences
+* Michel Dumontier
+ * Drug Phenotype Integration and Use in Drug Discovery Applications
+* Jean-Luc Perret
+ * Designing and running Scientific Investigations the Way of Semantic Web.
+* Naohisa Goto
+ * BioRuby - progress and TODOs
+* Yasumasa Shigemoto
+ * TBA
+* Takeshi Kawashima
+ * Developing linked open data for an emerging new scientific field, geogenomics
+* Robert Hoehndorf
+ * Integrating disease phenotypes with Aber-OWL
+* Eric Antezana
+ * Ontologies and Semantic Web technologies for knowledge discovery in Big Data
