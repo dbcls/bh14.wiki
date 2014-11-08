@@ -1,4 +1,4 @@
-On Wednesday, we will visit temples nearby and have a short boat trip for seafood BBQ on an island in Matsushima.
+On Wednesday (Nov 12th), we will visit temples nearby and have a short boat trip for seafood BBQ on an island in Matsushima.
 
 ## Schedule
 
