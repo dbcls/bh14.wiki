@@ -4,9 +4,18 @@ Welcome to the [BioHackathon 2014] (http://2014.biohackathon.org/) Wiki!
 
 Topics may cover the following domains, but are not limited to:
 
-* blah
-* blah
-* blah
+* Standardization of RDF data and development of tools/ontologies
+* Human genome/variation and medical information
+* Animal, plant and microbial genomes
+* Ortholog/phylogenomic databases
+* Proteomics, metabolomics, glycomics etc.
+* Text-mining and ontology mapping
+* Documentation and visualization of RDF model
+* URI transformation and mapping for interlinking resources
+* Quality assessment of SPARQL endpoints
+* Applications based on Linked Open Data
+* Natural language processing and QA system
+* Utilization of TogoStanza, TogoTable etc.
 
 ## Symposium slides
 
@@ -18,7 +27,7 @@ Topics may cover the following domains, but are not limited to:
 
 ## Excursion
 
-* blah
+* [[ExcursionSchedule]]
 
 ## Tweets
 
