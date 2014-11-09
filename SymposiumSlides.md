@@ -37,13 +37,16 @@
  * Ontologies and Semantic Web technologies for knowledge discovery in Big Data
 * Robert Hoehndorf
  * Integrating disease phenotypes with Aber-OWL
-* Yasumasa Shigemoto
- * TBA
+* Evan Bolton
+ * How best to deal with provenance information?  The isolate and separate strategy!
+* Ryoji Takano & Yasumasa Shigemoto
+ * Introduction of RDF application in Tohoku Medical Megabank project
 * Naohisa Goto
  * BioRuby - progress and TODOs
 * Takeshi Kawashima
  * Developing linked open data for an emerging new scientific field, geogenomics
-* Evan Bolton
- * How best to deal with provenance information?  The isolate and separate strategy!
 * Joachim Baran
  * BioInterchange
+* Jing-Dong Kim
+  * LODQA & PubAnnotation
+
