@@ -43,5 +43,5 @@
  * Developing linked open data for an emerging new scientific field, geogenomics
 * Robert Hoehndorf
  * Integrating disease phenotypes with Aber-OWL
-* Eric Antezana
+* Erick Antezana
  * Ontologies and Semantic Web technologies for knowledge discovery in Big Data
