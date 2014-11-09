@@ -31,17 +31,19 @@
 
 * Michel Dumontier
  * Bio2RDF Release 3: A Larger Connected Network of Linked Data for the Life Sciences
-* Michel Dumontier
- * Drug Phenotype Integration and Use in Drug Discovery Applications
 * Jean-Luc Perret
  * Designing and running Scientific Investigations the Way of Semantic Web.
-* Naohisa Goto
- * BioRuby - progress and TODOs
-* Yasumasa Shigemoto
- * TBA
-* Takeshi Kawashima
- * Developing linked open data for an emerging new scientific field, geogenomics
-* Robert Hoehndorf
- * Integrating disease phenotypes with Aber-OWL
 * Erick Antezana
  * Ontologies and Semantic Web technologies for knowledge discovery in Big Data
+* Robert Hoehndorf
+ * Integrating disease phenotypes with Aber-OWL
+* Yasumasa Shigemoto
+ * TBA
+* Naohisa Goto
+ * BioRuby - progress and TODOs
+* Takeshi Kawashima
+ * Developing linked open data for an emerging new scientific field, geogenomics
+* Evan Bolton
+ * How best to deal with provenance information?  The isolate and separate strategy!
+* Joachim Baran
+ * BioInterchange
