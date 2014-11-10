@@ -25,3 +25,4 @@
 
 # Data availablibility
 * Coral Reef Temperature Anomaly Database (CoRTAD): ftp://ftp.nodc.noaa.gov/pub/data.nodc/cortad/
+* Coral Data of the world: ftp://ftp.ncdc.noaa.gov/pub/data/paleo/coral/
