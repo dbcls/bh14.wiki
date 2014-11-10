@@ -28,6 +28,8 @@ docm (1,119)
 snpedia (5,905)
 EMVClass (12,066)
 
+* H-InvDB: http://www.h-invitational.jp/ and converted to RDF: https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf
+
 # Clinical annotation of Variants
 
 ## Existing databases & tools
