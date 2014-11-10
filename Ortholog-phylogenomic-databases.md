@@ -124,3 +124,20 @@ OrthO version
 :Z1 a orth:Gene ;
     orth:organism :Z .
 ```
+
+* SPARQL
+```
+CONSTRUCT {
+    ?gene1 orth:ortholog ?gene2 .
+}
+WHERE {
+    ?node a orth:OrthologGroup ;
+          orth:member ?node1 ;
+          orth:member ?node2 .
+    ?node1 orth:member* ?gene1 .
+    ?node2 orth:member* ?gene2 .
+    ?gene1 a orth:Gene .
+    ?gene2 a orth:Gene .
+    FILTER (?node1 != ?node2)
+}
+```
