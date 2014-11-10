@@ -4,16 +4,16 @@ Welcome to the [BioHackathon 2014] (http://2014.biohackathon.org/) Wiki!
 
 BioHackathon 2014 action items http://tinyurl.com/bh14wg (Google Doc)
 
-* G1. Human genome/variation and medical information
-* G2. Animal, plant and microbial genomes 
-* G3. Ortholog/phylogenomic databases
-* G4. Omics (Proteomics, metabolomics, glycomics etc.)
-* G5. Standardization of RDF data and development of tools/ontologies
-* G6. Ontology development
-* G7. Text-mining / Literature Annotation
-* G8. Applications based on Linked Open Data
-* G9. Triple stores 
-* G10. Open Bio* libraries
+* G1. Human genome/variation and medical information (Soichi Ogishima, Karin Verspoor)
+* G2. Animal, plant and microbial genomes (Hiroshi Mori)
+* G3. Ortholog/phylogenomic databases (Hirokazu Chiba)
+* G4. Omics (Proteomics, metabolomics, glycomics etc.) (Yasset Perez-Riverol)
+* G5. Standardization of RDF data and development of tools/ontologies (Michel Dumontier)
+* G6. Ontology development (Mas Kotera)
+* G7. Text-mining / Literature Annotation (Jing-Dong Kim)
+* G8. Applications based on Linked Open Data (Toshiaki Katayama)
+* G9. Triple stores (Joachim Baran)
+* G10. Open Bio* libraries (Peter Cock, Naohisa Goto)
 
 ## Symposium slides
 
