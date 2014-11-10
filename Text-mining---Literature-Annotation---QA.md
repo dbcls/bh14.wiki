@@ -1,6 +1,6 @@
 # 1'st day plan
 
-## Goal
+## Task 1
 To enable SPARQL search over multiple layers of annotation to PubMed or PMC articles.
 
 ## Action plan
@@ -18,3 +18,14 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 * https://github.com/dbcls/bh14/wiki/Sample-searches-for-PubAnnotation
 
 ### 5. To test search (All)
+
+## Task 2 (Robert B.)
+
+To visualize text annotation in JBrowser (multiple tracks)
+
+## Task 3
+
+To test LODQA
+
+* Bio2RDF (Michel)
+* BioGateWay (Erick)
