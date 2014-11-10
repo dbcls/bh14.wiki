@@ -3,7 +3,7 @@
 ## Goal
 To enable SPARQL search over multiple layers of annotation.
 
-## Sub-tasks
+## Action plan
 ### 1. To upload corpora
 * CRAFT (Kevin)
 * GRO (JJ)
