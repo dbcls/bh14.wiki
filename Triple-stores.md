@@ -21,7 +21,7 @@ Raoul & Francesco
 
 Thierry & Yasunori
 
-*  QA of public SPARQL endpoints
+*  QA of public SPARQL endpoints - see [[Yummydata]]
 *  focus on up-time/interoperability/performance, application specific impact of life science data, scope (research vs. production)
 
 Robert & Toyofumi, Yasunori
