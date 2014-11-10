@@ -10,11 +10,11 @@ Topics may cover the following domains, but are not limited to:
 * [Ortholog/phylogenomic databases] (https://github.com/dbcls/bh14/wiki/Ortholog)
 * Proteomics, metabolomics, glycomics etc.
 * Text-mining and ontology mapping
+* Literature annotation and QA system
 * Documentation and visualization of RDF model
 * URI transformation and mapping for interlinking resources
 * Quality assessment of SPARQL endpoints
 * Applications based on Linked Open Data
-* Natural language processing and QA system
 * Utilization of TogoStanza, TogoTable etc.
 * Integration of (sometimes Ancient) Bio-molecular data and museum sample information
 
