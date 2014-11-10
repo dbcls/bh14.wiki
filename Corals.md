@@ -4,3 +4,7 @@
 
 * Reefbase: http://www.reefbase.org/main.aspx: per-country information about coral reefs (location and structure), coral reef fish, and threats to coral reefs
 * Coral Disease Database: http://coraldisease.org/diseases Manually curated database of coral diseases
+* Coral Reef Temperature Anomaly Database (CoRTAD): http://www.nodc.noaa.gov/sog/Cortad/ contains a collection of sea surface temperature (SST) and related thermal stress metrics
+* Coral Data of the world: http://www.ncdc.noaa.gov/data-access/paleoclimatology-data/datasets/coral-sclerosponge stable isotope and trace metal analyses from corals located around the globe
+* ReefLink Database: http://www.epa.gov/ged/coralreef/ a whole-system model of interactions between human society and coral reefs
+* Coral Trait Database: http://coraltraits.org/ compilation of scleractinian coral life history trait, phylogenetic and biogeographic data
