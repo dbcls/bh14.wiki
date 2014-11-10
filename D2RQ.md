@@ -36,4 +36,4 @@ Some portions of this page have been translated from [[the Japanese version|http
 
 ## Known bugs
 
-* Combined use of OPTIONAL and FILTER makes FILTER condition void. (You can add [[a patch to fix this|https://github.com/d2rq/d2rq/pull/203]].)
+* Combined use of OPTIONAL and FILTER makes FILTER condition void. (You can get [[a patch to fix this|https://github.com/d2rq/d2rq/pull/203]].)
