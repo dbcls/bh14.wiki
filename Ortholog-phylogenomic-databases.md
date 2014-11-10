@@ -32,8 +32,10 @@ orth:paralog owl:equivalentProperty sio:SIO_000630 . # "is paralogous to"
 orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 ```
 * related terms
- * obo:CDAO_0000077 # "geneDuplication"
- * obo:CDAO_0000121 # "speciation"
+```
+obo:CDAO_0000077 # "geneDuplication"
+obo:CDAO_0000121 # "speciation"
+```
 
 ## RDF representation of ortholog datasets ##
 
