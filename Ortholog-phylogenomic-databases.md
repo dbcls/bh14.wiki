@@ -44,6 +44,7 @@ obo:SO_0000853 # owl:Class "homologous_region"
 obo:SO_0000854 # owl:Class "paralogous_region"
 obo:SO_0000855 # owl:Class "orthologous_region"
 :C48811 # owl:Class "Orthologous"
+:C28709 # owl:Class "Homologous Gene"
 ```
 
 * Integration of OGO into CDAO (preliminary work, please comment)
