@@ -23,6 +23,10 @@
   * Mainly focusing on chemical ecology, e.g., insect-plant chemical interactions
     * InsectInDB: Insect Interaction Database http://insect-plant.org/insectindb/ediblePlant/
     * Will be published soon.
+  * Proposed data structures
+    * [Species A] [predicate] [Species B].
+    * [Species A] [predicate] [Species B], mediated by [Chemical substance C].
+    * [Chemical substance C] [predicate] [Species B].    
   * The issues: extending to wider range of interactions
     * Literature collection and survey
 
