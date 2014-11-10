@@ -54,3 +54,5 @@ SELECT DISTINCT `T1_TITLES`.`TITLE`, `T2_PMID_PDATE`.`PDATE`, `T1_TITLES`.`PMID`
   FROM `PMID_PDATE` AS `T2_PMID_PDATE`, `TITLES` AS `T1_TITLES`
   WHERE `T1_TITLES`.`PMID` = `T2_PMID_PDATE`.`PMID`
 ```
+
+This applies to BINDINGS statements as well, those are not reflected in the SQL query.  If support for VALUES is added, those would also need to be reflected in the SQL.
