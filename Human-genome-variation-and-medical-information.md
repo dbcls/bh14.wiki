@@ -12,14 +12,14 @@ Captures relationships between genes, transcripts, proteins, genomic regions
  * human genome annotations/modifications 
  * phenotype
    * phenotype - human phenotype ontology, mammalian phenotype ontology
-   * disease - ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term…
-   * see Monarch Initiative
+    * disease - ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term…
+    * see Monarch Initiative
  * exposure -- PhenX toolkit 
  * clinical test measurements (including MRI test) 
  * drug taking -- WHO ATC
  * lifestyle -- smoking, alcohol intake, food frequency, ...  
  * usecases
-  * hypertension due to pregnancy 
+   * hypertension due to pregnancy 
  * Relation with clinical models/archetypes used in Electronic Healthcare Records
 
 
