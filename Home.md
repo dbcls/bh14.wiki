@@ -18,6 +18,8 @@ Topics may cover the following domains, but are not limited to:
 * Utilization of TogoStanza, TogoTable etc.
 * Integration of (sometimes Ancient) Bio-molecular data and museum sample information
 
+* http://tinyurl.com/bh14wg
+
 ## Symposium slides
 
 * BioHackathon 2014 [[SymposiumSlides]]
