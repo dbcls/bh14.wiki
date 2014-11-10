@@ -1,6 +1,6 @@
 ### Overview
 
-[[D2RQ|http://d2rq.org]] = Surveying tools to RDFize data in RDB
+[[D2RQ|https://github.com/d2rq/d2rq]] = Surveying tools to RDFize data in RDB
 
 ## Merit
 * Doesn't need to setup a triple store first.
