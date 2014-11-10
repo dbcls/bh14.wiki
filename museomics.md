@@ -1,5 +1,8 @@
 Previous topics (in Japanese): https://sites.google.com/site/museumbioinfo/meetings/201410xx
 
+## progress
+# day1: listing related resource and ontology
+
 ## Topics
 ### integration of ancient biomolecular data and archeological records 
 
@@ -19,6 +22,7 @@ making a database from literature for missing resource (Takeru)
 * ancient genome(bioproject): http://www.ncbi.nlm.nih.gov/bioproject/18309
 * ancient DNA (genbank):http://www.ncbi.nlm.nih.gov/nuccore/NC_007596.2
 * taxonomy ID (extinct):  http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=63221
+* DNA / meta barcoding
 * lipid (Craig OE et al. Nature, 2013) http://www.nature.com/nature/journal/v496/n7445/full/nature12109.html
 * isotope  http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0020834
 
