@@ -13,7 +13,7 @@
 * Leyla Jael Garcia Castro (European Bioinformatics Institute, UK)
  * Introduction to BioJS
 * Hirokazu Chiba (National Institute for Basic Biology, Japan)
- * Construction of ortholog database using the Semantic Web technology
+ * [Construction of ortholog database using the Semantic Web technology] (http://mbgd.genome.ad.jp/sparql/docs/presentation10.pdf)
 * Jesualdo Thomas Fernandez Breis (University of Murcia, Spain)
  * [Semantic integration of orthology resources: beyond the OGO experience](http://www.slideshare.net/jesualdofernandez/bh14-ogo)
 * Jung-Jae Kim (Nanyang Technological University, Singapore)
