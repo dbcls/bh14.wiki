@@ -55,6 +55,7 @@ EMVClass (12,066)
   * lifestyle -- smoking, alcohol intake, food frequency, ...  
   * usecases
    * hypertension due to pregnancy(Considered disease specific data integration. Structuring knowledge about the disease is required firstly?)
-  * Relation with clinical models/archetypes used in Electronic Healthcare Records * Relation with clinical models/archetypes used in Electronic Healthcare Records
+  * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
+
 
 # Transcription start site representation (Riu & Shin & Yusuke)
