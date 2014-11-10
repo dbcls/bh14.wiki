@@ -38,3 +38,11 @@ Everybody is invited to edit this page and add comments on this page. By the end
 * consider use of URIs, blank nodes, or UUID
 
 * provide dereferenceable URIs
+
+#References#
+
+- **The RDF foundry: call for an initiative to build enhanced RDF resources for biological data integration** DOI: 10.1145/1988688.1988757 Conference: Proceedings of the International Conference on Web Intelligence, Mining and Semantics, WIMS 2011, Sogndal, Norway, May 25 - 27, 2011
+
+- **Best Practice Recipes for Publishing RDF Vocabularies** W3C Working Group Note 28 August 2008.
+
+- **Linked Data: Evolving the Web into a Global Data Space (1st edition)**. Synthesis Lectures on the Semantic Web: Theory and Technology, 1:1, 1-136. Morgan & Claypool.
