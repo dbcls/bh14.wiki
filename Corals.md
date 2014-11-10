@@ -18,3 +18,6 @@
 ### Terminologies, vocabularies, ontologies
 * Semantic Reef: http://eresearch.jcu.edu.au/projects/previous/semantic-reef seems to be mainly text description of an ontology (or an intended ontology); could not find link to OWL file
 * Coral Anatomy Ontology: https://raw.githubusercontent.com/cmungall/ctenophore-ontology/master/src/ontology/cteno-edit.owl
+
+### Misc
+* Course on coral genomics: http://cdhc.noaa.gov/education/coral_genomics.aspx
