@@ -16,5 +16,7 @@ Use this wiki to collect ideas for a 10 simple rules paper on publishing RDF.
 
 * add issue tracking 
 
+* publish the scheme of your data!
+
 
 
