@@ -1,4 +1,4 @@
-[[Ontology development]] (Mas Kotera)
+[[Ontology development]] (Mas Kotera) https://github.com/dbcls/bh14/wiki
  * Ontology Mapping / Extension (Jung-jae)
    * find overlaps between BioPortal/OBO ontologies (..., …, …, …, Erick [interested])
    * extend ontologies using ontology mapping/learning
