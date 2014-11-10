@@ -127,6 +127,9 @@ OrthO
 
 * SPARQL
 ```
+PREFIX orth: <http://purl.jp/bio/11/orth#>
+PREFIX ex: <http://example.org/>
+
 CONSTRUCT {
     ?gene1 orth:ortholog ?gene2 .
 }
