@@ -16,10 +16,7 @@ Having a series of example queries to navigate through the data will improve its
 
 * **Rule x: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
 
-* rule 1. Publish RDF
-* rule 2. See rule 1. 
-* rule 3. Show me da money
-* rule 4. ignore the first three rules until which time the RDF can be determined to be sound, being consistent and integrative with other existing RDF
+
 
 * Show example queries with documentation/explanation
 * Link to other datasets by using their URIs (and don't make your own!)
