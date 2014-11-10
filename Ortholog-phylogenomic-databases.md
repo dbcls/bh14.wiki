@@ -87,7 +87,7 @@ Integration of OGO into the extended CDAO
 
 Q: Which ones are orthologs of X1?
 
-A: Y1 and Z
+A: Y1 and Z (X2 and Y2 are not)
 
 ### Implementation ###
 OGO version
