@@ -1,6 +1,7 @@
 [Back to the Top page] (https://github.com/dbcls/bh14/wiki)
 
-[Quest for Orthologs] (http://questfororthologs.org)
+## Links ##
+* [Quest for Orthologs] (http://questfororthologs.org)
 
 ## Review and alignment of existing ontologies ##
 
@@ -11,4 +12,4 @@
 
 ## OrthoXML and RDF representation of orthology datasets ##
 
-[List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
+* [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
