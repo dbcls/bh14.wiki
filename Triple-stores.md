@@ -24,11 +24,11 @@ Thierry & Yasunori
 *  QA of public SPARQL endpoints
 *  focus on up-time/interoperability/performance, application specific impact of life science data, scope (research vs. production)
 
-Robert & Toyofun
+Robert & Toyofumi, Yasunori
 
 *  GMOD Chado (Robert)
 *  MEDLINE (Toyofun)
-*  D2R mapping (relational database to RDF mapping)
+*  D2R mapping (relational database to RDF mapping) (cf. [http://wiki.lifesciencedb.jp/mw/BH13.13/D2RQ] (in Japanese))
 *  JBrowse (Robert)
 
 Joachim
