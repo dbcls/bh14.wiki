@@ -14,8 +14,11 @@
      * Will be published as a paper soon (Dec 2014).
   * The issues 
     * header unification (piero: -> transformation:)
-    * rule of file separation (a file per class, a file per class-class relationship)
-    * Manual curation is a daunting task. We would like to visualize it for easier curation.
+    * Manual curation is a daunting task. We would like to do something.
+      * Visualize it for easier curation?
+      * rule of file separation
+        * A file per class
+        * A file per class-class relationship
     * Useful tools? Genes to the transformation terms? Any others?
 
 ## Inter-species interaction ontology - data survey and ontology design 
