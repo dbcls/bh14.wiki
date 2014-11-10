@@ -31,7 +31,7 @@
 * Michel Dumontier
  * Bio2RDF Release 3: A Larger Connected Network of Linked Data for the Life Sciences
 * Jean-Luc Perret
- * Designing and running Scientific Investigations the Way of Semantic Web.
+ * [Designing and running Scientific Investigations the Way of Semantic Web](http://www.slideshare.net/JeanLucPerret/biohackathon2014-lighttalkjlp).
 * Erick Antezana
  * Ontologies and Semantic Web technologies for knowledge discovery in Big Data
 * Robert Hoehndorf
