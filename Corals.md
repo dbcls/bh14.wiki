@@ -1,7 +1,7 @@
 # Corals
 
 ## Overview of resources
-
+### General
 * Reefbase: http://www.reefbase.org/main.aspx: per-country information about coral reefs (location and structure), coral reef fish, and threats to coral reefs
 * Coral Disease Database: http://coraldisease.org/diseases Manually curated database of coral diseases
 * Coral Reef Temperature Anomaly Database (CoRTAD): http://www.nodc.noaa.gov/sog/Cortad/ contains a collection of sea surface temperature (SST) and related thermal stress metrics
@@ -9,3 +9,8 @@
 * ReefLink Database: http://www.epa.gov/ged/coralreef/ a whole-system model of interactions between human society and coral reefs
 * Coral Trait Database: http://coraltraits.org/ compilation of scleractinian coral life history trait, phylogenetic and biogeographic data
 * Reef Record DB: http://globalreefrecord.org/home_scientific has videos of coral reefs, at multiple points in time so that changes become visible
+
+### Genetics
+* http://edwards.sdsu.edu/CoralDB/ bunch of sequence data from various coral species
+* http://sequoia.ucmerced.edu/SymBioSys/ EST database for corals
+* http://cnidarians.bu.edu/PocilloporaBase/cgi-bin/index.cgi Pocillopora transcriptomics
