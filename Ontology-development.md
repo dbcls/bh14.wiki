@@ -31,16 +31,17 @@
     * [Species A] [predicate] [Species B], mediated by [Chemical substance C].
     * [Chemical substance C] [predicate] [Species B]. 
   * Proposed predicates
-    * (Species A) eats (Species B)
-    * (Species A) is parasitic on (Species B)
-    * (Species A) lives in symbiosis with (Species B)
-      * (Species A) lives in symbiosis in the cell of (Species B)
-      * (Species A) lives in symbiosis in the gut of (Species B)
-    * (Species A) is often found on (Species B)
-    * (Species A) pollinates (Species B)
-    * (Species A) cultivates (Species B)
+    * (Species A) eats (Species B).
+    * (Species A) is parasitic on (Species B).
+    * (Species A) lives in symbiosis with (Species B).
+      * (Species A) lives in symbiosis in the cell of (Species B).
+      * (Species A) lives in symbiosis in the gut of (Species B).
+    * (Species A) is often found on (Species B).
+    * (Species A) pollinates (Species B).
+    * (Species A) cultivates (Species B).
+    * (Species A) competes with (Species B).
     * (Species A) kills the male of (Species B).
-    * (Species A) zombifies (Species B)
+    * (Species A) zombifies (Species B).
     * (Species A) synthesizes (Chemical substance C).
     * (Species A) degrades (Chemical substance C).
     * (Species A) secretes (Chemical substance C).
