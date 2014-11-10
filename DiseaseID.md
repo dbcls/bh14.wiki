@@ -6,7 +6,7 @@
  * However, it’s difficult to all of data convert RDF and maintain, because of license, version, platform.
  * To improve these situations, complete ICD-10 RDFization and mapping UMLS CUI.
 
-### ICD10 
+### ICD-10 
 * ICD-10 - International Statistical Classification of Diseases and Related Health Problems.
   * Developed by WHO.
   * ICD-10 is widely used in clinical and medical statistics and it’s useful in a structured way.
