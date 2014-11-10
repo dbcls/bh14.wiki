@@ -24,3 +24,4 @@
 * Course on coral genomics: http://cdhc.noaa.gov/education/coral_genomics.aspx
 
 # Data availablibility
+* Coral Reef Temperature Anomaly Database (CoRTAD): ftp://ftp.nodc.noaa.gov/pub/data.nodc/cortad/
