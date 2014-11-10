@@ -1,14 +1,44 @@
 # Disease ID
 ## BackGround
-
+* There are several kinds of ID are mapped to many nonclinical databases （e.g. SNOMED-CT, OMIM, Orphanet, MedDRA, MESH Term … ).
+ * Each database has each angle and own features, so it’s difficult to gather one terminology.
+ * Ideally, if one ID is mapped to single terminology, all of other related ID can be mapped. 
+ * However, it’s difficult to all of data convert RDF and maintain, because of license, version, platform.
+ * To improve these situations, complete ICD-10 RDFization and mapping UMLS CUI.
 
 ### ICD10 
- * Modify ICD10 RDF.
-   * Adding missing data from original data (based on WHO 2010ver. data.) and adding version.
-   * Mapping UMLS CUI.
-   * 
+* ICD-10 - International Statistical Classification of Diseases and Related Health Problems.
+  * Developed by WHO.
+  * ICD-10 is widely used in clinical and medical statistics and it’s useful in a structured way.
+  * It is made for cause of death, so some ID is not suitable for disorder (e.g. diarrhea and enteritis are same ID).
+  * ICD-11 will be published 2015.
+  * According to the prior information, ICD-11 will modify weak point of ICD-10 and herbal medicines will be added in it.
+  * ICD-10 will be used for a while, because ICD-9 is still used for a while, after ICD-10 published.
+  * Reference Links
+    * BioPortal -  http://purl.bioontology.org/ontology/ICD10CM
+    * ICD-10 online versions (2010.ver) —  http://apps.who.int/classifications/icd10/browse/2010/en
+    * [ICD-10 download area](http://bit.ly/1GHFJ7N)
+    * License — http://apps.who.int/classifications/apps/icd/ClassificationDownloadNR/license.htm
 
-#### UMLS CUI 
+### UMLS CUI
+* UMLS — Unified Medical Language System
+  * Developed by National Library of Medicine
+  * Editor in UMLS gathered several kinds of medical term and organized by editor in NLM.
+    * CUI is used for Concepts.
+    * LUI is used for standardized name and it also called term.
+    * SUI is a mapped ID for each disorder strings.
+    * AUI is called Atom and distinguish between disorder terminology.
+  * Reference Links
+    * UMLS Terminology Services — https://uts.nlm.nih.gov/home.html
+    * Using SNOMED CT with the UMLS (PDF) — http://mor.nlm.nih.gov/pubs/pres/20111014-IHTSDO-tutorial.pdf
+
+###Why ICD-10 to UMLS CUI?
+* To integrate clinical and non-clinical data more smoothly.
+  * e.g. Bio2RDF provides SIDER (Side Effect Resource) RDF and their ID is UMLS CUI.
+    * SIDER has a chemical compound information, you can integrate disease and chemical compounds more smoothly.
+* To classify and see non-clinical data from broader concept.
+  * ICD-10 has hierarchy, you can see the data from broader concept.
+  * e.g. How many data is related to Diseases of the digestive system?
 
 
 ### References
