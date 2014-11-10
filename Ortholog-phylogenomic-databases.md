@@ -2,7 +2,7 @@
 
 ## Links ##
 * [Quest for Orthologs] (http://questfororthologs.org)
-
+* [OrthoXML] (http://orthoxml.org/xml/Main.html)
 ## Review and alignment of existing ontologies ##
 
 * [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
