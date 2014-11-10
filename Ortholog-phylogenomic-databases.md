@@ -86,5 +86,5 @@ Integration of OGO into the extended CDAO
 ![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny2.png)
 
 Infer the pairwise evolutionary relations from the phylogenetic tree
-* Which ones are orthologs of X1?
- * Answer: Y1 and Z
+Q: Which ones are orthologs of X1?
+A: Y1 and Z
