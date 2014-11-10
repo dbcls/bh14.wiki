@@ -9,7 +9,7 @@
 * [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
 * [OGO](http://sele.inf.um.es/swit/ortho/OGO.owl)
 * [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
-* [Sequence Ontology (SO)]
+* [Sequence Ontology (SO)](http://bioportal.bioontology.org/ontologies/SO)
 * [SIO]
 * [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
 
