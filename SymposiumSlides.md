@@ -1,7 +1,7 @@
 ## Symposium talks
 
 * Toshiaki Katayama (Database Center for Life Science, Japan)
- * Introduction to the NBDC/DBCLS BioHackathon 2014
+ * [Introduction to the NBDC/DBCLS BioHackathon 2014](http://www.slideshare.net/ToshiakiKatayama/introduction-to-biohackathon-2014)
 * Masao Nagasaki (Tohoku Medical Megabank Organization, Japan)
  * Introduction to the Tohoku Medical Megabank Organization
 * Soichi Ogishima (Tohoku Medical Megabank Organization, Japan)
