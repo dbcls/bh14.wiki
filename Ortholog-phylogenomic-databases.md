@@ -8,7 +8,8 @@
 
 * [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
 * [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
-* [OGO](http://sele.inf.um.es/swit/ortho/OGO.owl)
+* [OGO](http://miuras.inf.um.es/~ogo/)
+ * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
 * [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
  * [orth.owl] (http://mbgd.genome.ad.jp/owl/orth.owl)
 * [SO](http://bioportal.bioontology.org/ontologies/SO)
