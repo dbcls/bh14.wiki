@@ -26,3 +26,5 @@ Lemma + term: find all sentences containing some form of "bind" followed by a Se
 
 Syntax + term: find all VPs dominating any term
 
+Syntax + term: find all VPs in which an argument of the verb is a term
+
