@@ -5,8 +5,8 @@ Broad categories of searches:
 
 Use cases:
 
-* Discover selectional restrictions on arguments of a predicate
-* Find examples of subcategorization frames
+* In order to create a lexical resource, discover selectional restrictions on arguments of a predicate
+* In order to write a grammar, find examples of subcategorization frames
 
 ## Single annotation layer searches
 
