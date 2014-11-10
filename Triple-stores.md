@@ -34,4 +34,4 @@ Joachim
 
 *  RDF-to-JSON-LD conversion
 *  NoSQL databases
-*  benchmarks
+*  benchmarking
