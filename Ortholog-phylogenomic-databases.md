@@ -83,3 +83,5 @@ Integration of OGO into the extended CDAO
 
 ## SPARQL and phylogenetic tree ##
 * Pairwise evolutionary relations from phylogenetic trees
+
+[hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny.pdf)
