@@ -26,6 +26,8 @@
 
 ## 2014-11-10 tentative goals
 
+https://www.evernote.com/shard/s1/sh/12a38794-e6ef-4395-a6e2-3c5d253d1fbb/a9c6bd0c4b7d6d7e8e1a2e60e9e91b31
+
 * SPARQL endpoint -> Metadata
  * sparql_builder.js (client module)
  * sparql_visualizer.js (client module)
