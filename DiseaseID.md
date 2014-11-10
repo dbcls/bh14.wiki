@@ -40,6 +40,25 @@
   * ICD-10 has hierarchy, you can see the data from broader concept.
   * e.g. How many data is related to Diseases of the digestive system?
 
+## Progress
+### 2014-11-10
+  * Although bioPortal has developed ICD-10 RDF data, some data seems old and some information seems missing.
+  * Added missing information based on ICD-10 Version:2010.
+  * Completed for four digits in ICD-10.
+  * This is an example (a bit fake for license, sorry).
+
+```
+<http://purl.bioontology.org/ontology/ICD10/B**.*>
+        a   owl:Class ; 
+        dcterms:hasVersion  "2010" ;
+        rdfs:subClassOf    <http://purl.bioontology.org/ontology/ICD10/B**> ;
+        bf:classification  "small" ; 
+        umls:cui    "C0**66**"  ; 
+        umls:hasSTY        <http://purl.bioontology.org/ontology/STY/T***> ;
+        umls:tui        "T047" ;
+        skos:notation       "B**.*" ;
+        skos:prefLabel       "...viral hepatitis..."@en .
+```
 
 ### References
 
