@@ -1,6 +1,6 @@
 ## 2014-11-10 initial ideas
 
-* [[Node.js app to query EBI RDF platform]] (Francesco, Raoul)
+* [Node.js-framework-to-query-the-EBI-RDF-platform] (Francesco, Raoul)
 * Utilization of TogoStanza (TogoGenome), TogoTable etc.
 * Extend TogoTable sample queries (EBI-RDF)
 * Develop TogoStanza ontology, M (Shuichi [interested])
