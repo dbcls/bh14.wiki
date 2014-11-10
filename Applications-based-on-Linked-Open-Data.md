@@ -24,7 +24,7 @@
  * extraction from SPARQL endpoint
  * SPARQL builder
 
-## 2014-11-10 goals
+## 2014-11-10 tentative goals
 
 * SPARQL endpoint -> Metadata
  * sparql_builder.js (client module)
