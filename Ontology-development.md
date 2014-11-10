@@ -10,5 +10,6 @@
   * Chemical ecology, e.g., insect-plant chemical interactions
   * Insect-plant-microbe interactions etc.
 
-## Work on the FALDO paper (Peter) http://biorxiv.org/content/early/2014/02/02/002121 (preprint) and        
+## Work on the FALDO paper (Peter) 
+  * http://biorxiv.org/content/early/2014/02/02/002121 (preprint) 
   * https://github.com/JervenBolleman/FALDO-paper (LaTex source)
