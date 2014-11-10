@@ -19,6 +19,7 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * Ensembl identifier types (Simon)
   * Linkset extraction (Leyla)
   * PDB2UniProt (Akira)
+    * The goal is to make residue-by-residue correspondence between PDB and UniProt entries.
     * Studied PDBe's SIFTS (http://www.ebi.ac.uk/pdbe/docs/sifts/).
     * Experimental addition of pdbx_poly_seq_scheme category to wwPDB/RDF.
     * Studied FALDO and how to combine SIFTS and wwPDB/RDF using FALDO.
