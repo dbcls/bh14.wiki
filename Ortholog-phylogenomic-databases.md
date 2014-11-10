@@ -24,6 +24,11 @@ orth:Protein owl:equivalentClass ogo:Protein .
 
 orth:member owl:equivalentProperty ogo:hasHomologous .
 orth:organism owl:equivalentProperty ogo:fromSpecies .
+
+orth:ortholog owl:equivalentProperty sio:SIO_000558 .
+orth:ortholog owl:equivalentProperty sio:SIO_000558 . # "is orthologous to"@en
+orth:paralog owl:equivalentProperty sio:SIO_000630 . # "is paralogous to"@en
+
 ```
 
 ## RDF representation of ortholog datasets ##
