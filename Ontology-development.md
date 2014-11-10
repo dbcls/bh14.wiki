@@ -29,6 +29,7 @@
   * Proposed data structures
     * [Species A] [predicate] [Species B].
     * [Species A] [predicate] [Species B], mediated by [Chemical substance C].
+    * [Species A] [predicate] [Chemical substance C].
     * [Chemical substance C] [predicate] [Species B]. 
   * Proposed predicates
     * (Species A) eats (Species B).
