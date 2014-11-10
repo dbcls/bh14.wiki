@@ -10,6 +10,7 @@
      * Where can I find the reactions ontology? I mean the file itself?
      * I am afraid only ttl files are available at this moment at the bottom of http://reactionontology.org/ 
      * And the SPARQL endpoint is at http://www.genome.jp/sparql/reactionontology
+     * Will be presented at the upcoming GIW conference in Tokyo http://www.jsbi.org/giw2014/list-of-accepted-papers/
   * Chemical transformations
   * Plant secondary metabolites
 
