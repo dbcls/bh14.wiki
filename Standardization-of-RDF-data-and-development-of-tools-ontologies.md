@@ -24,9 +24,13 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
     * Experimental addition of pdbx_poly_seq_scheme category to wwPDB/RDF.
     * Studied FALDO and how to combine SIFTS and wwPDB/RDF using FALDO.
  * Plans and Experiments (Tazro, Tore, Jean-Luc, Michel)
-  * Schema (Jean-Luc, Tore)
-  * Examples using Schema 
-  * Tools to generate user interfaces (FAIRPort)
+    * Review of relevant ontologies (ongoing)
+    * Discussed use of FAIRPort
+    * Agreed on working plan
+	* High level schema for study plan + study
+	* Example study plan
+	* Prototyping tool
+
  * RDFization of life science data
   * Glycoinfo - linking molecular structure (molecule + residue) (Issaku)
   * PubChem, ChEMBL, PDB, glycoinfo.org, Nikkakji-RDF
