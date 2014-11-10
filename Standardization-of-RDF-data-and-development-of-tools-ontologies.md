@@ -21,6 +21,7 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * PDB2UniProt (Akira)
     * The goal is to provide residue-by-residue correspondence between PDB and UniProt entries in RDF.
     * Studied PDBe's SIFTS (http://www.ebi.ac.uk/pdbe/docs/sifts/).
+      * Found out SIFTS (XML) is written in such a way that we CANNOT take advantage of XML! Wrote e-mail to Sameer@PDBe.
     * Experimental addition of pdbx_poly_seq_scheme category to wwPDB/RDF.
     * Studied FALDO and how to combine SIFTS and wwPDB/RDF using FALDO.
  * Plans and Experiments (Tazro, Tore, Jean-Luc, Michel)
