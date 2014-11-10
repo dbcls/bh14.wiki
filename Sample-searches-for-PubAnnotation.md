@@ -22,3 +22,7 @@ Term: find all sentences containing a Sequence Ontology annotation
 
 Word + term: find all sentences containing "binds" followed by a Sequence Ontology annotation
 
+Lemma + term: find all sentences containing some form of "bind" followed by a Sequence Ontology annotation
+
+Syntax + term: find all VPs dominating any term
+
