@@ -33,7 +33,7 @@
  * sparql_visualizer.js (client module)
 
 * RDF minder (Bio [GapMinder](http://www.gapminder.org))
- * EBI BioSample
+ * [EBI BioSample](https://github.com/dbcls/bh14/wiki/EBI-BioSamples-Visualisation-with-d3sparql.js)
  * SIB UniProt
   * SPARQL query
   * visualization
