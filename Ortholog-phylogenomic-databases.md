@@ -11,7 +11,7 @@
 * [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
 * [Sequence Ontology (SO)]
 * [SIO]
-* [National Cancer Institute Thesaurus (NCIT)]
+* [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
 
 ## OrthoXML and RDF representation of orthology datasets ##
 
