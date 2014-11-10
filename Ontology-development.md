@@ -11,8 +11,9 @@
      * I am afraid only ttl files are available at this moment at the bottom of http://reactionontology.org/ 
      * And the SPARQL endpoint is at http://www.genome.jp/sparql/reactionontology
      * Will be presented at the upcoming GIW conference in Tokyo http://www.jsbi.org/giw2014/list-of-accepted-papers/
-  * Chemical transformations
-  * Plant secondary metabolites
+  * The issues 
+    * header unification (piero: -> transformation:)
+    * rule of file separation (a file per class, a file per class-class relationship)
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
