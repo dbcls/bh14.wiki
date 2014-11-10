@@ -6,5 +6,7 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * Testing with Ruby 1.8.7, 1.9.3, 2.0.0, 2.1, trunk (2.2)
   * BioRuby objects from/to RDF conversion
 * Biopython
-  * KEGG REST API https://github.com/biopython/biopython/pull/152
-  * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
+  * Cope with UniProt format changes https://github.com/biopython/biopython/issues/369
+  * CodonAlign updates https://github.com/biopython/biopython/pull/417
+  * _TODO_ - KEGG REST API https://github.com/biopython/biopython/pull/152
+  * _TODO_ - FALDO RDF from locations https://github.com/biopython/biopython/pull/346
