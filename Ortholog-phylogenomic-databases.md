@@ -90,6 +90,7 @@ Q: Which ones are orthologs of X1?
 A: Y1 and Z
 
 ### Implementation ###
+OGO version
 
 ### Inference of pairwise relations from the phylogeny ###
 ```
