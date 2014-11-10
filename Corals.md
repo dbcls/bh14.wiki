@@ -10,10 +10,11 @@
 * Coral Trait Database: http://coraltraits.org/ compilation of scleractinian coral life history trait, phylogenetic and biogeographic data
 * Reef Record DB: http://globalreefrecord.org/home_scientific has videos of coral reefs, at multiple points in time so that changes become visible
 
-### Genetics
+### Molecular data
 * http://edwards.sdsu.edu/CoralDB/ bunch of sequence data from various coral species
 * http://sequoia.ucmerced.edu/SymBioSys/ EST database for corals
 * http://cnidarians.bu.edu/PocilloporaBase/cgi-bin/index.cgi Pocillopora transcriptomics
+* http://bioserv7.bioinfo.pbf.hr/Zoophyte/registration/login.jsp Coral Proteomics
 
 ### Terminologies, vocabularies, ontologies
 * Semantic Reef: http://eresearch.jcu.edu.au/projects/previous/semantic-reef seems to be mainly text description of an ontology (or an intended ontology); could not find link to OWL file
