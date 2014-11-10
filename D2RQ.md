@@ -6,6 +6,7 @@
 ## Merit
 * Doesn't need to setup a triple store first.
 * Can use reliable and high-performance RDBMSes such as Oracle.
+* Supports Oracle, MySQL, PostgreSQL, SQL Server, HSQLDB, Interbase/Firebird
 
 ## Related tools
 
