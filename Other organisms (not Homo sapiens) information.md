@@ -1,5 +1,5 @@
 ## G2-1. BioSample Metadata
-Metadata accompanying to the DNA sequences (metagenome, host conditions for pathogen, etc.) in the DDBJ/EBI/NCBI BioSample DB.
+Metadata accompanying to the DNA sequences (genome, metagenome, host conditions for pathogens, etc.) in the DDBJ/EBI/NCBI BioSample DB.
 
 **TODO:** Create a Venn diagram representing the sample overlap ratio among DDBJ/EBI/NCBI BioSample DB.
 
@@ -10,12 +10,12 @@ Metadata accompanying to the rock samples, isotope analyses, etc.
 **TODO:** Listing example metadata category to describe the samples/analyses.
 
 ## G2-3. Artifacts Metadata (Archeological)
-specimens excavated from ruins, tombs, etc.
+Example: Specimens excavated from ruins, tombs, etc.
 
 **TODO:** Listing example metadata category to describe them.
 
 ## G2-4. Morphological Data
-invertebrate, coral (morphology will change depend the environment), etc.
+Example: Invertebrate, coral (morphology will change depend the environment), etc.
 
 **TODO:** Listing terms describing the morphology/anatomy.
 
