@@ -30,3 +30,6 @@ Everybody is invited to edit this page and add comments on this page. By the end
 
 * use persistent URIs
 
+* consider use of URIs, blank nodes, or UUID
+
+* provide dereferenceable URIs
