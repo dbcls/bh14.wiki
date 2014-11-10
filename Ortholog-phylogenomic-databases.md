@@ -141,3 +141,15 @@ WHERE {
     FILTER (?node1 != ?node2)
 }
 ```
+
+* Result
+```
+@prefix orth: <http://purl.jp/bio/11/orth#> .
+@prefix ex: <http://example.org/> .
+
+ex:X1 orth:ortholog ex:Y1, ex:Z1 .
+ex:X2 orth:ortholog ex:Y2, ex:Z1 .
+ex:Y1 orth:ortholog ex:X1, ex:Z1 .
+ex:Y2 orth:ortholog ex:X2, ex:Z1 .
+ex:Z1 orth:ortholog ex:X1, ex:X2, ex:Y1, ex:Y2 .
+```
