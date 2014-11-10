@@ -18,5 +18,5 @@
 * [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
 * Conversion from OrthoXML to RDF
 
-## SPARQL and phylogenetic trees ##
+## SPARQL and phylogenetic tree ##
 Construct pairwise evolutionary relations from phylogenetic tree
