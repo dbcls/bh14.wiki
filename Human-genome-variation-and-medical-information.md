@@ -5,6 +5,8 @@ Captures relationships between genes, transcripts, proteins, genomic regions
 
 * InSiGHT LOVD databases: [http://insight-group.org/variants/database/](http://insight-group.org/variants/database/)
 
+* AnnoVar variant annotation tool: [http://www.openbioinformatics.org/annovar/](http://www.openbioinformatics.org/annovar/)
+
 * Standardization of RDF of human genome/variation and related resouces
  * human genome/variation (cont. from RDF summit)<br>
   -> Current Ensembl schema<br>
