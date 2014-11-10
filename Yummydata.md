@@ -12,3 +12,7 @@ See https://github.com/dbcls/bh13/wiki/Yummydata
 - sparqles @ okfn
 - xxx
 
+# Webpage and source code
+* [Git](https://github.com/sgtp/yummydata)
+* ??? re-use www.yummy-code.org or create www.yummydata.org?
+
