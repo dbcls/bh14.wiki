@@ -12,5 +12,5 @@ construction of internal/public database for paleogenomics analyses
 
 connecting sample information (meta data) to molecular databases (SRA, Genbank, PRIDE, etc.)
 
-making databases from literature 
+making a database from literature for missing resource
 * isotope analyses for dating, migration history, and diet.
