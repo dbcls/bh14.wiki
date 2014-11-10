@@ -19,4 +19,11 @@ Some portions of this page have been translated from [[the Japanese version|http
 
 ## Install & Deploy
 
-* See [[here|https://github.com/d2rq/d2rq]]
+* See [[here|https://github.com/d2rq/d2rq]].
+
+## Mapping file generation
+
+* D2RQ has a tool to generate a mapping file automatically called [[generate-mapping|http://d2rq.org/generate-mapping]].
+* An example in the case of MySQL
+
+` ./generate-mapping -o mapping.ttl -u user1 -p pass jdbc:mysql://mysql.server.jp:3306/MEDLINE `
