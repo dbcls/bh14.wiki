@@ -10,7 +10,8 @@ construction of internal/public database for paleogenomics analyses
 * connecting sample information (meta data) to molecular databases (SRA, Genbank, PRIDE, etc.)
 
 making a database from literature for missing resource (Takeru)
-* isotope for dating, migration history, and diet. an example paper: http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0020834
+* isotope for dating, migration history, and diet. 
+  -> an example paper:   http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0020834
 * lipid (low priority)
 
 ### ontology of archeology
