@@ -7,8 +7,7 @@
 ## Review and alignment of existing ontologies ##
 
 * [OGO](http://miuras.inf.um.es/~ogo/) -- [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
-* [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
- * [orth.owl] (http://mbgd.genome.ad.jp/owl/orth.owl)
+* [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/) -- [orth.owl] (http://mbgd.genome.ad.jp/owl/orth.owl)
 * [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
 * [SO](http://bioportal.bioontology.org/ontologies/SO)
 * [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
