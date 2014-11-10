@@ -34,6 +34,8 @@
     * (Species A) eats (Species B)
     * (Species A) is parasitic on (Species B)
     * (Species A) lives in symbiosis with (Species B)
+      * (Species A) lives in symbiosis in the cell of (Species B)
+      * (Species A) lives in symbiosis in the gut of (Species B)
     * (Species A) is often found on (Species B)
     * (Species A) pollinates (Species B)
     * (Species A) cultivates (Species B)
