@@ -8,6 +8,7 @@
 (Mas Kot)
 * PIERO reaction ontology - data curation and tool development 
 (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
+  * http://reactionontology.org/
   * Chemical transformations
   * Plant secondary metabolites
 * Inter-species interaction ontology - data survey and ontology design 
