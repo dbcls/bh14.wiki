@@ -35,6 +35,9 @@ orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 ```
 obo:CDAO_0000077 # "geneDuplication"
 obo:CDAO_0000121 # "speciation"
+obo:SO_0000857 # "homologous"
+obo:SO_0000858 # "orthologous"
+obo:SO_0000859 # "paralogous"
 ```
 
 ## RDF representation of ortholog datasets ##
