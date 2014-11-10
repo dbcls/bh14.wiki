@@ -39,3 +39,18 @@ Some portions of this page have been translated from [[the Japanese version|http
 
 * Combined use of OPTIONAL and FILTER makes FILTER condition void. (You can get [[a patch to fix this|https://github.com/d2rq/d2rq/pull/203]].)
 * FILTER conditions are not reflected on the corresponding SQL queries, and this makes the query process very inefficient (the SPARQL result is fine).
+
+Taking the following SPARQL query as an example,
+```
+SELECT DISTINCT ?s ?o WHERE {
+  ?s togows:ti ?o ;
+    colil:pdate ?d .
+FILTER(?d = "2014-01-02")
+}
+```
+D2RQ generates the following query, where no mention concerning the FILTER condition is there.
+```
+SELECT DISTINCT `T1_TITLES`.`TITLE`, `T2_PMID_PDATE`.`PDATE`, `T1_TITLES`.`PMID`
+  FROM `PMID_PDATE` AS `T2_PMID_PDATE`, `TITLES` AS `T1_TITLES`
+  WHERE `T1_TITLES`.`PMID` = `T2_PMID_PDATE`.`PMID`
+```
