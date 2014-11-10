@@ -37,6 +37,8 @@ EMVClass (12,066)
 * [omim.org](http://omim.org/) (just gene-disease)
 * Leiden Open Variant Databases (LOVD)
   * Human Variome Project InSiGHT databases: [http://insight-group.org/variants/database/](http://insight-group.org/variants/database/)
+* HGMD (commercial, but widely used) -- plan of RDFization in Tohoku Medical Megabank
+* Thomson Reuters Gene Variant Database (commercial) -- completion of RDFization in Tohoku Medical Megabank
 
 ### Tools
 * AnnoVar variant annotation tool: [http://www.openbioinformatics.org/annovar/](http://www.openbioinformatics.org/annovar/)
