@@ -1,12 +1,19 @@
 ## G4-1. Metabolomics data standardisation
    Review of file standards for metabolomics data.
-   We started to implement the exporter from keio metabolimics data from excel files to mzTab files.  **Coding..**
+   We started to implement the exporter from keio metabolimics data from excel files to mzTab files.  
+   Coding Session:
+     - trying to  map text to control vocabulary terms. Posible solutions is interaction by command line for the 
+       users. 
 ## G4-2. PROXI Specification
    Definition of ontologies and PSI formats to be use. (https://github.com/psi-proxi) 
+   Coding session:
+     - Definitions of the schemas for spectra sharing using Avro. Entities already defined (Spectrum, Spectra, 
+       Ontolgy Terms.)(https://github.com/psi-proxi/schemas)
 ## G4-3. RDF representation of Protein Expression databases.
    List of Protein Expression Databases with web services.
      - GPMDB (http://wiki.thegpm.org/wiki/GPMDB_REST)
      - nextProt (http://www.nextprot.org/rest/)
      - PRIDE (http://wwwdev.ebi.ac.uk/pride/ws/archive/)
-   GPMDB to RDF to be map Protein Expression data in TOGO Genome Project. **Testing web services..**
+    GPMDB to RDF to be map Protein Expression data in TOGO Genome Project. **Testing web services..** (Done)
+    First version of the GPMDB2RDF tool to retrieve protein expression data.
 
