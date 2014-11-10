@@ -1,4 +1,6 @@
 Previous topics (in Japanese): https://sites.google.com/site/museumbioinfo/meetings/201410xx
+Other related resource (in Japanese): https://sites.google.com/site/museumbioinfo/personal/jinbo/meeting201410
+
 
 ## progress
 * day1: listing related resource and ontology
