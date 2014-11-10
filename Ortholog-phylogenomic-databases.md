@@ -6,12 +6,12 @@
 
 ## Review and alignment of existing ontologies ##
 
-* [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
-* [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
 * [OGO](http://miuras.inf.um.es/~ogo/)
  * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
 * [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
  * [orth.owl] (http://mbgd.genome.ad.jp/owl/orth.owl)
+* [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
+* [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
 * [SO](http://bioportal.bioontology.org/ontologies/SO)
 * [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
 * [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
