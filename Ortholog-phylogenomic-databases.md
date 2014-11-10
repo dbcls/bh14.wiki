@@ -4,11 +4,11 @@
 
 [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
 
-## Review and alignment of existing ontologies ##
+### Review and alignment of existing ontologies ###
 
 * [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
 * [Comparative Data Analysis Ontology](http://bioportal.bioontology.org/ontologies/CDAO)
 * [OGO](http://sele.inf.um.es/swit/ortho/OGO.owl)
 * [Ortholog Ontology](http://bioportal.bioontology.org/ontologies/ORTHO)
 
-## OrthoXML and RDF representation of orthology datasets ##
+### OrthoXML and RDF representation of orthology datasets ###
