@@ -46,7 +46,7 @@
 * Takeshi Kawashima
  * Developing linked open data for an emerging new scientific field, geogenomics
 * Joachim Baran
- * BioInterchange
+ * [Let's Data! -- BioInterchange, JSON-LD and Apache Hive & elasticsearch](https://joachimbaran.files.wordpress.com/2014/11/letsdata.pdf)
 * Jing-Dong Kim
   * LODQA & PubAnnotation
 
