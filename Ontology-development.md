@@ -46,7 +46,7 @@
       * (Chemical substance C) is an elicitor for (Species A).
     * Any others?
   * The issues: extending to wider range of interactions
-    * Literature collection and survey
+    * Literature collection and survey (found about 160 papers)
 
 ## Work on the FALDO paper 
 (Peter) 
