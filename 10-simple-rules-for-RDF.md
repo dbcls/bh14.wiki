@@ -10,3 +10,11 @@ Use this wiki to collect ideas for a 10 simple rules paper on publishing RDF.
 
 * provide a VoID dataset description 
  -> see HCLS profile
+
+* make your scripts open source and free for others to modify and improve
+ -> see Bio2RDF
+
+* add issue tracking 
+
+
+
