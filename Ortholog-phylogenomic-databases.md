@@ -35,11 +35,14 @@ orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 ```
 * related concepts
 ```
-obo:CDAO_0000077 # "geneDuplication"
-obo:CDAO_0000121 # "speciation"
-obo:SO_0000857 # "homologous"
-obo:SO_0000858 # "orthologous"
-obo:SO_0000859 # "paralogous"
+obo:CDAO_0000077 # owl:Class "geneDuplication"
+obo:CDAO_0000121 # owl:Class "speciation"
+obo:SO_0000857 # owl:Class "homologous"
+obo:SO_0000858 # owl:Class "orthologous"
+obo:SO_0000859 # owl:Class "paralogous"
+obo:SO_0000853 # owl:Class "homologous_region"
+obo:SO_0000854 # owl:Class "paralogous_region"
+obo:SO_0000855 # owl:Class "orthologous_region"
 ```
 
 * Integration of OGO into CDAO (preliminary work, please comment)
