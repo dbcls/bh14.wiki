@@ -1,6 +1,6 @@
 ## 2014-11-10 initial ideas
 
-* [Node.js app to query EBI RDF platform](Node.js-framework-to-query-the-EBI-RDF-platform)] (Francesco, Raoul)
+* [[Node.js app to query EBI RDF platform]] (Francesco, Raoul)
 * Utilization of TogoStanza (TogoGenome), TogoTable etc.
 * Extend TogoTable sample queries (EBI-RDF)
 * Develop TogoStanza ontology, M (Shuichi [interested])
@@ -9,4 +9,29 @@
 * improvement of JS for SPARQL Builder (http://www.sparqlbuilder.org/sb.html)
 * graphical queries (SPARQLGraph)
 
+## 2014-11-10 brain storming
+
+* RDF app (Node.js)
+ * TogoStanza, BioJS
+ * TogoTable
+* Visualization / documentation
+ * RDF model / schema
+  * LODESTAR
+  * D3SPARQL
+* Metadata
+ * extraction from SPARQL endpoint
+ * SPARQL builder
+
 ## 2014-11-10 goals
+
+* SPARQL endpoint -> Metadata
+ * sparql_builder.js (client module)
+ * sparql_visualizer.js (client module)
+
+* RDF minder
+ * EBI BioSample
+ * SIB UniProt
+  * SPARQL query
+  * visualization
+   * data selection
+   * parameter setting (slider)
