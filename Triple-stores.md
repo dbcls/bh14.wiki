@@ -28,7 +28,7 @@ Robert & Toyofumi, Yasunori
 
 *  GMOD Chado (Robert)
 *  MEDLINE (Toyofun)
-*  D2R mapping (relational database to RDF mapping) ( [dbcls/bh14/wiki/D2RQ] )
+*  D2R mapping (relational database to RDF mapping) ( [https://github.com/dbcls/bh14/wiki/D2RQ] )
 *  JBrowse (Robert)
 
 Joachim
