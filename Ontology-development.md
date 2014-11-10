@@ -42,6 +42,8 @@
     * (Species A) cultivates (Species B).
     * (Species A) competes with (Species B).
     * (Species A) mimics (Species B).
+    * (Species A) takes care of (Species B).
+    * (Species A) gives body fluid to (Species B).
     * (Species A) kills the male of (Species B).
     * (Species A) zombifies (Species B).
     * (Species A) synthesizes (Chemical substance C).
