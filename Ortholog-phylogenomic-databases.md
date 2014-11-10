@@ -93,6 +93,9 @@ A: Y1 and Z
 OGO version
 
 ### Inference of pairwise relations from the phylogeny ###
+OrthO version
+
+Dataset
 ```
 @prefix : <http://example.org/> .
 @prefix orth: <http://purl.jp/bio/11/orth#> .
