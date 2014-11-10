@@ -27,3 +27,4 @@ Some portions of this page have been translated from [[the Japanese version|http
 * An example in the case of MySQL
 
 ` ./generate-mapping -o mapping.ttl -u user1 -p pass jdbc:mysql://mysql.server.jp:3306/MEDLINE `
+* Usually you need to edit the file to be tailored to your needs, such as defining URI patterns for a primary key.
