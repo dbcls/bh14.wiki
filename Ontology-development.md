@@ -4,14 +4,12 @@
 (..., …, …, …, Erick [interested])
 * extend ontologies using ontology mapping/learning
 
-## PIERO reaction ontology & Inter-species interaction ontology 
-(Mas Kot)
-* PIERO reaction ontology - data curation and tool development 
+## PIERO reaction ontology - data curation and tool development 
 (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
   * http://reactionontology.org/
   * Chemical transformations
   * Plant secondary metabolites
-* Inter-species interaction ontology - data survey and ontology design 
+## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
   * http://insect-plant.org/insectindb/ediblePlant/
   * Chemical ecology, e.g., insect-plant chemical interactions
