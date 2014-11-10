@@ -5,11 +5,13 @@ captures relationships between genes, transcripts, proteins, genomic regions
  * Human variation
   * Current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
 
-# human genome annotations/modifications 
+# Human genome annotations/modifications 
  * Ensembl HGVS Sparql endpoint<br>
 GENE:HGVSvariant
+```
 > http://192.168.0.173:3001/vep/human/hgvs/BRCA2:c.8332-1603delT?content-type=application/json
 [{"assembly_name":"GRCh38","end":32368799,"seq_region_name":"13","strand":1,"transcript_consequences":[{"hgnc_id":17318,"strand":1,"gene_symbol":"RXFP2","transcript_id":"ENST00000380314","gene_id":"ENSG00000133105","biotype":"protein_coding","gene_symbol_source":"HGNC","consequence_terms":["intron_variant","feature_truncation"]},{"hgnc_id":17318,"strand":1,"gene_symbol":"RXFP2","transcript_id":"ENST00000298386","gene_id":"ENSG00000133105","biotype":"protein_coding","gene_symbol_source":"HGNC","consequence_terms":["intron_variant","feature_truncation"]}],"id":null,"most_severe_consequence":"intron_variant","allele_string":"T/-","start":32368799}]
+```
 
 # Efforts to integrate variant information
 * [http://myvariant.info/](myvariant.info)
