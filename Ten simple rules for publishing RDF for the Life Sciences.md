@@ -15,6 +15,7 @@ Everybody is invited to edit this page and add comments on this page. By the end
 * **Rule x: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
 * **Rule x: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
+  * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
 
 * provide a VoID dataset description 
