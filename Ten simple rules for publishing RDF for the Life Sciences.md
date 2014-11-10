@@ -17,10 +17,6 @@ Everybody is invited to edit this page and add comments on this page. By the end
 * **Rule x: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
 
 
-
-* Show example queries with documentation/explanation
-* Link to other datasets by using their URIs (and don't make your own!)
-
 * provide a VoID dataset description 
  -> see HCLS profile
 
