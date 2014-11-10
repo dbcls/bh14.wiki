@@ -18,7 +18,7 @@
 
 ### Mappings ###
 ```
-orth:OrthologGroup owl:equivalentClass ogo:Cluster
+orth:OrthologGroup owl:equivalentClass ogo:Cluster .
 ```
 
 ## RDF representation of ortholog datasets ##
