@@ -7,7 +7,9 @@
 ## PIERO reaction ontology - data curation and tool development 
 (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
   * http://reactionontology.org/
-      Where can I find the reactions ontology? I mean the file itself?
+     * Where can I find the reactions ontology? I mean the file itself?
+     * I am afraid only ttl files are available at this moment at the bottom of http://reactionontology.org/ 
+     * And the SPARQL endpoint is at http://www.genome.jp/sparql/reactionontology
   * Chemical transformations
   * Plant secondary metabolites
 
