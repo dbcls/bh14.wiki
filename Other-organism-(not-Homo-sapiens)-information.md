@@ -1,5 +1,20 @@
 G2-1. BioSample Metadata
-Metadata corresponding to the DNA sequences (metagenome, host conditions for pathogen, etc.) in the DDBJ/EBI/NCBI BioSample DB.
-TODO: Venn diagram represents sample overlap among DDBJ/EBI/NCBI BioSample DB.
+Metadata accompanying to the DNA sequences (metagenome, host conditions for pathogen, etc.) in the DDBJ/EBI/NCBI BioSample DB.
+TODO: Create a Venn diagram representing the sample overlap ratio among DDBJ/EBI/NCBI BioSample DB.
 
-G2-2
+G2-2. Organic/BioMarker Metadata
+Metadata accompanying to the rock samples, isotope analyses, etc.
+TODO: Listing example metadata category to describe the samples/analyses.
+
+G2-3. Artifacts Metadata (Archeological)
+Ruin, tom, etc.
+TODO: Listing example metadata category to describe them.
+
+G2-4. Morphological Data
+invertebrate, coral (morphology will change depend the environment), etc.
+TODO: Listing terms describing the morphology/anatomy.
+
+
+Next discussion will be Wed. night (before dinner).
+
+
