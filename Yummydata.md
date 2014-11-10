@@ -1,9 +1,9 @@
 #Context
-Yummydata has been initiated at bh12. See [https://github.com/dbcls/bh12/wiki/Yummy-data], [https://github.com/dbcls/bh13/wiki/Yummydata]
+Yummydata has been initiated at bh12. See https://github.com/dbcls/bh12/wiki/Yummy-data, https://github.com/dbcls/bh13/wiki/Yummydata
 
 # Objective & Background
-Aim: monitor [...] lifesciences sparql endpoints
-See [https://github.com/dbcls/bh13/wiki/Yummydata]
+Aim: monitor [...] lifesciences sparql endpoints.
+See https://github.com/dbcls/bh13/wiki/Yummydata
 
 # State of the art
 
