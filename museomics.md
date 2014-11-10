@@ -1,7 +1,7 @@
 Previous topics (in Japanese): https://sites.google.com/site/museumbioinfo/meetings/201410xx
 
 ## progress
-# day1: listing related resource and ontology
+* day1: listing related resource and ontology
 
 ## Topics
 ### integration of ancient biomolecular data and archeological records 
