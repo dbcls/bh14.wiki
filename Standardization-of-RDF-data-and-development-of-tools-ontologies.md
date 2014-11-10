@@ -1,4 +1,4 @@
-(https://docs.google.com/document/d/1mYa5zp63ILC2eXWowBD6cXKO-mRXaE1uMY6yxadXYds/edit?usp=sharing)[working document]
+[working document](https://docs.google.com/document/d/1mYa5zp63ILC2eXWowBD6cXKO-mRXaE1uMY6yxadXYds/edit?usp=sharing)
 
 ## Aim 1: Methods for capturing the provenance of assertions
 
