@@ -3,4 +3,22 @@ Broad categories of searches:
 * Single annotation layer
 * Multiple annotation layers
 
+Use cases:
+
+* Discover selectional restrictions on arguments of a predicate
+* Find examples of subcategorization frames
+
 ## Single annotation layer searches
+
+Word: find all sentences containing the word "binds"
+
+Lemma: find all sentences containing any form of "bind"
+
+Syntax: find all sentences or phrases containing a VP dominating two NPs
+
+Term: find all sentences containing a Sequence Ontology annotation
+
+## Multiple annotation layer searches
+
+Word + term: find all sentences containing "binds" followed by a Sequence Ontology annotation
+
