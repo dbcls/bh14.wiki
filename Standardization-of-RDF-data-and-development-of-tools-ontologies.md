@@ -18,7 +18,10 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * Identifiers.org + EDAM (Sarala)
   * Ensembl identifier types (Simon)
   * Linkset extraction (Leyla)
-  * PDB2Ensembl (Akira)
+  * PDB2UniProt (Akira)
+    * Studied PDBe's [http://www.ebi.ac.uk/pdbe/docs/sifts/ SIFTS].
+    * Experimental addition of pdbx_poly_seq_scheme category to wwPDB/RDF.
+    * Studied FALDO and how to combine SIFTS and wwPDB/RDF using FALDO.
  * Plans and Experiments (Tazro, Tore, Jean-Luc, Michel)
   * Schema (Jean-Luc, Tore)
   * Examples using Schema 
