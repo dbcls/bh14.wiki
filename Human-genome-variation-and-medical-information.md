@@ -30,7 +30,7 @@ EMVClass (12,066)
 
 * H-InvDB: http://www.h-invitational.jp/ and converted to RDF: https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf with a SPARQL endpoint here: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
 
-* GEMINI (https://github.com/arq5x/gemini) -- A database framework that associates variant calls with many sources of variant annotations. The [variant table schema][http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table] defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs][https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance].
+* GEMINI (https://github.com/arq5x/gemini) -- A database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
 
 # Clinical annotation of Variants
 
