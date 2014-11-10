@@ -26,5 +26,7 @@ Everybody is invited to edit this page and add comments on this page. By the end
 
 * get a point about tooling
 
-* includes rdf:type, rdfs:labels, rdfs:comment, owl:versionInfo, terms:license, ...
+* include rdf:type, rdfs:labels, rdfs:comment, owl:versionInfo, terms:license, ...
+
+* use persistent URIs
 
