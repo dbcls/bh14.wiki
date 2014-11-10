@@ -44,19 +44,18 @@ EMVClass (12,066)
 ## Representation of clinically-relevant concepts
 
  * Phenotype
-  * phenotype
-   * phenotype -- human phenotype ontology, mammalian phenotype ontology<br>
-     planning to make Japanese translated version of human phenotype ontology (Soichi with Peter).
-   * disease -- ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term …<br>
+  * Phenotype -- human phenotype ontology, mammalian phenotype ontology<br>
+     planning Japanese version of human phenotype ontology (Soichi with Peter).
+  * Disease -- ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term …<br>
      see [DiseaseID](https://github.com/dbcls/bh14/wiki/DiseaseID)
-    * see [Monarch Initiative](http://monarchinitiative.org/)
+  * see [Monarch Initiative](http://monarchinitiative.org/)
  * Exposure
    * PhenX toolkit 
  * Clinical test measurements (including MRI test) 
  * Drug taking -- WHO ATC
  * Lifestyle -- smoking, alcohol intake, food frequency, ...  
  * Usecases
-   * Hypertension due to pregnancy (Disease specific data integration. Structuring knowledge about the disease is required firstly?)
+   * Preeclampsia (Satoshi, Soichi) (Disease specific data integration. Structuring knowledge about the disease is required firstly?)
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
 
 # Transcription start site representation (Riu & Shin & Yusuke)
