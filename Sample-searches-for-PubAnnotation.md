@@ -10,13 +10,16 @@ Use cases:
 
 ## Single annotation layer searches
 
+Arranged in order of complexity:
+
 Word: find all sentences containing the word "binds"
 
 Lemma: find all sentences containing any form of "bind"
 
+Term: find all sentences containing a Sequence Ontology annotation
+
 Syntax: find all sentences or phrases containing a VP dominating two NPs
 
-Term: find all sentences containing a Sequence Ontology annotation
 
 ## Multiple annotation layer searches
 
