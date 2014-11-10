@@ -19,10 +19,10 @@ Raoul & Francesco
 *  on-the-fly RDF generation
 *  Sesame interfacing with a NoSQL database
 
-Thierry
+Thierry & Yasunori
 
 *  QA of public SPARQL endpoints
-*  focus on stability/up-time, application specific impact of life science data, scope (research vs. production)
+*  focus on up-time/interoperability/performance, application specific impact of life science data, scope (research vs. production)
 
 Robert & Toyofun
 
