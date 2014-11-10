@@ -19,4 +19,4 @@
 * Conversion from OrthoXML to RDF
 
 ## SPARQL and phylogenetic tree ##
-* extraction of pairwise evolutionary relations from phylogenetic tree
+* pairwise evolutionary relations from phylogenetic tree
