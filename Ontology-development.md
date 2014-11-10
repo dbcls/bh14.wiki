@@ -24,8 +24,7 @@
     * InsectInDB: Insect Interaction Database http://insect-plant.org/insectindb/ediblePlant/
     * Will be published soon.
   * The issues: extending to wider range of interactions
-    * What kind of interactions?
-      * Insect-plant-microbe interactions etc.
+    * Literature collection and survey
 
 ## Work on the FALDO paper 
 (Peter) 
