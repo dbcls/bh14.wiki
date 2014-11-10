@@ -16,6 +16,8 @@
 * [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
 * [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
 
+### mappings ###
+
 ## RDF representation of ortholog datasets ##
 
 * [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
