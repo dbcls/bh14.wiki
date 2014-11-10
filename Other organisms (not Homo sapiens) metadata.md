@@ -16,6 +16,8 @@ Example: Specimens excavated from ruins, tombs, etc.
 
 **TODO:** Listing example metadata category to describe them.
 
+[[museomics]]
+
 ## G2-4. Morphological Data
 Example: Invertebrate, coral (morphology will change depend the environment), etc.
 
