@@ -14,3 +14,7 @@
 * http://edwards.sdsu.edu/CoralDB/ bunch of sequence data from various coral species
 * http://sequoia.ucmerced.edu/SymBioSys/ EST database for corals
 * http://cnidarians.bu.edu/PocilloporaBase/cgi-bin/index.cgi Pocillopora transcriptomics
+
+### Terminologies, vocabularies, ontologies
+* Semantic Reef: http://eresearch.jcu.edu.au/projects/previous/semantic-reef seems to be mainly text description of an ontology (or an intended ontology); could not find link to OWL file
+* Coral Anatomy Ontology: https://raw.githubusercontent.com/cmungall/ctenophore-ontology/master/src/ontology/cteno-edit.owl
