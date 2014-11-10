@@ -6,9 +6,9 @@
 ## Review and alignment of existing ontologies ##
 
 * [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
-* [Comparative Data Analysis Ontology](http://bioportal.bioontology.org/ontologies/CDAO)
+* [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
 * [OGO](http://sele.inf.um.es/swit/ortho/OGO.owl)
-* [Ortholog Ontology](http://bioportal.bioontology.org/ontologies/ORTHO)
+* [Ortholog Ontology (OrthO)](http://bioportal.bioontology.org/ontologies/ORTHO)
 
 ## OrthoXML and RDF representation of orthology datasets ##
 
