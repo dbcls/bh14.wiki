@@ -2,8 +2,6 @@
 
 [Quest for Orthologs] (http://questfororthologs.org)
 
-[List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
-
 ## Review and alignment of existing ontologies ##
 
 ### List of existing ontologies ###
@@ -13,3 +11,5 @@
 * [Ortholog Ontology](http://bioportal.bioontology.org/ontologies/ORTHO)
 
 ## OrthoXML and RDF representation of orthology datasets ##
+
+[List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
