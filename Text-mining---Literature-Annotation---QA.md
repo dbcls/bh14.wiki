@@ -14,6 +14,6 @@ To enable SPARQL search over multiple layers of annotation.
 
 ### 3. To load annotations in RDF to Virtuoso (Jin-Dong)
 
-### 4. To prepare benchmark questions (Karin)
+### 4. To prepare benchmark questions (Kevin)
 
-### 5. To test search
+### 5. To test search (All)
