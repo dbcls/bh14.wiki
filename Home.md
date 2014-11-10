@@ -5,7 +5,7 @@ Welcome to the [BioHackathon 2014] (http://2014.biohackathon.org/) Wiki!
 BioHackathon 2014 action items http://tinyurl.com/bh14wg (Google Doc)
 
 * G1. [[Human genome/variation and medical information]] (Soichi Ogishima, Karin Verspoor)
-* G2. [[Other organisms (not Homo sapiens) information]] (Hiroshi Mori, Takeshi Kawashima)
+* G2. [[Other organisms (not Homo sapiens) metadata]] (Hiroshi Mori, Takeshi Kawashima)
 * G3. [[Ortholog/phylogenomic databases]] (Hirokazu Chiba)
 * G4. [[Omics (Proteomics, metabolomics, glycomics etc.)]] (Yasset Perez-Riverol)
 * G5. [[Standardization of RDF data and development of tools/ontologies]] (Michel Dumontier)
