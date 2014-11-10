@@ -4,7 +4,7 @@ Welcome to the [BioHackathon 2014] (http://2014.biohackathon.org/) Wiki!
 
 BioHackathon 2014 action items http://tinyurl.com/bh14wg (Google Doc)
 
-* G1. Human genome/variation and medical information (Soichi Ogishima, Karin Verspoor)
+* G1. [[Human genome/variation and medical information]] (Soichi Ogishima, Karin Verspoor)
 * G2. Animal, plant and microbial genomes (Hiroshi Mori)
 * G3. [[Ortholog/phylogenomic databases]] (Hirokazu Chiba)
 * G4. Omics (Proteomics, metabolomics, glycomics etc.) (Yasset Perez-Riverol)
