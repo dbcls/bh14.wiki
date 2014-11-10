@@ -29,7 +29,7 @@ Everybody is invited to edit this page and add comments on this page. By the end
 * publish the scheme of your data!
   * this would be an ontology and could (should?) be published in OWL? -- RH
 
-* provide a sort of test unit queries to ensure the new version will not break!
+* **Rule x: Provide test queries to ensure the new version will not break! **
 
 * get a point about tooling
 
