@@ -1,8 +1,10 @@
-## Ontology Mapping / Extension (Jung-jae)
+## Ontology Mapping / Extension 
+(Jung-jae)
 * find overlaps between BioPortal/OBO ontologies (..., …, …, …, Erick [interested])
 * extend ontologies using ontology mapping/learning
 
-## PIERO reaction ontology & Inter-species interaction ontology (Mas Kot)
+## PIERO reaction ontology & Inter-species interaction ontology 
+(Mas Kot)
 * PIERO reaction ontology - data curation and tool development (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
   * Chemical transformations
   * Plant secondary metabolites
@@ -10,6 +12,7 @@
   * Chemical ecology, e.g., insect-plant chemical interactions
   * Insect-plant-microbe interactions etc.
 
-## Work on the FALDO paper (Peter) 
+## Work on the FALDO paper 
+(Peter) 
   * http://biorxiv.org/content/early/2014/02/02/002121 (preprint) 
   * https://github.com/JervenBolleman/FALDO-paper (LaTex source)
