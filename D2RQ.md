@@ -5,10 +5,11 @@ Some portions of this page have been translated from [[the Japanese version|http
 [[D2RQ|https://github.com/d2rq/d2rq]] = Surveying tools to RDFize data in RDB
 
 [[http://d2rq.org/images/architecture.png]]
-## Merit
+## Merits
 * Doesn't need to setup a triple store first.
 * Can use reliable and high-performance RDBMSes such as Oracle.
-* Supports Oracle, MySQL, PostgreSQL, SQL Server, HSQLDB, Interbase/Firebird
+* Supports Oracle, MySQL, PostgreSQL, SQL Server, HSQLDB, Interbase/Firebird.
+* Can also obtain an RDF dump.
 
 ## Related tools
 
