@@ -1,5 +1,13 @@
 ### Overview
 
+Our themes are
+
+*  **benchmarking**
+*  **SPARQL endpoint QA**
+*  **RDF in a non-triple store context** 
+
+### Projects
+
 Hongyan
 
 *  benchmarking
