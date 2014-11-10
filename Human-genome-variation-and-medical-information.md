@@ -60,3 +60,11 @@ EMVClass (12,066)
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
 
 # Transcription start site representation (Riu & Shin & Yusuke)
+
+# Members
+* Soichi Ogishima
+* Karin Verspoor
+* ...
+* ...
+* ...
+* Please put your name!
