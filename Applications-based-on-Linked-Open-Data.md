@@ -32,7 +32,7 @@
  * sparql_builder.js (client module)
  * sparql_visualizer.js (client module)
 
-* RDF minder
+* RDF minder (Bio [GapMinder](http://www.gapminder.org))
  * EBI BioSample
  * SIB UniProt
   * SPARQL query
