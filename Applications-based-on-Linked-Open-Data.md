@@ -6,6 +6,8 @@
 * Develop TogoStanza ontology, M (Shuichi [interested])
 * Documentation and visualization of RDF model
 * Extraction of metadata (classes, predicates, etc) of RDF data and its applications (ex. visualization, SPARQL Builder , federated search, etc ) (Atsuko, Yasunori)
+  * Metadata for SPARQL endpoint: SPARQLBuilder metadata specification http://www.sparqlbuilder.org/doc/?page_id=20
+  * Stored metadata http://tm.dbcls.jp/tdp/
 * improvement of JS for SPARQL Builder (http://www.sparqlbuilder.org/sb.html)
 * graphical queries (SPARQLGraph)
 
