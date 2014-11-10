@@ -28,11 +28,11 @@
     * [Species A] [predicate] [Species B], mediated by [Chemical substance C].
     * [Chemical substance C] [predicate] [Species B]. 
   * Proposed predicates
-    * eats
-    * is parasitic on
-    * lives in symbiosis with
-    * is often found on
-    * pollinates
+    * (Species A) eats (Species B)
+    * (Species A) is parasitic on (Species B)
+    * (Species A) lives in symbiosis with (Species B)
+    * (Species A) is often found on (Species B)
+    * (Species A) pollinates (Species B)
   * The issues: extending to wider range of interactions
     * Literature collection and survey
 
