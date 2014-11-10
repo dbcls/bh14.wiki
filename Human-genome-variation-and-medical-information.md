@@ -34,7 +34,7 @@ EMVClass (12,066)
 ## Existing databases & tools
 ### Databases
 * NCBI ClinVar 
-* [omim.org](http://omim.org/) (just gene-disease)
+* [OMIM](http://omim.org/) (just gene-disease)
 * Leiden Open Variant Databases (LOVD)
   * Human Variome Project InSiGHT databases: [http://insight-group.org/variants/database/](http://insight-group.org/variants/database/)
 * HGMD (commercial, but widely used) -- plan of RDFization in Tohoku Medical Megabank
