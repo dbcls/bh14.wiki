@@ -21,7 +21,7 @@ Captures relationships between genes, transcripts, proteins, genomic regions
  * drug taking -- WHO ATC
  * lifestyle -- smoking, alcohol intake, food frequency, ...  
  * usecases
-   * hypertension due to pregnancy 
+   * hypertension due to pregnancy(Considered disease specific data integration. Structuring knowledge about the disease is required firstly?)
  * Relation with clinical models/archetypes used in Electronic Healthcare Records
 
 
