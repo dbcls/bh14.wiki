@@ -89,7 +89,34 @@ Q: Which ones are orthologs of X1?
 
 A: Y1 and Z
 
-### Inference of pairwise relations from the phylogeny ###
+### Implementation ###
 
+### Inference of pairwise relations from the phylogeny ###
 ```
+@prefix : <http://example.org/> .
+@prefix orth: <http://purl.jp/bio/11/orth#> .
+
+:node1 a orth:OrthologGroup ;
+       orth:member :node2 ;
+       orth:member :Z1 .
+:node2 a orth:ParalogGroup ;
+       orth:member :node3 ;
+       orth:member :node4 .
+:node3 a orth:OrthologGroup ;
+       orth:member :X1 ;
+       orth:member :Y1 .
+:node4 a orth:OrthologGroup ;
+       orth:member :X2 ;
+       orth:member :Y2 .
+
+:X1 a orth:Gene ;
+    orth:organism :X .
+:X2 a orth:Gene ;
+    orth:organism :X .
+:Y1 a orth:Gene ;
+    orth:organism :Y .
+:Y2 a orth:Gene ;
+    orth:organism :Y .
+:Z1 a orth:Gene ;
+    orth:organism :Z .
 ```
