@@ -23,3 +23,14 @@ Example: Invertebrate, coral (morphology will change depend the environment), et
 
 <dr>
 Next discussion will be held at Wed. night (before dinner).
+
+## member
+* hmori
+* takeshi
+* takatomo
+* hitomi
+* nozomy
+* takeru
+* shinya
+* shu
+* ...
