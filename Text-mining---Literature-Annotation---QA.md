@@ -4,7 +4,7 @@
 To enable SPARQL search over multiple layers of annotation to PubMed or PMC articles.
 
 ## Action plan
-### 1. To upload corpora
+### 1. To upload corpora on PubAnnotation
 * CRAFT (Kevin)
 * GRO (JJ)
 
