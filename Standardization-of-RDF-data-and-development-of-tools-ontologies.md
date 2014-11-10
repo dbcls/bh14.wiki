@@ -1,3 +1,5 @@
+[https://docs.google.com/document/d/1mYa5zp63ILC2eXWowBD6cXKO-mRXaE1uMY6yxadXYds/edit?usp=sharing](working document)
+
 ## Aim 1: Methods for capturing the provenance of assertions
 
 people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [interested], Yasunori, Takatomo [interested]
@@ -10,7 +12,7 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * develop tools to execute evaluation
 
 ## Aim 2: Approaches to RDF Data Publication
- * 10 simple rules for publishing Linked Data in the Life Sciences (Erick, Simon, James, Shuichi [interested], Michel, Robert H[interested], Yasunori, Leyla [interested], sarala [interested], Issaku [interested] )
+ * [https://github.com/dbcls/bh14/wiki/10-simple-rules-for-RDF](10 simple rules for publishing Linked Data in the Life Sciences) 
 
  * Identifier Types and Mappings
   * Identifiers.org + EDAM (Sarala)
