@@ -1,7 +1,7 @@
 # Human genome/variation (cont. from RDF summit)<br>
  * Human genome
   * Current Ensembl schema: [http://tinyurl.com/mofwur4](http://tinyurl.com/mofwur4)<br>
-Captures relationships between genes, transcripts, proteins, genomic regions
+captures relationships between genes, transcripts, proteins, genomic regions
  * Human variation
   * Current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
 
@@ -10,7 +10,6 @@ Captures relationships between genes, transcripts, proteins, genomic regions
 GENE:HGVSvariant
 > http://192.168.0.173:3001/vep/human/hgvs/BRCA2:c.8332-1603delT?content-type=application/json
 [{"assembly_name":"GRCh38","end":32368799,"seq_region_name":"13","strand":1,"transcript_consequences":[{"hgnc_id":17318,"strand":1,"gene_symbol":"RXFP2","transcript_id":"ENST00000380314","gene_id":"ENSG00000133105","biotype":"protein_coding","gene_symbol_source":"HGNC","consequence_terms":["intron_variant","feature_truncation"]},{"hgnc_id":17318,"strand":1,"gene_symbol":"RXFP2","transcript_id":"ENST00000298386","gene_id":"ENSG00000133105","biotype":"protein_coding","gene_symbol_source":"HGNC","consequence_terms":["intron_variant","feature_truncation"]}],"id":null,"most_severe_consequence":"intron_variant","allele_string":"T/-","start":32368799}]
-
 
 # Efforts to integrate variant information
 * [http://myvariant.info/](myvariant.info)
@@ -26,33 +25,34 @@ snpedia (5,905)
 EMVClass (12,066)
 
 * H-InvDB: http://www.h-invitational.jp/ and converted to RDF: https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf with a SPARQL endpoint here: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
-
 * GEMINI (https://github.com/arq5x/gemini) -- A database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
 
-# Clinical annotation of Variants
+# Clinical annotation of variants
 
 ## Existing databases & tools
 ### Databases
 * NCBI ClinVar 
 * [omim.org](http://omim.org/) (just gene-disease)
-* Leiden Open Variant Databases (LOVD) e.g. the Human Variome Project InSiGHT databases: [http://insight-group.org/variants/database/](http://insight-group.org/variants/database/)
+* Leiden Open Variant Databases (LOVD)
+  * Human Variome Project InSiGHT databases: [http://insight-group.org/variants/database/](http://insight-group.org/variants/database/)
 
 ### Tools
 * AnnoVar variant annotation tool: [http://www.openbioinformatics.org/annovar/](http://www.openbioinformatics.org/annovar/)
 
-## Representation of Clinically-relevant concepts
+## Representation of clinically-relevant concepts
 
- * phenotype
-   * phenotype - human phenotype ontology, mammalian phenotype ontology
-    * [disease - ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term…](https://github.com/dbcls/bh14/wiki/DiseaseID)
+ * Phenotype
+  * phenotype
+   * phenotype -- human phenotype ontology, mammalian phenotype ontology
+   * [disease -- ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term …](https://github.com/dbcls/bh14/wiki/DiseaseID)
     * see [Monarch Initiative](http://monarchinitiative.org/)
- * exposure -- PhenX toolkit 
- * clinical test measurements (including MRI test) 
-  * drug taking -- WHO ATC
-  * lifestyle -- smoking, alcohol intake, food frequency, ...  
-  * usecases
-   * hypertension due to pregnancy(Considered disease specific data integration. Structuring knowledge about the disease is required firstly?)
+ * Exposure
+   * PhenX toolkit 
+ * Clinical test measurements (including MRI test) 
+ * Drug taking -- WHO ATC
+ * Lifestyle -- smoking, alcohol intake, food frequency, ...  
+ * Usecases
+   * Hypertension due to pregnancy (Disease specific data integration. Structuring knowledge about the disease is required firstly?)
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
-
 
 # Transcription start site representation (Riu & Shin & Yusuke)
