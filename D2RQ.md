@@ -1,5 +1,7 @@
 ### Overview
 
+Some portions of this page has been translated from [[the Japanese version|http://wiki.lifesciencedb.jp/mw/BH13.13/D2RQ]].
+
 [[D2RQ|https://github.com/d2rq/d2rq]] = Surveying tools to RDFize data in RDB
 
 [[http://d2rq.org/images/architecture.png]]
@@ -14,3 +16,7 @@
 * [[Triplify|http://triplify.org/Overview]]
 * [[Spyder|http://www.revelytix.com/content/features-comparison-spyder-and-d2rq]]
 * [[ARC2*|http://github.com/semsol/arc2/wiki]] (Cannot map to an ER model)
+
+## Install & Deploy
+
+* See [[here|https://github.com/d2rq/d2rq]]
