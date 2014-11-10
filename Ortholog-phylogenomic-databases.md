@@ -43,6 +43,7 @@ obo:SO_0000859 # owl:Class "paralogous"
 obo:SO_0000853 # owl:Class "homologous_region"
 obo:SO_0000854 # owl:Class "paralogous_region"
 obo:SO_0000855 # owl:Class "orthologous_region"
+:C48811 # owl:Class "Orthologous"
 ```
 
 * Integration of OGO into CDAO (preliminary work, please comment)
