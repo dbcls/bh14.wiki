@@ -30,7 +30,7 @@ Next discussion will be held at Wed. night (before dinner).
 * hmori
 * takeshi
 * takatomo
-* hitomi
+* hiromi
 * nozomy
 * takeru
 * shinya
