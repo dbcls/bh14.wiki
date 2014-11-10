@@ -7,6 +7,7 @@
 ## PIERO reaction ontology - data curation and tool development 
 (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
   * http://reactionontology.org/
+      Where can I find the reactions ontology? I mean the file itself?
   * Chemical transformations
   * Plant secondary metabolites
 
