@@ -2,7 +2,7 @@
 
 Some portions of this page have been translated from [[the Japanese version|http://wiki.lifesciencedb.jp/mw/BH13.13/D2RQ]].
 
-[[D2RQ|https://github.com/d2rq/d2rq]] = Surveying tools to RDFize data in RDB
+[[D2RQ|https://github.com/d2rq/d2rq]] Surveying tools to RDFize data in RDB
 
 [[http://d2rq.org/images/architecture.png]]
 ## Merits
