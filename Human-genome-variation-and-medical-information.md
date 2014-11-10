@@ -14,20 +14,13 @@ GENE:HGVSvariant
 ```
 
 # Efforts to integrate variant information
-* [http://myvariant.info/](myvariant.info)
-Combines all information from many sources, linked to genomic location
-dbnsfp (84,586,164)
-dbsnp (13,392,111)
-clinvar (169,475)
-mutdb (420,246)
-gwassnps (15,030)
-cosmic (1,024,759)
-docm (1,119)
-snpedia (5,905)
-EMVClass (12,066)
-
-* H-InvDB: http://www.h-invitational.jp/ and converted to RDF: https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf with a SPARQL endpoint here: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
-* GEMINI (https://github.com/arq5x/gemini) -- A database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
+* [http://myvariant.info/](myvariant.info)<br>
+Combines all information from many sources, linked to genomic location<br>
+dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwassnps (15,030), cosmic (1,024,759), docm (1,119), snpedia (5,905), EMVClass (12,066)
+* [H-InvDB](http://www.h-invitational.jp/) and converted to RDF
+ * SPARQL end point: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
+ * https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf
+* GEMINI (https://github.com/arq5x/gemini) -- a database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
 
 # Clinical annotation of variants
 
