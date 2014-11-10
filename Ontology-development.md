@@ -24,7 +24,7 @@
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
   * Mainly focusing on chemical ecology, e.g., insect-plant chemical interactions
-    * InsectInDB: Insect Interaction Database http://insect-plant.org/insectindb/ediblePlant/
+    * InsectInDB: Insect Interaction Database http://insect-plant.org/
     * Will be published soon.
   * Proposed data structures
     * [Species A] [predicate] [Species B].
