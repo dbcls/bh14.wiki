@@ -7,9 +7,15 @@ Previous topics (in Japanese): https://sites.google.com/site/museumbioinfo/meeti
 
 construction of internal/public database for paleogenomics analyses
 *  making web format
-
-connecting sample information (meta data) to molecular databases (SRA, Genbank, PRIDE, etc.)
+* connecting sample information (meta data) to molecular databases (SRA, Genbank, PRIDE, etc.)
 
 making a database from literature for missing resource (Takeru)
 * isotope analyses for dating, migration history, and diet.
 * lipid analysis 
+
+### ontology of archeology
+* "Semantic Technologies for Archaeological Resources" (PDF)  http://www.iskouk.org/conf2009/presentations/vlachidis_ISKOUK2009_presentation.pdf
+* CRM
+* CRM-EH: http://hypermedia.research.southwales.ac.uk/kos/CRM/
+* SKOS
+* Attributes of BioSample: http://trace.ddbj.nig.ac.jp/biosample/attribute.html?all=all
