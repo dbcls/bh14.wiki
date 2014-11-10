@@ -83,7 +83,7 @@ Integration of OGO into the extended CDAO
 
 ## SPARQL and phylogenetic tree ##
 
-![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny.png)
+![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny2.png)
 
 Infer pairwise evolutionary relations from the phylogenetic tree
 * Which ones are orthologs of X1?
