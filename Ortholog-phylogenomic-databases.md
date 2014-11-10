@@ -1,4 +1,4 @@
-[back to top page] (https://github.com/dbcls/bh14/wiki)
+[Back to the Top page] (https://github.com/dbcls/bh14/wiki)
 
 [Quest for Orthologs] (http://questfororthologs.org)
 
