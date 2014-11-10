@@ -1,12 +1,12 @@
-BioHackathon 2014 action items http://tinyurl.com/bh14wg (Google Doc)
-
-* G1. [[Human genome/variation and medical information]] (Soichi Ogishima, Karin Verspoor)
-* G2. [[Other organisms (not Homo sapiens) metadata]] (Hiroshi Mori, Takeshi Kawashima)
-* G3. [[Ortholog/phylogenomic databases]] (Hirokazu Chiba)
-* G4. [[Omics (Proteomics, metabolomics, glycomics etc.)]] (Yasset Perez-Riverol)
-* G5. [[Standardization of RDF data and development of tools/ontologies]] (Michel Dumontier)
-* G6. [[Ontology development]] (Mas Kotera)
-* G7. [[Text-mining / Literature Annotation / QA]] (Jing-Dong Kim)
-* G8. [[Applications based on Linked Open Data]] (Toshiaki Katayama)
-* G9. [[Triple stores]] (Joachim Baran)
-* G10. [[Open Bio* libraries]] (Peter Cock, Naohisa Goto)
+[[Ontology development]] (Mas Kotera)
+ * Ontology Mapping / Extension (Jung-jae)
+   * find overlaps between BioPortal/OBO ontologies (..., …, …, …, Erick [interested])
+extend ontologies using ontology mapping/learning
+PIERO reaction ontology & Inter-species interaction ontology (Mas Kot)
+PIERO reaction ontology - data curation and tool development (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
+Chemical transformations
+Plant secondary metabolites
+Inter-species interaction ontology - data survey and ontology design (Mas Kot, AI, Sayaka, Erick [interested])
+Chemical ecology, e.g., insect-plant chemical interactions
+Insect-plant-microbe interactions etc.
+Work on the FALDO paper (Peter) http://biorxiv.org/content/early/2014/02/02/002121 (preprint) and https://github.com/JervenBolleman/FALDO-paper (LaTex source)
