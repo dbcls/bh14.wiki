@@ -97,32 +97,32 @@ OrthO
 
 * Dataset
 ```
-@prefix : <http://example.org/> .
+@prefix ex: <http://example.org/> .
 @prefix orth: <http://purl.jp/bio/11/orth#> .
 
-:node1 a orth:OrthologGroup ;
-       orth:member :node2 ;
-       orth:member :Z1 .
-:node2 a orth:ParalogGroup ;
-       orth:member :node3 ;
-       orth:member :node4 .
-:node3 a orth:OrthologGroup ;
-       orth:member :X1 ;
-       orth:member :Y1 .
-:node4 a orth:OrthologGroup ;
-       orth:member :X2 ;
-       orth:member :Y2 .
+ex:node1 a orth:OrthologGroup ;
+         orth:member ex:node2 ;
+         orth:member ex:Z1 .
+ex:node2 a orth:ParalogGroup ;
+         orth:member ex:node3 ;
+         orth:member ex:node4 .
+ex:node3 a orth:OrthologGroup ;
+         orth:member ex:X1 ;
+         orth:member ex:Y1 .
+ex:node4 a orth:OrthologGroup ;
+         orth:member ex:X2 ;
+         orth:member ex:Y2 .
 
-:X1 a orth:Gene ;
-    orth:organism :X .
-:X2 a orth:Gene ;
-    orth:organism :X .
-:Y1 a orth:Gene ;
-    orth:organism :Y .
-:Y2 a orth:Gene ;
-    orth:organism :Y .
-:Z1 a orth:Gene ;
-    orth:organism :Z .
+ex:X1 a orth:Gene ;
+      orth:organism ex:X .
+ex:X2 a orth:Gene ;
+      orth:organism ex:X .
+ex:Y1 a orth:Gene ;
+      orth:organism ex:Y .
+ex:Y2 a orth:Gene ;
+      orth:organism ex:Y .
+ex:Z1 a orth:Gene ;
+      orth:organism ex:Z .
 ```
 
 * SPARQL
