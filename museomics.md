@@ -19,3 +19,8 @@ making a database from literature for missing resource (Takeru)
 * CRM-EH: http://hypermedia.research.southwales.ac.uk/kos/CRM/
 * SKOS
 * Attributes of BioSample: http://trace.ddbj.nig.ac.jp/biosample/attribute.html?all=all
+
+
+### morphological data
+* Vertebrate Skeletal Anatomy Ontology: http://www.obofoundry.org/cgi-bin/detail.cgi?id=vertebrate_skeletal_anatomy 
+* Paper: Bard JBL. Front. Genet., 2012 "The AEO, an ontology of anatomical entities for classifying animal tissues and organs" http://journal.frontiersin.org/Journal/10.3389/fgene.2012.00018/full
