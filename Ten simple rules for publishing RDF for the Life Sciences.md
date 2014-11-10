@@ -29,8 +29,7 @@ Having a series of example queries to navigate through the data will improve its
 
 * make your scripts open source and free for others to modify and improve
  -> see Bio2RDF
-
-* add issue tracking 
+  * this seems to be focused on a rather narrow use-case; who publishes scripts behind a database?
 
 * publish the scheme of your data!
   * this would be an ontology and could (should?) be published in OWL? -- RH
