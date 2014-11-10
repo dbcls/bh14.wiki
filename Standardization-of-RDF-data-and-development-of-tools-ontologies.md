@@ -1,0 +1,41 @@
+## Aim 1: Methods for capturing the provenance of assertions
+
+people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [interested], Yasunori, Takatomo [interested]
+
+* description of nanopublication collection model (Michel)
+* Comparison of 3 models: singleton property (RDF), nanopublications (RDF graphs), SIO approach (OWL) -- (Evan, Tore, Michel)
+  * identification of evaluation criteria 
+  * SPARQL template queries to populate models
+  * Generate example data from PubChem, DrugBank, etc
+  * develop tools to execute evaluation
+
+## Aim 2: Approaches to RDF Data Publication
+ * 10 simple rules for publishing Linked Data in the Life Sciences (Erick, Simon, James, Shuichi [interested], Michel, Robert H[interested], Yasunori, Leyla [interested], sarala [interested], Issaku [interested] )
+
+ * Identifier Types and Mappings
+  * Identifiers.org + EDAM (Sarala)
+  * Ensembl identifier types (Simon)
+  * Linkset extraction (Leyla)
+  * PDB2Ensembl (Akira)
+ * Plans and Experiments (Tazro, Tore, Jean-Luc, Michel)
+  * Schema (Jean-Luc, Tore)
+  * Examples using Schema 
+  * Tools to generate user interfaces (FAIRPort)
+ * RDFization of life science data
+  * Glycoinfo - linking molecular structure (molecule + residue) (Issaku)
+  * PubChem, ChEMBL, PDB, glycoinfo.org, Nikkakji-RDF
+  * GlyTouCan: Glycan Structure Repository
+  * Refx (Shuichi)
+ * Use cases
+  * Bio2RDF query examples (Michel)
+  * RDF for drug discovery (Kaz & Daisuke)
+
+## Aim 3: SPARQL endpoint auto-documentation
+ * tools to generate VoID dataset and service descriptions (Leyla, Atsuko[interested, see also G8])
+ * tools to generate HTML reports
+   * rendering of dataset description
+     e.g. http://download.bio2rdf.org/release/3/affymetrix/affymetrix.html 
+   * graphical visualization of intra and inter-dataset connectivity
+     e.g. http://openbiocloud.org/openbiocloud/dataspaces/1
+     e.g. http://biohackathon.org/d3sparql/ 
+   * activity report 
