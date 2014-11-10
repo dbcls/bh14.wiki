@@ -37,6 +37,7 @@
     * (Species A) degrades (Chemical substance C).
     * (Chemical substance C) is poisonous to (Species A).
     * (Chemical substance C) is an attractant of (Species A).
+    * (Chemical substance C) is a flea repellent for (Species A).
   * The issues: extending to wider range of interactions
     * Literature collection and survey
 
