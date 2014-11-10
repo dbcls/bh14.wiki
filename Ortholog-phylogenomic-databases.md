@@ -19,6 +19,9 @@
 ### Mappings ###
 ```
 orth:OrthologGroup owl:equivalentClass ogo:Cluster .
+orth:Gene owl:equivalentClass ogo:Gene .
+orth:Protein owl:equivalentClass ogo:Protein .
+oath:member owl:equivalentProperty goo:hasHomologous .
 ```
 
 ## RDF representation of ortholog datasets ##
