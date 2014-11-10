@@ -1,14 +1,17 @@
 ## Ontology Mapping / Extension 
 (Jung-jae)
-* find overlaps between BioPortal/OBO ontologies (..., …, …, …, Erick [interested])
+* find overlaps between BioPortal/OBO ontologies 
+(..., …, …, …, Erick [interested])
 * extend ontologies using ontology mapping/learning
 
 ## PIERO reaction ontology & Inter-species interaction ontology 
 (Mas Kot)
-* PIERO reaction ontology - data curation and tool development (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
+* PIERO reaction ontology - data curation and tool development 
+(Mas Kot, T Toki, mol, Yosuke, Erick [interested])
   * Chemical transformations
   * Plant secondary metabolites
-* Inter-species interaction ontology - data survey and ontology design (Mas Kot, AI, Sayaka, Erick [interested])
+* Inter-species interaction ontology - data survey and ontology design 
+(Mas Kot, AI, Sayaka, Erick [interested])
   * Chemical ecology, e.g., insect-plant chemical interactions
   * Insect-plant-microbe interactions etc.
 
