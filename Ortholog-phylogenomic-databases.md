@@ -82,6 +82,7 @@ Integration of OGO into the extended CDAO
 ### From OrthoXML to RDF ###
 
 ## SPARQL and phylogenetic tree ##
-* Pairwise evolutionary relations from phylogenetic trees
 
 ![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny.png)
+
+* Infer pairwise evolutionary relations from the phylogenetic tree
