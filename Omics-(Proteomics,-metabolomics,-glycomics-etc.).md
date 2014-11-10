@@ -1,8 +1,8 @@
 ## G4-1. Metabolomics data standardisation
-   * Review of file standards for metabolomics data.
-   * We started to implement the exporter from keio metabolimics data from excel files to mzTab files.  
-   * Coding Session:
-     * trying to  map text to control vocabulary terms. Posible solutions is interaction by command line for the 
+   Review of file standards for metabolomics data.
+   We started to implement the exporter from keio metabolimics data from excel files to mzTab files.  
+   Coding Session:
+     trying to  map text to control vocabulary terms. Posible solutions is interaction by command line for the 
        users. 
 ## G4-2. PROXI Specification
    Definition of ontologies and PSI formats to be use. (https://github.com/psi-proxi) 
