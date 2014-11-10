@@ -25,7 +25,7 @@ To visualize text annotation in JBrowser (Robert B.)
 
 ## Task 3
 
-To test LODQA
+To test LODQA (an automatic SPARQL generation system from natural language queries)
 
 * Bio2RDF (Michel)
 * BioGateWay (Erick)
