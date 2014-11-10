@@ -36,6 +36,7 @@
     * (Species A) lives in symbiosis with (Species B)
     * (Species A) is often found on (Species B)
     * (Species A) pollinates (Species B)
+    * (Species A) cultivates (Species B)
     * (Species A) kills the male of (Species B).
     * (Species A) zombifies (Species B)
     * (Species A) synthesizes (Chemical substance C).
