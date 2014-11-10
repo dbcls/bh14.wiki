@@ -35,6 +35,7 @@ Some portions of this page have been translated from [[the Japanese version|http
 * FROM
 * VALUES
 
-## Known bugs
+## Known issues
 
 * Combined use of OPTIONAL and FILTER makes FILTER condition void. (You can get [[a patch to fix this|https://github.com/d2rq/d2rq/pull/203]].)
+* FILTER conditions are not reflected on the corresponding SQL queries, and this makes the query process very inefficient (the SPARQL result is fine).
