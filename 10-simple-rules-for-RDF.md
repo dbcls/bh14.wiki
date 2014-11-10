@@ -24,5 +24,5 @@ Everybody is invited to edit this page and add comments on this page. By the end
 
 * provide a sort of test unit queries to ensure the new version will not break!
 
-
+* get a point about tooling 
 
