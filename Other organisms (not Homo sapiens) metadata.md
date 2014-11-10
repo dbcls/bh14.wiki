@@ -17,6 +17,8 @@ Example: Specimens excavated from ruins, tombs, etc.
 ## G2-4. Morphological Data
 Example: Invertebrate, coral (morphology will change depend the environment), etc.
 
+[Corals]
+
 **TODO:** Listing terms describing the morphology/anatomy.
 
 <dr>
