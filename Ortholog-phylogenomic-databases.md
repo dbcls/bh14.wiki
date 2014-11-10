@@ -22,6 +22,7 @@ orth:OrthologGroup owl:equivalentClass ogo:Cluster .
 orth:Gene owl:equivalentClass ogo:Gene .
 orth:Protein owl:equivalentClass ogo:Protein .
 orth:member owl:equivalentProperty ogo:hasHomologous .
+orth:Taxon owl:equivalentClass ogo:Organism
 ```
 
 ## RDF representation of ortholog datasets ##
