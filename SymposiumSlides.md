@@ -20,8 +20,7 @@
  * Text mining for ontology learning and matching
 * Thierry Lombardot (Swiss Institute of Bioinformatics, Switzerland)
  * Rhea: a reactions database linking biology and chemistry
-* Yasset Perez-Riverol (European Bioinformatics Institute, UK)
- * PRIDE and ProteomeXchange – Making proteomics data accessible and reusable
+* Yasset Perez-Riverol (European Bioinformatics Institute, UK) (http://www.slideshare.net/ypriverol/pride-and-proteomexchange-making-proteomics-data-accessible-and-reusable)  
 * Evan Bolton (National Center for Biotechnology Information, US)
  * PubChemRDF: Towards a semantic (web) description of PubChem
 * Robert Buels (Foundation Medicine, US)
@@ -49,4 +48,3 @@
  * [Let's Data! -- BioInterchange, JSON-LD and Apache Hive & elasticsearch](https://joachimbaran.files.wordpress.com/2014/11/letsdata.pdf)
 * Jing-Dong Kim
   * LODQA & PubAnnotation
-
