@@ -7,4 +7,5 @@ Members
 * construction of internal/public database for paleogenomics analyses
 **  understanding data structure
 * connecting sample information (meta data) to molecular databases (SRA, Genbank, PRIDE, etc.)
-* making database from literature 
+* making databases from literature 
+** isotope analyses for dating, migration history, and diet.
