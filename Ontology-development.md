@@ -15,6 +15,7 @@
     * header unification (piero: -> transformation:)
     * rule of file separation (a file per class, a file per class-class relationship)
     * Manual curation is a daunting task. We would like to visualize it for easier curation.
+    * Useful tools? Genes to the transformation terms? Any others?
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
