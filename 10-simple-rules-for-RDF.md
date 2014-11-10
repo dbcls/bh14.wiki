@@ -7,3 +7,6 @@ Use this wiki to collect ideas for a 10 simple rules paper on publishing RDF.
 
 * Show example queries with documentation/explanation
 * Link to other datasets by using their URIs (and don't make your own!)
+
+* provide a VoID dataset description 
+ -> see HCLS profile
