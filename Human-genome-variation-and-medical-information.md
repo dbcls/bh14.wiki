@@ -1,10 +1,8 @@
 # Standardization of RDF of human genome/variation and related resouces
  * human genome/variation (cont. from RDF summit)<br>
-  -> Current Ensembl schema<br>
-* Current Ensembl schema: [http://tinyurl.com/mofwur4](http://tinyurl.com/mofwur4)
+  ** Current Ensembl schema: [http://tinyurl.com/mofwur4](http://tinyurl.com/mofwur4)<br>
 Captures relationships between genes, transcripts, proteins, genomic regions
-
-  -> RDF version of Ensembl variation 
+  ** RDF version of Ensembl variation 
 * Current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
 
  * human genome annotations/modifications 
