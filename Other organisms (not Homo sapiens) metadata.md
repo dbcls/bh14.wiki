@@ -13,6 +13,7 @@ Metadata accompanying to the rock samples, isotope analyses, etc.
 
 ## G2-3. Artifacts Metadata (Archeological)
 Example: Specimens excavated from ruins, tombs, etc.
+data structure of biomolecular archeology (including archeological records, morphology, and biomolecular resource): https://docs.google.com/drawings/d/1U7dhA8cWq-bbedNiZia88fHtXOgALCr_9EUveitjM0Y/edit
 
 **TODO:** Listing example metadata category to describe them.
 
