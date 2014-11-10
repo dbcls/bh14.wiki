@@ -13,7 +13,7 @@ BioHackathon 2014 action items http://tinyurl.com/bh14wg (Google Doc)
 * G7. Text-mining / Literature Annotation (Jing-Dong Kim)
 * G8. Applications based on Linked Open Data (Toshiaki Katayama)
 * G9. Triple stores (Joachim Baran)
-* G10. Open Bio* libraries (Peter Cock, Naohisa Goto)
+* G10. [[Open Bio* libraries|OpenBio]] (Peter Cock, Naohisa Goto)
 
 ## Symposium slides
 
