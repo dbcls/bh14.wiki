@@ -1,0 +1,29 @@
+### Day 1
+
+Hongyan
+
+*  benchmarking
+*  federated SPARQL queries
+*  Bio2RDF
+
+Raoul & Francesco
+
+*  on-the-fly RDF generation
+*  Sesame interfacing with a NoSQL database
+
+Thierry
+
+*  QA of public SPARQL endpoints
+*  focus on stability/up-time, application specific impact of life science data, scope (research vs. production)
+
+Robert & Toyofun
+
+*  GMOD Chado (Robert)
+*  MEDLINE (Toyofun)
+*  D2R mapping (relational database to RDF mapping)
+
+Joachim
+
+*  RDF-to-JSON-LD conversion
+*  NoSQL databases
+*  benchmarks
