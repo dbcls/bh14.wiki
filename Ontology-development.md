@@ -41,6 +41,7 @@
       * (Chemical substance C) is a flea repellent for (Species A).
       * (Chemical substance C) is a sex pheromone of (Species A).
       * (Chemical substance C) is an elicitor for (Species A).
+    * Any others?
   * The issues: extending to wider range of interactions
     * Literature collection and survey
 
