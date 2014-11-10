@@ -33,6 +33,9 @@
     * (Species A) lives in symbiosis with (Species B)
     * (Species A) is often found on (Species B)
     * (Species A) pollinates (Species B)
+    * (Species A) synthesizes (Chemical substance C).
+    * (Species A) degrades (Chemical substance C).
+    * (Chemical substance C) is poisonous to (Species A).
   * The issues: extending to wider range of interactions
     * Literature collection and survey
 
