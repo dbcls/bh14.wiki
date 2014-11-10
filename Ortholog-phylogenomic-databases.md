@@ -42,7 +42,7 @@ obo:SO_0000858 # "orthologous"
 obo:SO_0000859 # "paralogous"
 ```
 
-* Integration of OGO into CDAO (preliminary work)
+* Integration of OGO into CDAO (preliminary work, please comment)
 
 Goal: Representing OGO orthology-related clusters as CDAO Trees.
 
