@@ -1,7 +1,7 @@
 # 1'st day plan
 
 ## Goal
-To enable SPARQL search over multiple layers of annotation.
+To enable SPARQL search over multiple layers of annotation to PubMed or PMC articles.
 
 ## Action plan
 ### 1. To upload corpora
