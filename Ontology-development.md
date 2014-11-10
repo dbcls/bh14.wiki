@@ -26,7 +26,13 @@
   * Proposed data structures
     * [Species A] [predicate] [Species B].
     * [Species A] [predicate] [Species B], mediated by [Chemical substance C].
-    * [Chemical substance C] [predicate] [Species B].    
+    * [Chemical substance C] [predicate] [Species B]. 
+  * Proposed predicates
+    * eats
+    * is parasitic on
+    * lives in symbiosis with
+    * is often found on
+    * pollinates
   * The issues: extending to wider range of interactions
     * Literature collection and survey
 
