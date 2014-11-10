@@ -4,7 +4,9 @@ Are we aiming to publish this in PLoS CB??? Why not?
 
 _--> yes!_
 
-Ref: http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
+#Before writing your rule, please read:#
+
+http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
 
 Everybody is invited to edit this page and add comments on this page. By the end of this week (14th of Nov 2014) we will narrow down the list to 10.
 
