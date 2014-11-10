@@ -13,6 +13,7 @@
   * Plant secondary metabolites
 * Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
+  * http://insect-plant.org/insectindb/ediblePlant/
   * Chemical ecology, e.g., insect-plant chemical interactions
   * Insect-plant-microbe interactions etc.
 
