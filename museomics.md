@@ -8,7 +8,8 @@ Members
 (Hiromi Matsumae)
 
 construction of internal/public database for paleogenomics analyses
-*  understanding data structure
+*  understanding data structure (almost done)
+*  making web format
 
 connecting sample information (meta data) to molecular databases (SRA, Genbank, PRIDE, etc.)
 
