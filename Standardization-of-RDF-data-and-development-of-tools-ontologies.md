@@ -27,7 +27,7 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * Glycoinfo - linking molecular structure (molecule + residue) (Issaku)
   * PubChem, ChEMBL, PDB, glycoinfo.org, Nikkakji-RDF
   * GlyTouCan: Glycan Structure Repository
-  * Refx (Shuichi)
+  * RefEx (Shuichi)
  * Use cases
   * Bio2RDF query examples (Michel)
   * RDF for drug discovery (Kaz & Daisuke)
