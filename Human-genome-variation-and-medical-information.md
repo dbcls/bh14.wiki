@@ -48,8 +48,7 @@ EMVClass (12,066)
  * Phenotype
   * Phenotype -- human phenotype ontology, mammalian phenotype ontology<br>
      planning Japanese version of human phenotype ontology (Soichi with Peter).
-  * Disease -- ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term …<br>
-     see [DiseaseID](https://github.com/dbcls/bh14/wiki/DiseaseID)
+  * [Disease](https://github.com/dbcls/bh14/wiki/DiseaseID) -- ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term …<br>
   * see [Monarch Initiative](http://monarchinitiative.org/)
  * Exposure
    * PhenX toolkit 
