@@ -48,6 +48,10 @@
     * Any others?
   * The issues: extending to wider range of interactions
     * Literature collection and survey (found about 160 papers)
+    * What kind of interactions?
+      * Insect-insect interactions
+      * Insect-plant-microbe interactions
+      * 
 
 ## Work on the FALDO paper 
 (Peter) 
