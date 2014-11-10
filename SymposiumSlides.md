@@ -17,7 +17,7 @@
 * Jesualdo Thomas Fernandez Breis (University of Murcia, Spain)
  * [Semantic integration of orthology resources: beyond the OGO experience](http://www.slideshare.net/jesualdofernandez/bh14-ogo)
 * Jung-Jae Kim (Nanyang Technological University, Singapore)
- * Text mining for ontology learning and matching (http://nlp.sce.ntu.edu.sg/wiki/projects/presentationmaterials)
+ * [Text mining for ontology learning and matching] (http://nlp.sce.ntu.edu.sg/wiki/projects/presentationmaterials)
 * Thierry Lombardot (Swiss Institute of Bioinformatics, Switzerland)
  * Rhea: a reactions database linking biology and chemistry
 * Yasset Perez-Riverol (European Bioinformatics Institute, UK) (http://www.slideshare.net/ypriverol/pride-and-proteomexchange-making-proteomics-data-accessible-and-reusable)  
