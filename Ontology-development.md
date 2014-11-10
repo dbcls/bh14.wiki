@@ -26,6 +26,14 @@
   * Mainly focusing on chemical ecology, e.g., insect-plant chemical interactions
     * InsectInDB: Insect Interaction Database http://insect-plant.org/
     * Will be published soon.
+  * The issues: extending to wider range of interactions
+    * Literature collection and survey (found about 160 papers)
+    * What kind of interactions?
+      * insect-insect interactions
+      * insect-plant interactions
+      * insect-microbe interactions
+      * plant-microbe interactions
+      * insect-plant-microbe interactions
   * Proposed data structures
     * [Species A] [predicate] [Species B].
     * [Species A] [predicate] [Species B], mediated by [Chemical substance C].
@@ -56,14 +64,6 @@
       * (Chemical substance C) is a sex pheromone of (Species A).
       * (Chemical substance C) is an elicitor for (Species A).
     * Any others?
-  * The issues: extending to wider range of interactions
-    * Literature collection and survey (found about 160 papers)
-    * What kind of interactions?
-      * insect-insect interactions
-      * insect-plant interactions
-      * insect-microbe interactions
-      * plant-microbe interactions
-      * insect-plant-microbe interactions
 
 ## Work on the FALDO paper 
 (Peter) 
