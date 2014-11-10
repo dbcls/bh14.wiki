@@ -40,6 +40,7 @@
     * (Species A) zombifies (Species B)
     * (Species A) synthesizes (Chemical substance C).
     * (Species A) degrades (Chemical substance C).
+    * (Species A) secretes (Chemical substance C).
     * (Chemical substance C) is a semiochemical for (Species A).
       * (Chemical substance C) is poisonous to (Species A).
       * (Chemical substance C) is an attractant of (Species A).
