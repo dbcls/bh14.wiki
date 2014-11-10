@@ -41,6 +41,7 @@
     * (Species A) pollinates (Species B).
     * (Species A) cultivates (Species B).
     * (Species A) competes with (Species B).
+    * (Species A) mimics (Species B).
     * (Species A) kills the male of (Species B).
     * (Species A) zombifies (Species B).
     * (Species A) synthesizes (Chemical substance C).
