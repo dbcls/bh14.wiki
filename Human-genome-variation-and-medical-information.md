@@ -43,7 +43,7 @@ EMVClass (12,066)
 
  * phenotype
    * phenotype - human phenotype ontology, mammalian phenotype ontology
-    * disease - ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term…
+    * [disease - ICD-10, UMLS, Orphanet, OMIM, Disease Ontology, Mesh Term…](https://github.com/dbcls/bh14/wiki/DiseaseID)
     * see [Monarch Initiative](http://monarchinitiative.org/)
  * exposure -- PhenX toolkit 
  * clinical test measurements (including MRI test) 
