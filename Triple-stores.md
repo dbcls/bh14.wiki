@@ -29,6 +29,7 @@ Robert & Toyofun
 *  GMOD Chado (Robert)
 *  MEDLINE (Toyofun)
 *  D2R mapping (relational database to RDF mapping)
+*  JBrowse (Robert)
 
 Joachim
 
