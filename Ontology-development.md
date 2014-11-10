@@ -36,6 +36,7 @@
     * (Species A) synthesizes (Chemical substance C).
     * (Species A) degrades (Chemical substance C).
     * (Chemical substance C) is poisonous to (Species A).
+    * (Chemical substance C) is an attractant of (Species A).
   * The issues: extending to wider range of interactions
     * Literature collection and survey
 
