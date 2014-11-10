@@ -12,7 +12,7 @@ To enable SPARQL search over multiple layers of annotation.
 * OpenAnnotation (Karin)
 * TextAnnotation (Jin-Dong)
 
-### 3. To load annotations in RDF to Virtuoso (Jin-Dong)
+### 3. To load annotations on Virtuoso (Jin-Dong)
 
 ### 4. To prepare benchmark questions (Kevin)
 
