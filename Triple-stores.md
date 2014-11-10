@@ -36,3 +36,26 @@ Joachim
 *  RDF-to-JSON-LD conversion
 *  NoSQL databases
 *  benchmarking
+
+### Day 1
+
+*  SPARQL endpoint monitoring/QA
+   *  Yasunori joined us!
+   *  continuation/extension of [[Yummydata]] (BH12)
+   *  reviewed other SPARQL QA solutions
+*  federated SPARQL query benchmarking
+   *  prepared SPARQL queries for Bio2RDF
+   *  looked into which Bio2RDF datasets to use
+*  D2R
+   *  GMOD Chado set up
+   *  MEDLINE imported
+   *  basic D2R config for Chado; D2R unit tests are running
+   *  D2R installed for MEDLINE
+*  on-the-fly RDFization (for SPARQL queries)
+   *  decided to query raw VCF files
+   *  evaluating Jena vs. Sesame Java libraries
+*  RDF in NoSQL
+   *  installed rdf2json
+   *  installed Elasticsearch and Hadoop
+   *  installed Jena (TDB store), Virtuoso and 4store (comparison)
+   *  test loaded some PubChemRDF into the triple stores
