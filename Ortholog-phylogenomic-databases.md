@@ -44,4 +44,4 @@ obo:CDAO_0000121 # "speciation"
 ### From OrthoXML to RDF ###
 
 ## SPARQL and phylogenetic tree ##
-* pairwise evolutionary relations from phylogenetic trees
+* Pairwise evolutionary relations from phylogenetic trees
