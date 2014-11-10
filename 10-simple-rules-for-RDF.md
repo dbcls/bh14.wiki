@@ -1,5 +1,7 @@
 Use this wiki to collect ideas for a 10 simple rules paper on publishing RDF. 
 
+Are we aiming to publish this in PLoS CB??? Why not?
+
 Everybody is invited to edit this page and add comments on this page. By the end of this week (14th of Nov 2014) we will narrow down the list to 10.
 
 * rule 1. Publish RDF
