@@ -11,15 +11,16 @@ construction of internal/public database for paleogenomics analyses
 
 making a database from literature for missing resource (Takeru)
 * isotope for dating, migration history, and diet. 
-    > an example paper:   http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0020834
 * lipid (low priority)
 
 ## Related Resource
-* example of ancient proteomics: Human dental calculus LC-MS/MS from ProteomeXchange http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD000412
-* example of ancient genome(bioproject): http://www.ncbi.nlm.nih.gov/bioproject/18309
-* example of ancient DNA (genbank):http://www.ncbi.nlm.nih.gov/nuccore/NC_007596.2
-* example of taxonomy ID (extinct):  http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=63221
-* example of lipid analysis (Craig OE et al. Nature, 2013) http://www.nature.com/nature/journal/v496/n7445/full/nature12109.html
+### examples of ancient Biomolecular data
+* ancient proteomics: Human dental calculus LC-MS/MS from ProteomeXchange http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD000412
+* ancient genome(bioproject): http://www.ncbi.nlm.nih.gov/bioproject/18309
+* ancient DNA (genbank):http://www.ncbi.nlm.nih.gov/nuccore/NC_007596.2
+* taxonomy ID (extinct):  http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=63221
+* lipid (Craig OE et al. Nature, 2013) http://www.nature.com/nature/journal/v496/n7445/full/nature12109.html
+* isotope  http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0020834
 
 ### ontology of archeology
 * "Semantic Technologies for Archaeological Resources" (PDF)  http://www.iskouk.org/conf2009/presentations/vlachidis_ISKOUK2009_presentation.pdf
