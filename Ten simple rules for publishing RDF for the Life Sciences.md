@@ -2,7 +2,7 @@ Use this wiki to collect ideas for a 10 simple rules paper on publishing RDF.
 
 Are we aiming to publish this in PLoS CB??? Why not?
 
---> yes!
+_--> yes!_
 
 Ref: http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
 
