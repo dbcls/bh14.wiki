@@ -44,7 +44,7 @@
     * (Chemical substance C) is a semiochemical for (Species A).
       * (Chemical substance C) is poisonous to (Species A).
       * (Chemical substance C) is an attractant of (Species A).
-      * (Chemical substance C) is a flea repellent for (Species A).
+      * (Chemical substance C) is a repellent for (Species A).
       * (Chemical substance C) is a sex pheromone of (Species A).
       * (Chemical substance C) is an elicitor for (Species A).
     * Any others?
