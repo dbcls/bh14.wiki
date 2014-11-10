@@ -19,9 +19,9 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 
 ### 5. To test search (All)
 
-## Task 2 (Robert B.)
+## Task 2
 
-To visualize text annotation in JBrowser (multiple tracks)
+To visualize text annotation in JBrowser (Robert B.)
 
 ## Task 3
 
