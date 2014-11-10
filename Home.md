@@ -7,7 +7,7 @@ Topics may cover the following domains, but are not limited to:
 * Standardization of RDF data and development of tools/ontologies
 * Human genome/variation and medical information
 * Animal, plant and microbial genomes
-* [Ortholog/phylogenomic databases] (https://github.com/dbcls/bh13/wiki/Ortholog)
+* [Ortholog/phylogenomic databases] (https://github.com/dbcls/bh14/wiki/Ortholog)
 * Proteomics, metabolomics, glycomics etc.
 * Text-mining and ontology mapping
 * Documentation and visualization of RDF model
