@@ -27,10 +27,9 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
     * Review of relevant ontologies (ongoing)
     * Discussed use of FAIRPort
     * Agreed on working plan
-	* High level schema for study plan + study
-	* Example study plan
-	* Prototyping tool
-
+        * High level schema for study plan + study
+        * Example study plan
+        * Prototyping tool
  * RDFization of life science data
   * Glycoinfo - linking molecular structure (molecule + residue) (Issaku)
   * PubChem, ChEMBL, PDB, glycoinfo.org, Nikkakji-RDF
