@@ -19,7 +19,7 @@ There may be some overlap with the "Ten Simple Rules for Providing a Scientific 
 
 #Introduction#
 
-RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] have made their data available in RDF since more than 5 years ago. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF contradicts the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules which we believe will alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of ...
+RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] have made their data available in RDF since more than 5 years ago. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF conflicts with the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of practical experience in providing and modeling RDF resources as well as making use of them.
 
 #Rules#
 
@@ -31,21 +31,21 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * **Rule 2: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
-* **Rule 3: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
+* **Rule 3: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behavior should be stopped. If you adopt a child ...
 
-* **Rule 3: Communicate your data releases properly** 
+* **Rule 4: Communicate your data releases properly** 
 
-* **Rule X: Define the scope of your dataset and the use-cases it should support** 
+* **Rule 5: Define the scope of your dataset and the use-cases it should support** 
 
-* **Rule 4: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g. annotation pipelines). They will not be happy if the newest version of the data has a major changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
+* **Rule 6: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g. annotation pipelines). They will not be happy if the newest version of the data has a major changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
 
-* **Rule 5: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
+* **Rule 7: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
 
-* **Rule 6: Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
+* **Rule 8: Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
 1. Option: get long-term funding for the resource which allows hiring staff for fixing problems and curating data.
 2. Option: In the absence of long-term funding: make your dataset a community resource EARLY ON; build a community around the idea that the data is created by the community, for the community, and that you are "stewarding" the data for the community. Release the code you developed around the resource early on. Pointer: Bio2RDF
 
- * Bio databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
+ * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
   * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
 * provide a VoID dataset description 
@@ -59,11 +59,12 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * include the following rdf:type, rdfs:labels, rdfs:comment, owl:versionInfo, terms:license, ...
 
-* use persistent URIs
+* Follow the "Linked Data Principles" (see http://tomheath.com/papers/bizer-heath-berners-lee-ijswis-linked-data.pdf). The next three can be covered by those principles:
+** use persistent URIs 
+** provide dereferenceable URIs
+** Rule 3 is also part of these principles
 
 * consider use of URIs, blank nodes, or UUID
-
-* provide dereferenceable URIs
 
 #References#
 
@@ -74,3 +75,5 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 - **Linked Data: Evolving the Web into a Global Data Space (1st edition)**. Synthesis Lectures on the Semantic Web: Theory and Technology, 1:1, 1-136. Morgan & Claypool.
 
 - Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
+
+- 
