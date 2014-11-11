@@ -101,4 +101,6 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
 * Riu Yamashita
 * Shin Kawano
 * Yusuke Komiyama
+* Jun-ichi Onami
+* Shoko Kawamoto
 * Please put your name!
