@@ -55,6 +55,7 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
    * Preeclampsia (Satoshi, Soichi) (Disease specific data integration. Structuring knowledge about the disease is required firstly?)
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
   * For checking the infomation of hereditary disease via genetic diagnosis.(Onami) -> constructing desease search  
+
 # Transcription start site representation (Riu & Shin & Yusuke)
  * Construction of RDF scheme for TSS information
  * DBTSS: DataBase of Transcritption Start Sites (http://dbtss.hgc.jp)
