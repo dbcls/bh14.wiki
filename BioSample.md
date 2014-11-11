@@ -29,6 +29,9 @@ SAMN00000002
 * DDBJ= No sample found
 * EBI= No sample found
 
-
+SAMEA712817
+* NCBI= [[http://www.ncbi.nlm.nih.gov/biosample?term=SAMEA712817]]
+* DDBJ= No sample found
+* EBI= [[http://www.ebi.ac.uk/biosamples/sample/SAMEA712817]]
 
 
