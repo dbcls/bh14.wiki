@@ -57,7 +57,7 @@ ro:RO_HOM0000036 # owl:ObjectProperty "in many to many homology relation with" p
 ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" pairwise relation, Orthology that involves two genes that experienced duplications more recent than the species split that created them..
 ```
 ### Proposal ###
-Use CDAO+RO as central ontologies.
+Build the orthology ontology on top of CDAO+RO.
 
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
