@@ -34,15 +34,17 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behavior should be stopped. If you adopt a child ...
 
-* **Rule 5: Communicate your data release cycle properly. If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as  much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before. You do not want to break your users' production pipelines. ** 
+* **Rule 5: Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as  much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before. You do not want to break your users' production pipelines.
 
 * **Rule 6: Define the scope of your dataset and the use-cases it should support** 
 LJGC: Not sure about this rule. This is not particular for RDF data publication but for any data publication. It actually comes before publishing, when you are designing you data model.
 
-* **Rule 7: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g., annotation pipelines). They will not be happy if the latest version of the data includes changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
+* **Rule 7.1: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g., annotation pipelines). They will not be happy if the latest version of the data includes changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
 
-* **Rule 8: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
+* **Rule 7.2: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
 LJGC: This is similar to the previous rule, they can probably be merged.
+
+* **Rule 8: Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, etc.)
 
 * **Rule 9: Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
 1. Option: get long-term funding for the resource which allows hiring staff for fixing problems and curating data.
@@ -52,8 +54,6 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 
  * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
   * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
-
-* **Rule 8: Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, etc.)
 
 * provide a VoID dataset description 
  -> see HCLS profile
