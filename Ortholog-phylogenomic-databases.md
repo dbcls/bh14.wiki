@@ -15,7 +15,7 @@
 * [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
 * [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
 * [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
-* [Relations Ontology](https://code.google.com/p/obo-relations/)
+* [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
 
 ### Mappings ###
 ```
