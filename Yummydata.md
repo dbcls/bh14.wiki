@@ -18,6 +18,13 @@ See https://github.com/dbcls/bh13/wiki/Yummydata
 Existing general-purpose sparql endpoint monitoring:
 - [sparqles @ okfn website](http://sparqles.okfn.org/availability) (down as of 2014-11-11) - [paper](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf)
 
+# code review
+status end bh13:
+- using maven
+- backend using scala
+- frontend using php (sparqllib.php) and javascript (sgvizler/d3)
+=> bh14: replace vizu with d3sparql?
+
 # Webpage and source code
 * [Git](https://github.com/sgtp/yummydata)
 * ??? re-use www.yummydata.org (down as of 2014-11-11)
