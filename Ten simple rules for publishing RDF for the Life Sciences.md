@@ -5,7 +5,8 @@
 * if you do not agree with a rule, please elaborate why you disagree.
 * In case you find your rule already in the proposal, please merge it with your proposal
 
-**Authors:** Erick Antezana, Robert Hoehndorf, ...
+**Tentative title: Ten simple rules to publish RDF for the Life Sciences**
+**Authors:** Erick Antezana, Robert Hoehndorf, ..., ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
 #Before writing your rule, please read:#
 
