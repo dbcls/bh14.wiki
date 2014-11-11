@@ -7,7 +7,7 @@
 
 **Tentative title:** _Ten simple rules to publish RDF for the Life Sciences_
 
-**Authors:** Erick Antezana, Robert Hoehndorf, ..., ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
+**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
 #Before writing your rule, please read:#
 
@@ -29,19 +29,19 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NOSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can access the data, and that they can access subsets of the data that satisfy some query condition.
 
-* **Rule 2: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
+* **Rule 3: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
-* **Rule 3: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behavior should be stopped. If you adopt a child ...
+* **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behavior should be stopped. If you adopt a child ...
 
-* **Rule 4: Communicate your data releases properly** 
+* **Rule 5: Communicate your data releases properly** 
 
-* **Rule 5: Define the scope of your dataset and the use-cases it should support** 
+* **Rule 6: Define the scope of your dataset and the use-cases it should support** 
 
-* **Rule 6: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g. annotation pipelines). They will not be happy if the newest version of the data has a major changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
+* **Rule 7: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g. annotation pipelines). They will not be happy if the newest version of the data has a major changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
 
-* **Rule 7: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
+* **Rule 8: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
 
-* **Rule 8: Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
+* **Rule 9: Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
 1. Option: get long-term funding for the resource which allows hiring staff for fixing problems and curating data.
 2. Option: In the absence of long-term funding: make your dataset a community resource EARLY ON; build a community around the idea that the data is created by the community, for the community, and that you are "stewarding" the data for the community. Release the code you developed around the resource early on. Pointer: Bio2RDF
 
@@ -62,7 +62,7 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * Follow the "Linked Data Principles" (see http://tomheath.com/papers/bizer-heath-berners-lee-ijswis-linked-data.pdf). The next three can be covered by those principles:
 ** use persistent URIs 
 ** provide dereferenceable URIs
-** Rule 3 is also part of these principles
+** Rule 4 would also be part of these principles
 
 * consider use of URIs, blank nodes, or UUID
 
