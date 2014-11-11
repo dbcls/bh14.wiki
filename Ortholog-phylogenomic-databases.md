@@ -61,14 +61,14 @@ Use CDAO+RO as central ontologies.
 
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
-RO provides a standardized set obf properties.
+RO provides a standardized set of properties.
 
 Possible extensions to CDAO or candidate classes for orthology ontology
 
-* New class Gene Tree, which would represent phylogenetic tree. 
-* New class EvolutionaryNode, which would represent nodes in Gene Trees
-* New class DuplicationNode for nodes which duplication events are associated with.
-* New class SpeciationNode for nodes which speciation events are associated with.
+* New classes HierarchicalClusterTree and HierarchicalGeneTree to represent trees of homologs
+* New class GeneTreeNode to describe nodes of HierarchicalGeneTrees (genes, cluster of homologs)
+* New classes HomologsCluster as subclass of GeneTreeNode;
+* Nee classes OrthologsCluster and ParalogsCluster as subclasses of HomologsCluster, having duplication events associated with.
 
 
 ```
