@@ -1,5 +1,12 @@
 # Corals
 
+## Aim
+Generate a linked semantic resource with information about corals, including
+* coral traits and biodiversity
+* coral genetics/genomics
+* environmental information
+* (coral disease)
+
 ## Overview of resources
 ### General
 * Reefbase: http://www.reefbase.org/main.aspx: per-country information about coral reefs (location and structure), coral reef fish, and threats to coral reefs
