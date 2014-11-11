@@ -44,6 +44,7 @@ making a database from literature for missing resource (Takeru)
 
 ### making example data
 extracting extinct species from Taxonomy ID
+
 `cat citations.dmp |grep "extinct"`
 
 
