@@ -39,7 +39,7 @@ orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 ```
 obo:CDAO_0000077 # owl:Class "geneDuplication"
 obo:CDAO_0000121 # owl:Class "speciation"
-obo:CDAO_0000181 # owl:ObjectProperty "homologous to"
+obo:CDAO_0000181 # owl:ObjectProperty "homologous to", defined in terms of difference in characters, not evolutionary
 obo:SO_0000857 # owl:Class "homologous"
 obo:SO_0000858 # owl:Class "orthologous"
 obo:SO_0000859 # owl:Class "paralogous"
