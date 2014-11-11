@@ -79,7 +79,7 @@ orthology:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation betw
 orthology:isHomolog subProperty of roRO_0002350
 ```
 
-Aligning OGO with CDAO+RO
+Aligning OGO with orthology(including CDAO+RO)
 ```
 * ogo:HomologousCluster subClassOf orthology:EvolutionaryNode 
 * ogo:Cluster subClassOf orthology:SpeciationNode ** orthologous cluster
