@@ -70,6 +70,10 @@
       * (Chemical substance C) is a sex pheromone of (Species A).
       * (Chemical substance C) is an elicitor for (Species A).
     * Any others?
+  * The issues (Day 2)
+    * Useful websites (thanks Erick)
+      * https://www.nceas.ucsb.edu/interactionweb/resources.html
+      * http://www.phi-base.org/
 
 ## Work on the FALDO paper 
 (Peter) 
