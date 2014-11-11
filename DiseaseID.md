@@ -74,4 +74,4 @@
   * Try 3 digits (e.g. A09).
 ### References
 
- * [DiseaseID on SPARQLTHON.](http://wiki.lifesciencedb.jp/mw/DiseaseID) Japanese only, sorry....
+ * [DiseaseID on SPARQLTHON.](http://wiki.lifesciencedb.jp/mw/DiseaseID) (Japanese)
