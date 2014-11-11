@@ -24,6 +24,7 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
       * Found out SIFTS (XML) is written in such a way that we CANNOT take advantage of XML! Wrote e-mail (i.e., complaints) to Sameer (PDBe).
     * Experimental addition of pdbx_poly_seq_scheme category to wwPDB/RDF.
     * Studied FALDO and how to combine SIFTS and wwPDB/RDF using FALDO.
+    * See [PDB2UniProt](PDB2UniProt) ...
  * Plans and Experiments (Tazro, Tore, Jean-Luc, Michel)
     * Review of relevant ontologies (ongoing)
     * Discussed use of FAIRPort
