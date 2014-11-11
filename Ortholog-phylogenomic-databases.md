@@ -16,6 +16,7 @@
 * [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
 * [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
 * [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
+* [COG Analysis Ontology](http://bioportal.bioontology.org/ontologies/CAO)
 
 ### Mappings ###
 ```
