@@ -2,9 +2,9 @@ We are trying to model text annotations using the OpenAnnotation model.
 Thanks to Michel Dumontier and Jin-Dong Kim for help.
 
 Original annotations we are trying to model, in JSON:
-# {"id":"T13","span":{"begin":1304,"end":1309},"obj":"Protein"}
-# {"id":"E1","span":{"begin":1324,"end":1333},"obj":"Positive_regulation"}
-# {"id":"R10","pred":"themeOf","subj":"T13","obj":"E1"}
+{"id":"T13","span":{"begin":1304,"end":1309},"obj":"Protein"}
+{"id":"E1","span":{"begin":1324,"end":1333},"obj":"Positive_regulation"}
+{"id":"R10","pred":"themeOf","subj":"T13","obj":"E1"}
 
 > @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 > @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
