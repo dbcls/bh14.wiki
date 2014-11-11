@@ -73,9 +73,9 @@ SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
 
 Aligning OGO with CDAO+RO
 ```
-* ogo:HomologousCluster subClassOf cdao:EvolutionaryNode
-* ogo:Cluster subClassOf cdao:SpeciationNode ** orthologous cluster
-* ogo:ParalogousCluster subClassOf cdao:DuplicationNode
+* ogo:HomologousCluster subClassOf cdao:EvolutionaryNode ** or Node
+* ogo:Cluster subClassOf cdao:SpeciationNode ** orthologous cluster, or Node
+* ogo:ParalogousCluster subClassOf cdao:DuplicationNode ** or Node
 * ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
 ```
 
