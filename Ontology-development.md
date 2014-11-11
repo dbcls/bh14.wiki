@@ -28,7 +28,7 @@
         * https://dl.dropboxusercontent.com/u/17348116/cyto-transformation.png
 
 ## Inter-species interaction ontology - data survey and ontology design 
-(Mas Kot, AI, Sayaka, Erick [interested])
+(Mas Kot, AI, Sayaka, T Toki, Erick [interested])
   * Mainly focusing on chemical ecology, e.g., insect-plant chemical interactions
     * InsectInDB: Insect Interaction Database http://insect-plant.org/
     * Will be published soon.
