@@ -66,6 +66,8 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * consider use of URIs, blank nodes, or UUID
 
+* **Provide a way to obtain a subset (subgraph) of RDF triples.** UniProt provides a away to export the subset by searching with a Keyword (like TaxID=9606) in RDF format. Sometime released whole RDF files are too large to handle in personal computer. 
+
 #References#
 
 - **The RDF foundry: call for an initiative to build enhanced RDF resources for biological data integration** DOI: 10.1145/1988688.1988757 Conference: Proceedings of the International Conference on Web Intelligence, Mining and Semantics, WIMS 2011, Sogndal, Norway, May 25 - 27, 2011
