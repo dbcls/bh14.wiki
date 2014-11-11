@@ -46,7 +46,9 @@
   * However some data seems old and some information seems missing.
   * Added missing information based on ICD-10 Version:2010.
   * Completed four digits ID such as B17.9.
-  * This is an example (a bit fake for license, sorry).
+  * ![four_digits_venn_diagram](http://www.fastpic.jp/images.php?file=5289875857.png)
+  * This is an example for WHO-derived data (a bit fake for license).
+    * These 9029 data use ```dcterms:hasVersion  "2010" ``` to distinguish.
 
 ```
 @prefix bf:    <http://bibframe.org/vocab/> .
