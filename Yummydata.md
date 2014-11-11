@@ -1,32 +1,34 @@
 #Context
 Yummydata has been initiated at bh12. See https://github.com/dbcls/bh12/wiki/Yummy-data, https://github.com/dbcls/bh13/wiki/Yummydata
 
-# Objective & Background
+#Objective & Background
 Aim: monitor [...] lifesciences sparql endpoints.
 See https://github.com/dbcls/bh13/wiki/Yummydata
 
-# People
+#People
 
     Andrea Splendiani (bh13)
     Yasunori Yamamoto (bh13, bh14)
     Thierry Lombardot (bh14)
+    ...
 
-# State of the art
+#State of the art
 
 ...no sparql endpoint monitoring resource dedicated to lifesciences exist as of Nov 2014 (? sure?`to check! ?)
 
 Existing general-purpose sparql endpoint monitoring:
 - [sparqles @ okfn website](http://sparqles.okfn.org/availability) (down as of 2014-11-11) - [paper](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf)
 
-# code review
+#Code review
 status end bh13:
 - using maven
 - backend using scala
 - frontend using php (sparqllib.php) and javascript (sgvizler/d3)
 => bh14: replace vizu with d3sparql?
 
-# Webpage and source code
+# Webpage, doc and source code
 * [Git](https://github.com/sgtp/yummydata)
+* documentation: http://ceur-ws.org/Vol-952/paper_44.pdf (date?)
 * ??? re-use www.yummydata.org (down as of 2014-11-11)
 * temporary webpage setup on openshift: http://test-yummydata.rhcloud.com/
 
