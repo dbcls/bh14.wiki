@@ -92,6 +92,15 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 * ogo:Gene replaced by orthology:Gene
 ```
 
+#### From OrthO to orthology(CDAO,RO)  ####
+```
+* orth:HomologGroup equivalentClass orthology:HomologsCluster
+* orth:OrthologGroup equivalentClass orthology:OrthologsCluster 
+* orth:ParalogGroup equivalentClass orthology:ParalogsCluster 
+* orth:taxon subClassOf ro:RO_0002162 ** in taxon
+* orth:Gene equivalentClass orthology:Gene
+```
+
 ## RDF representation of ortholog datasets ##
 
 * [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
