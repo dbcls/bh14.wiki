@@ -77,7 +77,7 @@ orthology:EvolutionaryNode subClassOf (cdao:Node and has only cdao:cladogeneticC
 orthology:DuplicationNode subClassOf (cdao:EvolutionaryNode and has only cdao:geneDuplication)
 orthology:SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
 orthology:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation between cluster and a member (cluster or gene)
-orthology:isHomolog subProperty of roRO_0002350
+orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 ```
 
 #### From OGO to orthology(CDAO,RO)  ####
