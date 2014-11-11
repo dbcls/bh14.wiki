@@ -86,7 +86,7 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 * ogo:ParalogousCluster subClassOf orthology:ParalogsCluster 
 * ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
 * ogo:hasHomologous equivalentTo orthology:hasHomologous
-* ogo:Gene subClassOf orthology:Gene
+* ogo:Gene equivalentTo orthology:Gene
 ```
 
 ## RDF representation of ortholog datasets ##
