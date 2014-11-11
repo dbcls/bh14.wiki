@@ -1,10 +1,6 @@
-Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF. 
-
-**Are we aiming to publish this in PLoS CB?**
-
-_--> yes!_
-
-michel thoughts: https://docs.google.com/document/d/1YgQabYiZio1RB2wxEvMlV8gXY9dxZ5C6LHzqFM-pxts/edit
+* Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF. 
+* We aim at publishing the rules in PLoS CB
+* michel thoughts: https://docs.google.com/document/d/1YgQabYiZio1RB2wxEvMlV8gXY9dxZ5C6LHzqFM-pxts/edit
 
 #Before writing your rule, please read:#
 
