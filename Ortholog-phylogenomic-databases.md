@@ -122,7 +122,7 @@ ex:Z1 a orth:Gene ;
       orth:organism ex:Z .
 ```
 
-* Inference rule by SPARQL
+* Inference rule written in SPARQL
 ```
 PREFIX orth: <http://purl.jp/bio/11/orth#>
 PREFIX ex: <http://example.org/>
