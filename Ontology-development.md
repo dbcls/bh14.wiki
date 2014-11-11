@@ -25,6 +25,7 @@
     * Would visualization using KEGG BRITE format and KegHier help curation?
         * http://www.kegg.jp/kegg/download/kegtools.html
     * Would visualization using Cytoscape help curation?
+        * https://dl.dropboxusercontent.com/u/17348116/cyto-transformation.png
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
