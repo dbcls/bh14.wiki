@@ -4,6 +4,7 @@ To assist SPARQL query construction, we use a labeled and weighted multigraph
 whose nodes correspond to classes and edges correspond to predicates.
 To construct such graph, we uses "SPARQL Builder Metadata" 
 that is a metadata for SPARQL endpoint and its dataset.
+The goal of this page is to extract required vocabularies .
 
 ## Vocabularies for Required Metadata
 
