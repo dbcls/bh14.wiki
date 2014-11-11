@@ -19,9 +19,10 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * **Rule 1: publish the scheme of your data** The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while trying querying blindly your data.
 
   * this would be an ontology and could (should?) be published in OWL? -- RH
-* **Rule x: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
-* **Rule x: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
+* **Rule 2: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
+
+* **Rule 3: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
   * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
 
