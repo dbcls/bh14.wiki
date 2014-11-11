@@ -244,11 +244,26 @@ Results
 * z2 => x1, x2, y2, y1, w2
 
 ### Using the common ontology ###
-All pairs of orthologs in OGO datasets (using orthology ontology)
+All pairs of orthologs  (using orthology ontology)
 ```
 SELECT ?gene1 ?gene2
 WHERE { 
 ?cluster2 rdf:type/rdfs:subClassOf orthology:OrthologsCluster.
+?cluster2 orthology:hasHomologous ?cluster3.
+?cluster2 orthology:hasHomologous ?cluster4.
+?cluster3 orthology:hasHomologous* ?gene1.
+?cluster4 orthology:hasHomologous* ?gene2.
+?gene1 rdf:type orthology:Gene.
+?gene2 rdf:type orthology:Gene.
+FILTER( ?cluster3 != ?cluster4).
+}
+```
+
+All pairs of paralogs (using orthology ontology)
+```
+SELECT ?gene1 ?gene2
+WHERE { 
+?cluster2 rdf:type/rdfs:subClassOf orthology:ParalogsCluster.
 ?cluster2 orthology:hasHomologous ?cluster3.
 ?cluster2 orthology:hasHomologous ?cluster4.
 ?cluster3 orthology:hasHomologous* ?gene1.
