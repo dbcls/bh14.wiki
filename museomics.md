@@ -5,6 +5,7 @@ Other related resource (in Japanese): https://sites.google.com/site/museumbioinf
 
 ## progress
 * day1: listing related resource and ontology
+* day2: checking geography ontology (isotope)
 
 ## Topics
 ### integration of ancient biomolecular data and archeological records 
