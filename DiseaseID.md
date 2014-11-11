@@ -42,12 +42,21 @@
 
 ## Progress
 ### 2014-11-10
-  * Although bioPortal has developed ICD-10 RDF data, some data seems old and some information seems missing.
+  * BioPortal has developed ICD-10 RDF data (Many thanks to BioPortal!).
+  * However some data seems old and some information seems missing.
   * Added missing information based on ICD-10 Version:2010.
-  * Completed for four digits in ICD-10.
+  * Completed four digits ID such as B17.9.
   * This is an example (a bit fake for license, sorry).
 
 ```
+@prefix bf:    <http://bibframe.org/vocab/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix umls:  <http://bioportal.bioontology.org/ontologies/umls/> .
+@prefix dcterms:   <http://purl.org/dc/terms/> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+
 <http://purl.bioontology.org/ontology/ICD10/B**.*>
         a   owl:Class ; 
         dcterms:hasVersion  "2010" ;
