@@ -37,4 +37,4 @@ Next discussion will be held at Wed. night (before dinner).
 * takeru
 * shinya
 * shu
-* ...
+* maskot
