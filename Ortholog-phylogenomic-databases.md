@@ -47,6 +47,12 @@ obo:SO_0000855 # owl:Class "orthologous_region"
 ncit:C48811 # owl:Class "Orthologous"
 ncit:C28709 # owl:Class "Homologous Gene"
 ncit:C28708 # owl:Class "Orthologous Gene"
+ro:RO_HOM0000001 # owl:ObjectProperty "in homology relation with"
+ro:RO_HOM0000017 # owl:ObjectProperty "in orthology relation with"
+ro:RO_HOM0000011 # owl:ObjectProperty "in paralogy relation with"
+ro:RO_HOM0000020 # owl:ObjectProperty "in 1 to 1 orthology relation with" pairwise relation
+ro:RO_HOM0000036 # owl:ObjectProperty "in many to many homology relation with" pairwise relation, historical homology that involves two members of a larger set of homologs.
+ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" pairwise relation, Orthology that involves two genes that experienced duplications more recent than the species split that created them..
 ```
 
 * Integration of OGO into CDAO and RO (in progress)
