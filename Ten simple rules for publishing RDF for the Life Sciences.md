@@ -46,6 +46,8 @@ LJGC: Not sure about this rule. This is not particular for RDF data publication 
 1. Option: get long-term funding for the resource which allows hiring staff for fixing problems and curating data.
 2. Option: In the absence of long-term funding: make your dataset a community resource EARLY ON; build a community around the idea that the data is created by the community, for the community, and that you are "stewarding" the data for the community. Release the code you developed around the resource early on. Pointer: Bio2RDF
 
+* **Rule 10: allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats.
+
  * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
   * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
