@@ -22,7 +22,7 @@ Existing general-purpose sparql endpoint monitoring:
 #Code review
 status end bh13:
 - using maven
-- backend using scala
+- backend using scala and jena-fuseki
 - frontend using php (sparqllib.php) and javascript (sgvizler/d3)
 => bh14: replace vizu with d3sparql?
 
