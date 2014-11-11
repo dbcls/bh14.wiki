@@ -34,10 +34,11 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
 * Leiden Open Variant Databases (LOVD)
   * Human Variome Project InSiGHT databases: [http://insight-group.org/variants/database/](http://insight-group.org/variants/database/)
 * HGMD (commercial, but widely used) -- plan of RDFization in Tohoku Medical Megabank
-* Thomson Reuters Gene Variant Database (commercial) -- completion of RDFization in Tohoku Medical Megabank but revision will be done. (Shigemoto-san, Takano-san, Soichi).
+* Thomson Reuters Gene Variant Database (commercial) -- completion of RDFization in Tohoku Medical Megabank but revision is required.
  * sharing current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
- * 
-
+ * [GVDB variation schema](https://docs.google.com/drawings/d/1dPQPktjwHrgJ9szVvVVL4hssNLeIphESrduCYhgmroc/edit?usp=sharing) (Shigemoto-san, Takano-san, Soichi)
+ * RDFization of Thomson Reuters GVDB
+ * Usecase of RDF of Thomson Reuters GVDB
 
 ### Tools
 * AnnoVar variant annotation tool: [http://www.openbioinformatics.org/annovar/](http://www.openbioinformatics.org/annovar/)
