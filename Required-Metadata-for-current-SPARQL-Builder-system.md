@@ -1,4 +1,4 @@
-## Required Metadata for current SPARQL Builder system
+## Vocabularies for Required Metadata
 
 * From Service Description (sd:)
 * From VoID (void:)
