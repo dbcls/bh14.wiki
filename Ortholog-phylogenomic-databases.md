@@ -168,7 +168,7 @@ ex:Y2 orth:ortholog ex:X2, ex:Z1 .
 ex:Z1 orth:ortholog ex:X1, ex:X2, ex:Y1, ex:Y2 .
 ```
 
-### Queries for OGO datasets ###
+### For OGO datasets ###
 
 All pairs of paralogs (using OGO ontology)
 
@@ -240,6 +240,7 @@ Results
 * z1 =>y2, x1, x2, y1, w1
 * z2 => x1, x2, y2, y1, w2
 
+### Using the common ontology ###
 All pairs of orthologs in OGO datasets (using orthology ontology)
 ```
 SELECT ?gene1 ?gene2
