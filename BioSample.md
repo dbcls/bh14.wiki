@@ -17,5 +17,7 @@ Number of BioSample ID in each DB.
 * SAMD=        0
 * SAME= 2,722,371 
 
-
+Example of BioSample URI in each DB
+* NCBI= [[http://www.ncbi.nlm.nih.gov/biosample?term=SAMD00005257]]
+* DDBJ= [[http://trace.ddbj.nig.ac.jp/BSSearch/biosample?acc=SAMD00005257]]
 
