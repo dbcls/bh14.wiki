@@ -32,7 +32,7 @@ Some portions of this page have been translated from [[the Japanese version|http
 * Usually you need to edit the file to be tailored to your needs, such as defining URI patterns for a primary key.
 
 ## Dumping RDF file
-` ./dump-rdf -o dump.nt ./mapping.ttl `
+` ./dump-rdf -f N3 -o dump_rdf.nt ./mapping.ttl `
 * Supported formats are “TURTLE”, “RDF/XML”, “RDF/XML-ABBREV”, “N3”, and “N-TRIPLE”(default).
 
 ## Unsupported SPARQL keywords
