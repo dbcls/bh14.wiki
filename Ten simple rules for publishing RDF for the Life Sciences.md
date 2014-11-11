@@ -1,7 +1,10 @@
-* Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF. 
+* Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF (do not forget to add your name!)
 * We aim at publishing the rules in PLoS CB
 * michel thoughts: https://docs.google.com/document/d/1YgQabYiZio1RB2wxEvMlV8gXY9dxZ5C6LHzqFM-pxts/edit
 
+
+**Authors:** Erick Antezana, Robert Hoehndorf, ...
+ 
 #Before writing your rule, please read:#
 
 http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
