@@ -83,6 +83,7 @@ Aligning OGO with CDAO+RO
 * ogo:Cluster subClassOf cdao:SpeciationNode ** orthologous cluster, or Node
 * ogo:ParalogousCluster subClassOf cdao:DuplicationNode ** or Node
 * ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
+* ogo:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation between cluster and a member (cluster or gene)
 ```
 
 ## RDF representation of ortholog datasets ##
