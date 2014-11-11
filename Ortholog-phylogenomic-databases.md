@@ -49,12 +49,13 @@ ncit:C28709 # owl:Class "Homologous Gene"
 ncit:C28708 # owl:Class "Orthologous Gene"
 ```
 
-* Integration of OGO into CDAO (preliminary work, please comment)
+* Integration of OGO into CDAO and RO (in progress)
 
-Goal: Representing OGO orthology-related clusters as CDAO Trees.
+Goal: Representing OGO orthology-related clusters in the CDAO+RO ontological framework
 
-CDAO provides clases for representing Trees, which have Nodes and Edges.
-CDAO provides clases for representing EvolutionaryChanges: speciation and gene duplication.
+CDAO provides classes for representing Trees, which have Nodes and Edges.
+CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
+RO provides a standardized set obf properties.
 
 Possible extensions to CDAO or candidate classes for orthology ontology
 
@@ -70,11 +71,12 @@ DuplicationNode subClassOf (cdao:EvolutionaryNode and has only cdao:geneDuplicat
 SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
 ```
 
-Integration of OGO into the extended CDAO
+Aligning OGO with CDAO+RO
 ```
--	ogo:HomologousCluster subClassOf cdao:EvolutionaryNode
--	ogo:Cluster subClassOf cdao:SpeciationNode ** orthologous cluster
--	ogo:ParalogousCluster subClassOf cdao:DuplicationNode
+* ogo:HomologousCluster subClassOf cdao:EvolutionaryNode
+* ogo:Cluster subClassOf cdao:SpeciationNode ** orthologous cluster
+* ogo:ParalogousCluster subClassOf cdao:DuplicationNode
+* ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
 ```
 
 ## RDF representation of ortholog datasets ##
