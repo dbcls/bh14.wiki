@@ -82,7 +82,6 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
         * _Blank
         *    Frequency		3
         *    Represent 		1
-
         * _Blank
         *    Frequency		5
         *    Represent		0
