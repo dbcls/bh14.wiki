@@ -74,7 +74,12 @@
     * Useful websites (thanks Erick)
       * https://www.nceas.ucsb.edu/interactionweb/resources.html
       * http://www.phi-base.org/
-
+    * Literature survey
+      * insect-insect interaction: 1 paper
+      * insect-plant interaction: 43 papers (or reviews)
+      * insect-microbe interaction: 8 papers (or reviews)
+      * plant-microbe interaction: 2 papers (or reviews)
+      * insect-plant-microbe interaction: 5 papers (or reviews)
 ## Work on the FALDO paper 
 (Peter) 
   * http://biorxiv.org/content/early/2014/02/02/002121 (preprint) 
