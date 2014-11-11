@@ -6,7 +6,7 @@ On Wednesday (Nov 12th), we will visit temples nearby and have a short boat trip
  * Visit Entsu-in temple
  * Visit Zuigan-ji temple
  * Visit Godai-do
- * [Entsu-n, ZUigan-ji, and Godai-do](http://www.matsushima-kanko.com/en/zekkei.html)
+ * [Entsu-in, ZUigan-ji, and Godai-do](http://www.matsushima-kanko.com/en/zekkei.html)
 * 11:00 Outward boat from Godai-do pier (Note: not Matsushima central pier).
 * 11:30 Katsura-jima island
 * 12:00 BBQ at Pension Starboard (43 people) and Pension Oniga-Hama (25 people).
