@@ -18,13 +18,13 @@ Number of BioSample ID in each DB.
 * SAME= 2,722,371 
 
 Example of BioSample URI in each DB
-* SAMD00005257
+
+SAMD00005257
 * NCBI= [[http://www.ncbi.nlm.nih.gov/biosample?term=SAMD00005257]]
 * DDBJ= [[http://trace.ddbj.nig.ac.jp/BSSearch/biosample?acc=SAMD00005257]]
 * EBI= No sample found
 
-
-* SAMN00000002
+SAMN00000002
 * NCBI= [[http://www.ncbi.nlm.nih.gov/biosample?term=SAMN00000002]]
 * DDBJ= No sample found
 * EBI= No sample found
