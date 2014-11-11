@@ -58,10 +58,6 @@ ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" 
 ### Proposal ###
 Use CDAO+RO as central ontologies.
 
-* Integration of OGO into CDAO and RO (in progress)
-
-Goal: Representing OGO orthology-related clusters in the CDAO+RO ontological framework
-
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
 RO provides a standardized set obf properties.
@@ -73,6 +69,7 @@ Possible extensions to CDAO or candidate classes for orthology ontology
 * New class DuplicationNode for nodes which duplication events are associated with.
 * New class SpeciationNode for nodes which speciation events are associated with.
 
+
 ```
 orthology:GeneTree subClassOf (cdao:RootedTree and has only  (Gene or EvolutionaryNode or cdao:DirectedEdge))
 orthology:EvolutionaryNode subClassOf (cdao:Node and has only cdao:cladogeneticChanges)
@@ -82,7 +79,7 @@ orthology:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation betw
 orthology:isHomolog subProperty of roRO_0002350
 ```
 
-Aligning OGO with orthology(including CDAO+RO)
+#### From OGO into CDAO and RO  ####
 ```
 * ogo:HomologousCluster subClassOf orthology:EvolutionaryNode 
 * ogo:Cluster subClassOf orthology:SpeciationNode ** orthologous cluster
