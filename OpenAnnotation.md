@@ -11,10 +11,4 @@ Original annotations we are trying to model, in JSON:
 
 (code block insertion not working for me, will update later.)
 
-Basic idea: use named graphs for the "content" of text annotations and associate to specific spans of text as defined by the OpenAnnotation model. One teaser:
-
-> <PubMed-1134658-0-E1> {
->  <PubMed-1134658-0-SR2> sio:refers-to <R10> . # Should this be some other relation? denotes? sio:represents? introduces?
->  <R10> a genia:Positive_regulation .
->  <PubMed-1134658-0-T13> genia:themeOf <R10>  .
-> }
+Basic idea: use named graphs for the "content" of text annotations and associate to specific spans of text as defined by the OpenAnnotation model. 
