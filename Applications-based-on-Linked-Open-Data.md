@@ -51,3 +51,6 @@ Other TODOs
 * BioMinder visualization
 * YummyData visualization
 * SPARQL endpoint metadata visualization/documentation
+  * sorted required metadata out for current SPARQL Builder system from SPARQL Builder metadata
+    * From Service Description (sd:)
+       * aaa 
