@@ -7,7 +7,7 @@ Number of BioSample ID in each DB.
 * SAMD = DDBJ BioSample
 * SAME = EBI BioSample
 
-These samples are unique among three BioSample DB.
+These samples are unique among three BioSample DBs.
 
 ### NCBI BioSample DB (Nov. 10) 
 * SAMN= 2,565,639 
