@@ -198,7 +198,7 @@ Results
 * w1=>z2, w2
 
 All pairs of paralogs in OGO datasets (using orthology ontology)
-
+```
 SELECT ?gene1 ?gene2
 WHERE { 
 ?cluster2 rdf:type/rdfs:subClassOf orthology:DuplicationNode.
@@ -210,6 +210,7 @@ WHERE {
 ?gene2 rdf:type ogo2:Gene.
 FILTER( ?cluster3 != ?cluster4).
 }
+```
 
 All pairs of orthologs (using OGO ontology)
 ```
@@ -239,7 +240,7 @@ Results
 * z2 => x1, x2, y2, y1, w2
 
 All pairs of orthologs in OGO datasets (using orthology ontology)
-
+```
 SELECT ?gene1 ?gene2
 WHERE { 
 ?cluster2 rdf:type/rdfs:subClassOf orthology:SpeciationNode.
@@ -251,4 +252,4 @@ WHERE {
 ?gene2 rdf:type ogo2:Gene.
 FILTER( ?cluster3 != ?cluster4).
 }
-
+```
