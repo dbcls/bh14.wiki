@@ -169,7 +169,7 @@ ex:Z1 orth:ortholog ex:X1, ex:X2, ex:Y1, ex:Y2 .
 
 Queries for OGO datasets
 
-All pairs of paralogs (using OGO)
+All pairs of paralogs (using OGO ontology)
 
 ```
 PREFIX ogo: <http://miuras.inf.um.es/ontologies/swit/OGO.owl#>
@@ -197,7 +197,7 @@ Results
 * z1 =>z2, w2
 * w1=>z2, w2
 
-All pairs of paralogs to OGO datasets (using orthology)
+All pairs of paralogs in OGO datasets (using orthology ontology)
 
 SELECT ?gene1 ?gene2
 WHERE { 
@@ -211,7 +211,7 @@ WHERE {
 FILTER( ?cluster3 != ?cluster4).
 }
 
-All pairs of orthologs (using OGO)
+All pairs of orthologs (using OGO ontology)
 ```
 PREFIX ogo: <http://miuras.inf.um.es/ontologies/swit/OGO.owl#>
 PREFIX ogo2: <http://miuras.inf.um.es/ontologies/OGO.owl#>
@@ -238,7 +238,7 @@ Results
 * z1 =>y2, x1, x2, y1, w1
 * z2 => x1, x2, y2, y1, w2
 
-All pairs of orthologs to OGO datasets (using orthology)
+All pairs of orthologs in OGO datasets (using orthology ontology)
 
 SELECT ?gene1 ?gene2
 WHERE { 
