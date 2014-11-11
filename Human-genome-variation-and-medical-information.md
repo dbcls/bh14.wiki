@@ -29,7 +29,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 
 ## Existing databases & tools
 ### Databases
-* NCBI ClinVar
+* NCBI ClinVar -- 
    the relationships among human variations and phenotypes (human health status).
   * [TOP] http://www.ncbi.nlm.nih.gov/clinvar/
   * [HELP] http://www.ncbi.nlm.nih.gov/clinvar/docs/help/
