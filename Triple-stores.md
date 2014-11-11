@@ -59,3 +59,21 @@ Joachim
    *  installed Elasticsearch and Hadoop
    *  installed Jena (TDB store), Virtuoso and 4store (comparison)
    *  test loaded some PubChemRDF into the triple stores
+
+### Day 2
+
+*  SPARQL endpoint monitoring/QA
+   *  replace Yummydata's visualization with d3sparql (still evaluating)
+   *  old Yummydata site is not available; temporarily (?) deployed to OpenShift (Paas)
+*  federated SPARQL query benchmarking
+   *  started implementing a SPARQL query builder (in Java)
+*  D2R
+   *  encountered that D2R's query optimization is sub-par
+   *  exploring other solutions (Sparqlify -- some bugs, but better approach; requested evaluation copy of commercial tool Ultrawrap)
+   *  configured D2R to interface with MEDLINE tables; run some test queries
+*  on-the-fly RDFization (for SPARQL queries)
+   *  discussed best-strategies about indexing of VCF data components (Lucene, tabix, B-trees, ...)
+   *  explored parsing VCF in Ruby using HTS via JRuby
+*  RDF in NoSQL
+   *  configured Hadoop & Hive
+   *  converted more PubChemRDF into JSON-LD; loaded into Hive and run some test queries
