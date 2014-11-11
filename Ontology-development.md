@@ -12,7 +12,7 @@
      * And the SPARQL endpoint is at http://www.genome.jp/sparql/reactionontology
      * Will be presented at the upcoming GIW conference in Tokyo http://www.jsbi.org/giw2014/list-of-accepted-papers/
      * Will be published as a paper soon (Dec 2014).
-  * The issues 
+  * The issues (Day 1)
     * header unification (piero: -> transformation:)
     * Manual curation is a daunting task. We would like to do something.
       * Visualize it for easier curation?
@@ -20,6 +20,10 @@
         * A file per class
         * A file per class-class relationship
     * Useful tools? Genes to the transformation terms? Any others?
+  * The issues (Day 2)
+    * File separation was done.
+    * Visualization using KEGG BRITE format and KegHier
+        * http://www.kegg.jp/kegg/download/kegtools.html
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
