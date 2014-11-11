@@ -64,3 +64,5 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 - **Best Practice Recipes for Publishing RDF Vocabularies** W3C Working Group Note 28 August 2008.
 
 - **Linked Data: Evolving the Web into a Global Data Space (1st edition)**. Synthesis Lectures on the Semantic Web: Theory and Technology, 1:1, 1-136. Morgan & Claypool.
+
+- Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
