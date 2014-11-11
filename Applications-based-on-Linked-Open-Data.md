@@ -30,6 +30,7 @@
 
 * SPARQL endpoint -> Metadata
  * sparql_builder.js (client module)
+   * beta-version(http://www.sparqlbuilder.org/dist/)
  * sparql_visualizer.js (client module)
 
 * RDF minder (Bio [GapMinder](http://www.gapminder.org))
