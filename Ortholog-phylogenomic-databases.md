@@ -57,10 +57,11 @@ CDAO provides clases for representing Trees, which have Nodes and Edges.
 CDAO provides clases for representing EvolutionaryChanges: speciation and gene duplication.
 
 Possible extensions to CDAO or candidate classes for orthology ontology
-New class Gene Tree, which would represent phylogenetic tree. 
-New class EvolutionaryNode, which would represent nodes in Gene Trees
-New class DuplicationNode for nodes which duplication events are associated with.
-New class SpeciationNode for nodes which speciation events are associated with.
+
+* New class Gene Tree, which would represent phylogenetic tree. 
+* New class EvolutionaryNode, which would represent nodes in Gene Trees
+* New class DuplicationNode for nodes which duplication events are associated with.
+* New class SpeciationNode for nodes which speciation events are associated with.
 
 ```
 GeneTree subClassOf (cdao:Tree and has only  (Gene or EvolutionaryNode or cdao:DirectedEdge))
