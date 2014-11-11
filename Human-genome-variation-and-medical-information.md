@@ -14,13 +14,13 @@ GENE:HGVSvariant
 ```
 
 # Efforts to integrate variant information
-* [http://myvariant.info/](myvariant.info)<br>
+* [http://myvariant.info/](http://myvariant.info)<br>
 Combines all information from many sources, linked to genomic location<br>
-dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwassnps (15,030), cosmic (1,024,759), docm (1,119), snpedia (5,905), EMVClass (12,066)
+dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWASsnps (15,030), COSMIC (1,024,759), docm (1,119), SNPedia (5,905), EMVClass (12,066)
 * [H-InvDB](http://www.h-invitational.jp/) and converted to RDF
  * SPARQL end point: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
  * https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf
-* GEMINI (https://github.com/arq5x/gemini) -- a database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
+* [GEMINI](https://github.com/arq5x/gemini) -- a database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
 * Ensembl variation data definition is [here](http://asia.ensembl.org/info/genome/variation/index.html).  
  * ["source" comes from several databases](http://asia.ensembl.org/info/genome/variation/sources_documentation.html).  
  * [KEGG medicus](http://www.kegg.jp/kegg/medicus.html) may be the one clinical annotation database.  
