@@ -24,6 +24,7 @@
 * Course on coral genomics: http://cdhc.noaa.gov/education/coral_genomics.aspx
 * Sealife Base: http://www.sealifebase.org/
 * Fishbase: http://www.fishbase.org/
+* PaleoDB: http://fossilworks.org/
 
 # Data availablibility
 * Coral Reef Temperature Anomaly Database (CoRTAD): ftp://ftp.nodc.noaa.gov/pub/data.nodc/cortad/
