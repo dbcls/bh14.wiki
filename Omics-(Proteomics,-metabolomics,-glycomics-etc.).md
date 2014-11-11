@@ -31,6 +31,7 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
           -> Peptide 
           -> Ontology Term 
     
+      -> Starting with Solr implementation (https://github.com/psi-proxi/server)
 
 ## G4-3. RDF representation of Protein Expression databases.
    
