@@ -8,7 +8,6 @@
 * Extraction of metadata (classes, predicates, etc) of RDF data and its applications (ex. visualization, SPARQL Builder , federated search, etc ) (Atsuko, Yasunori)
   * Metadata for SPARQL endpoint: SPARQLBuilder metadata specification http://www.sparqlbuilder.org/doc/?page_id=20
   * Stored metadata http://tm.dbcls.jp/tdp/
-* improvement of JS for SPARQL Builder (http://www.sparqlbuilder.org/sb.html)
 * graphical queries (SPARQLGraph)
 
 ## 2014-11-10 brain storming
@@ -40,3 +39,10 @@
   * visualization
    * data selection
    * parameter setting (slider)
+
+
+## 2014-11-11 hack hack hack
+
+* BioJS + D3SPARQL + TogoStanza plan
+* improvement of JS for SPARQL Builder (http://www.sparqlbuilder.org/sb.html)
+
