@@ -53,14 +53,15 @@ LJGC: This is similar to the previous rule, they can probably be merged.
  * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
   * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
+* **Rule 8: Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, etc.)
+
 * provide a VoID dataset description 
  -> see HCLS profile
 
 * make your scripts open source and free for others to modify and improve
  -> see Bio2RDF
   * this seems to be focused on a rather narrow use-case; who publishes scripts behind a database?
-
-* get a point about tooling
+-> nobody
 
 * include the following rdf:type, rdfs:labels, rdfs:comment, owl:versionInfo, terms:license, ...
 
