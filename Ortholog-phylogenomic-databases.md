@@ -83,7 +83,7 @@ Integration of OGO into the extended CDAO
 
 ## SPARQL and phylogenetic tree ##
 
-![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny3.png)
+![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny2.png)
 
 Q: Which ones are orthologs of X1?
 
