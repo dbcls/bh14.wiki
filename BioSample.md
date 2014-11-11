@@ -4,14 +4,14 @@ Metadata accompanying to the DNA sequences (genome, metagenome, host conditions 
 
 Number of BioSample ID in each DB.
 ### NCBI (Nov. 10) 
-* SAMN=2,565,639 
+* SAMN= 2,565,639 
 * SAMD=   13,045
 * SAME=  230,838
 
 ### EBI (May 06)   
-* SAMN=  306,702
+* SAMN= 306,702
 * SAMD=        0
-* SAME=2,722,371 
+* SAME= 2,722,371 
 
 
 
