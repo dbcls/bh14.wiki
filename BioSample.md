@@ -23,4 +23,11 @@ Example of BioSample URI in each DB
 * DDBJ= [[http://trace.ddbj.nig.ac.jp/BSSearch/biosample?acc=SAMD00005257]]
 * EBI= No sample found
 
+* SAMN00000002
+* NCBI= [[http://www.ncbi.nlm.nih.gov/biosample?term=SAMN00000002]]
+* DDBJ= No sample found
+* EBI= No sample found
+
+
+
 
