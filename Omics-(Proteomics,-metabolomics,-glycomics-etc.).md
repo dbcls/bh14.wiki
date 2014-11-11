@@ -7,6 +7,7 @@
 
      -> trying to  map text to control vocabulary terms. Posible solutions is interaction by command line for the 
        users. 
+   * Conversion of metabolomics data (Keio IAB standard Excel format, and output of Keio MasterHands software) to mzTab is complete. Gives warnings, but passes mzTab checker without error.
 
 ## G4-2. PROXI Specification
 
