@@ -24,6 +24,7 @@
     * File separation was done.
     * Visualization using KEGG BRITE format and KegHier
         * http://www.kegg.jp/kegg/download/kegtools.html
+    * Visualization using Cytoscape would help?
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
