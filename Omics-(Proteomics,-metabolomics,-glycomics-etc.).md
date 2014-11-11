@@ -10,10 +10,10 @@
    * Conversion of metabolomics data (Keio IAB standard Excel format, and output of Keio MasterHands software) to mzTab is complete. Gives warnings, but passes mzTab checker without error.
 
    * Plan to develop a command line tool to add annotations about molecules from various databases:
-* KEGG, ChEMBL, CAS IDs
+* KEGG, ChEMBL, CAS, PubChem IDs
 * SMILES, InChI formulae
 * Rhea reactions?
-* * KEGG Pathway, BRITE hierarchy?
+* KEGG Pathway, BRITE hierarchy?
 
 ## G4-2. PROXI Specification
 
