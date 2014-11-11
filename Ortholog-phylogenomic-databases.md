@@ -55,6 +55,8 @@ ro:RO_HOM0000020 # owl:ObjectProperty "in 1 to 1 orthology relation with" pairwi
 ro:RO_HOM0000036 # owl:ObjectProperty "in many to many homology relation with" pairwise relation, historical homology that involves two members of a larger set of homologs.
 ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" pairwise relation, Orthology that involves two genes that experienced duplications more recent than the species split that created them..
 ```
+### Proposal ###
+Use CDAO+RO as central ontologies.
 
 * Integration of OGO into CDAO and RO (in progress)
 
