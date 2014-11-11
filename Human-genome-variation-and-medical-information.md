@@ -21,6 +21,9 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
  * SPARQL end point: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
  * https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf
 * GEMINI (https://github.com/arq5x/gemini) -- a database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
+* Ensembl Variation data definition is here(http://asia.ensembl.org/info/genome/variation/index.html).  
+ * "source" comes from several databases (http://asia.ensembl.org/info/genome/variation/sources_documentation.html).  
+ * kegg medicus(http://www.kegg.jp/kegg/medicus.html) may be the one clinical annotation database.  
 
 # Clinical annotation of variants
 
@@ -51,7 +54,7 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
  * Usecases
    * Preeclampsia (Satoshi, Soichi) (Disease specific data integration. Structuring knowledge about the disease is required firstly?)
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
-
+  * For checking the infomation of hereditary disease via genetic diagnosis.(Onami) -> constructing desease search  
 # Transcription start site representation (Riu & Shin & Yusuke)
  * Construction of RDF scheme for TSS information
  * DBTSS: DataBase of Transcritption Start Sites (http://dbtss.hgc.jp)
