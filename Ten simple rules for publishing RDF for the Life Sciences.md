@@ -23,7 +23,7 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 #Rules#
 
-* **Rule 1: publish the scheme of your data** The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while trying querying blindly your data.
+* **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" . Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while trying querying blindly your data.
 
   * this would be an ontology and could (should?) be published in OWL? -- RH
 
@@ -78,4 +78,4 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 - Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
 
-- 
+- the UniProt Consortium. (2013). "Update on activities at the Universal Protein Resource (UniProt) in 2013." Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
