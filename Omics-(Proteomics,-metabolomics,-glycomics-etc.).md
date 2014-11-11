@@ -21,20 +21,25 @@
 
    * Coding session:
 
-     -> Definitions of the schemas for spectra sharing using Avro. Entities already defined (Spectrum, Spectra, 
-       Ontolgy Terms.)(https://github.com/psi-proxi/schemas)
+     -> Definitions of the schemas for spectra, peptide and protein sharing. Tested of the Pride and GPMDB services
+        data using the current schema and they are fully complaint the schemas. Entities already defined (https://github.com/psi-proxi/schemas):
+          -> Spectrum
+          -> Protein
+          -> Peptide 
+          -> Ontology Term 
+    
 
 ## G4-3. RDF representation of Protein Expression databases.
    
    * List of Protein Expression Databases with web services.
 
      -> GPMDB (http://wiki.thegpm.org/wiki/GPMDB_REST)
-
+    
      -> nextProt (http://www.nextprot.org/rest/)
 
      -> PRIDE (http://wwwdev.ebi.ac.uk/pride/ws/archive/)
 
    * GPMDB to RDF to be map Protein Expression data in TOGO Genome Project. **Testing web services..** (Done)
     
-   * First version of the GPMDB2RDF tool to retrieve protein expression data.
+   * First version of the GPMDB2RDF tool to retrieve protein expression data. **(Done)**
 
