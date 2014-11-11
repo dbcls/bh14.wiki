@@ -31,6 +31,10 @@ Some portions of this page have been translated from [[the Japanese version|http
 ` ./generate-mapping -o mapping.ttl -u user1 -p pass jdbc:mysql://mysql.server.jp:3306/MEDLINE `
 * Usually you need to edit the file to be tailored to your needs, such as defining URI patterns for a primary key.
 
+## Dumping RDF file
+` ./dump-rdf -o dump.nt ./mapping.ttl `
+* Supported formats are “TURTLE”, “RDF/XML”, “RDF/XML-ABBREV”, “N3”, and “N-TRIPLE”(default).
+
 ## Unsupported SPARQL keywords
 
 * FROM
