@@ -16,6 +16,7 @@ Some portions of this page have been translated from [[the Japanese version|http
 * [[ARC2*|http://github.com/semsol/arc2/wiki]] (Cannot map to an ER model)
 * [[db2triples|https://github.com/antidot/db2triples]]
 * [[Triplify|http://triplify.org/Overview]]
+* [[Sparqlify|https://github.com/AKSW/Sparqlify]]
 * [[Ultrawrap|http://capsenta.com/architecture/]]
 * [[Virtuoso RDF View|http://virtuoso.openlinksw.com/whitepapers/relational%20rdf%20views%20mapping.html]]
 
