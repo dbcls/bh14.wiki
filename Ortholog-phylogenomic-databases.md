@@ -169,7 +169,7 @@ ex:Z1 orth:ortholog ex:X1, ex:X2, ex:Y1, ex:Y2 .
 
 Queries for OGO datasets
 
-All pairs of paralogs
+All pairs of paralogs (using OGO)
 
 ```
 PREFIX ogo: <http://miuras.inf.um.es/ontologies/swit/OGO.owl#>
@@ -197,7 +197,21 @@ Results
 * z1 =>z2, w2
 * w1=>z2, w2
 
-All pairs of orthologs
+All pairs of paralogs to OGO datasets (using orthology)
+
+SELECT ?gene1 ?gene2
+WHERE { 
+?cluster2 rdf:type/rdfs:subClassOf orthology:DuplicationNode.
+?cluster2 orthology:hasHomologous ?cluster3.
+?cluster2 orthology:hasHomologous ?cluster4.
+?cluster3 orthology:hasHomologous* ?gene1.
+?cluster4 orthology:hasHomologous* ?gene2.
+?gene1 rdf:type ogo2:Gene.
+?gene2 rdf:type ogo2:Gene.
+FILTER( ?cluster3 != ?cluster4).
+}
+
+All pairs of orthologs (using OGO)
 ```
 PREFIX ogo: <http://miuras.inf.um.es/ontologies/swit/OGO.owl#>
 PREFIX ogo2: <http://miuras.inf.um.es/ontologies/OGO.owl#>
@@ -223,4 +237,18 @@ Results
 * y2 =>w1, z1, z2, w2, x2
 * z1 =>y2, x1, x2, y1, w1
 * z2 => x1, x2, y2, y1, w2
+
+All pairs of orthologs to OGO datasets (using orthology)
+
+SELECT ?gene1 ?gene2
+WHERE { 
+?cluster2 rdf:type/rdfs:subClassOf orthology:SpeciationNode.
+?cluster2 orthology:hasHomologous ?cluster3.
+?cluster2 orthology:hasHomologous ?cluster4.
+?cluster3 orthology:hasHomologous* ?gene1.
+?cluster4 orthology:hasHomologous* ?gene2.
+?gene1 rdf:type ogo2:Gene.
+?gene2 rdf:type ogo2:Gene.
+FILTER( ?cluster3 != ?cluster4).
+}
 
