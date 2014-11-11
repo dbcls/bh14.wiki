@@ -12,6 +12,8 @@ Everybody is invited to edit this page and add comments on this page. By the end
 
 #Introduction#
 
+RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDB [ref], KEGG [ref] make their data available for the scientific community is RDF. In spite of having large
+
 #Rules#
 
 * **Rule x: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
