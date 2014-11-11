@@ -29,7 +29,10 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 
 ## Existing databases & tools
 ### Databases
-* NCBI ClinVar 
+* NCBI ClinVar
+ the relationships among human variations and phenotypes (human health status).
+  * [TOP] http://www.ncbi.nlm.nih.gov/clinvar/
+  * [HELP] http://www.ncbi.nlm.nih.gov/clinvar/docs/help/
 * [OMIM](http://omim.org/) (just gene-disease)
 * Leiden Open Variant Databases (LOVD)
   * Human Variome Project InSiGHT databases: [http://insight-group.org/variants/database/](http://insight-group.org/variants/database/)
