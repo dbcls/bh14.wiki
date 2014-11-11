@@ -39,10 +39,17 @@
 
      -> PRIDE (http://wwwdev.ebi.ac.uk/pride/ws/archive/)
 
-   * GPMDB to RDF to be map Protein Expression data in TOGO Genome Project. **Testing web services..** (Done)
+   * GPMDB to RDF to be map Protein Expression data in TOGO Genome Project. 
+      
+     -> Testing web services..** (Done)
     
-   * First version of the GPMDB2RDF tool to retrieve protein expression data. **(Done)**
+     -> First version of the GPMDB2RDF tool to retrieve protein expression data. **(Done)**
+     
+     -> working in how to to plug the RDF of protein expression inside TOGO Genome Project.
 
-   * Working in the PRIDE2RDF using the current PRIDE Web-services.
-
+   * Working in the PRIDE2RDF using the current PRIDE Web-services (high-priority).
+     
+     -> Testing web services..** (Done)
+     
+      -> Working in first version of PRIDE2RDF
 
