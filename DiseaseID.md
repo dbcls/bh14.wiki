@@ -60,6 +60,9 @@
         skos:prefLabel       "...viral hepatitis..."@en .
 ```
 
+### 2014-11-11
+  * Confirm 4 digits data.
+  * Try 3 digits (e.g. A09).
 ### References
 
  * [DiseaseID on SPARQLTHON.](http://wiki.lifesciencedb.jp/mw/DiseaseID) Japanese only, sorry....
