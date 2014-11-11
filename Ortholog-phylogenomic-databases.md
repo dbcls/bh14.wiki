@@ -68,23 +68,22 @@ Possible extensions to CDAO or candidate classes for orthology ontology
 * New classes HierarchicalClusterTree and HierarchicalGeneTree to represent trees of homologs
 * New class GeneTreeNode to describe nodes of HierarchicalGeneTrees (genes, cluster of homologs)
 * New classes HomologsCluster as subclass of GeneTreeNode;
-* Nee classes OrthologsCluster and ParalogsCluster as subclasses of HomologsCluster, having duplication events associated with.
-
+* New classes OrthologsCluster and ParalogsCluster as subclasses of HomologsCluster, having duplication events associated with.
 
 ```
-orthology:GeneTree subClassOf (cdao:RootedTree and has only  (Gene or EvolutionaryNode or cdao:DirectedEdge))
-orthology:EvolutionaryNode subClassOf (cdao:Node and has only cdao:cladogeneticChanges)
-orthology:DuplicationNode subClassOf (cdao:EvolutionaryNode and has only cdao:geneDuplication)
-orthology:SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
+orthology:HierarchicalGeneTree subClassOf (cdao:HierarchicalClusteringTree and has only  (GeneTreeNode))
+orthology:HomologsCluster subClassOf (cdao:GeneTreeNode and has only cdao:cladogeneticChanges)
+orthology:ParalogsCluster subClassOf (cdao:HomologsCluster and has only cdao:geneDuplication)
+orthology:OrthologsCluster subClassOf (cdao:HomologsCluster and has only cdao:speciation)
 orthology:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation between cluster and a member (cluster or gene)
 orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 ```
 
 #### From OGO to orthology(CDAO,RO)  ####
 ```
-* ogo:HomologousCluster subClassOf orthology:EvolutionaryNode 
-* ogo:Cluster subClassOf orthology:SpeciationNode ** orthologous cluster
-* ogo:ParalogousCluster subClassOf orthology:DuplicationNode ** or Node
+* ogo:HomologousCluster subClassOf orthology:HomologsCluster
+* ogo:Cluster subClassOf orthology:OrthologsCluster 
+* ogo:ParalogousCluster subClassOf orthology:ParalogsCluster 
 * ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
 * ogo:hasHomologous equivalentTo orthology:hasHomologous
 ```
@@ -202,13 +201,13 @@ All pairs of paralogs in OGO datasets (using orthology ontology)
 ```
 SELECT ?gene1 ?gene2
 WHERE { 
-?cluster2 rdf:type/rdfs:subClassOf orthology:DuplicationNode.
+?cluster2 rdf:type/rdfs:subClassOf orthology:ParalogsCluster.
 ?cluster2 orthology:hasHomologous ?cluster3.
 ?cluster2 orthology:hasHomologous ?cluster4.
 ?cluster3 orthology:hasHomologous* ?gene1.
 ?cluster4 orthology:hasHomologous* ?gene2.
-?gene1 rdf:type ogo2:Gene.
-?gene2 rdf:type ogo2:Gene.
+?gene1 rdf:type orthology:Gene.
+?gene2 rdf:type orthology:Gene.
 FILTER( ?cluster3 != ?cluster4).
 }
 ```
@@ -244,13 +243,13 @@ All pairs of orthologs in OGO datasets (using orthology ontology)
 ```
 SELECT ?gene1 ?gene2
 WHERE { 
-?cluster2 rdf:type/rdfs:subClassOf orthology:SpeciationNode.
+?cluster2 rdf:type/rdfs:subClassOf orthology:OrthologsCluster.
 ?cluster2 orthology:hasHomologous ?cluster3.
 ?cluster2 orthology:hasHomologous ?cluster4.
 ?cluster3 orthology:hasHomologous* ?gene1.
 ?cluster4 orthology:hasHomologous* ?gene2.
-?gene1 rdf:type ogo2:Gene.
-?gene2 rdf:type ogo2:Gene.
+?gene1 rdf:type orthology:Gene.
+?gene2 rdf:type orthology:Gene.
 FILTER( ?cluster3 != ?cluster4).
 }
 ```
