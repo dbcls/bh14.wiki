@@ -53,6 +53,40 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
 
 # Transcription start site representation (Riu & Shin & Yusuke)
+ * Construction of RDF scheme for TSS information
+ * DBTSS: DataBase of Transcritption Start Sites (http://dbtss.hgc.jp)
+   * DBTSS provides TSS information
+
+   * One gene may have several TSSs.
+   * A TSS shows tissue specificity.
+
+   * Experimentally validated 5’-end clones
+     * Oligo-capping method
+     * CAP-trapper method
+
+   * What we need for TSS information for construction of RDF scehme.
+     * Corresponding gene (NM_000546) -->
+     * Promoter ID (3)  -->
+     * Taxonomy (9606)  -->
+     * Version of the genome (hg19)  -->
+     * Orientation(-)  -->
+     * Position(7531531)  -->
+     * Tissue, source, origin(HEK293)  -->
+     * TSS version(1.0)  -->
+     * Representative TSS(1)  -->
+
+  * An idea of RDF scheme
+    * prefix:dbtss <http://dbtss.hgc.jp/>
+
+    * http://dbtss.hgc.jp/HEK293/hg19-chr3:7531531-:1::
+        * Blank
+        * Frequency		3
+        * Represent 		1
+        * Blank
+        * Frequency		5
+        * Represent		0
+
+
 
 # Members
 * Soichi Ogishima
@@ -60,4 +94,7 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
 * ...
 * ...
 * ...
+* Riu Yamashita
+* Sin Kawano
+* Yusuke Komiyama
 * Please put your name!
