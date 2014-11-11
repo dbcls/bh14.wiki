@@ -6,6 +6,7 @@
 * In case you find your rule already in the proposal, please merge it with your proposal
 
 **Tentative title:** _Ten simple rules to publish RDF for the Life Sciences_
+
 **Authors:** Erick Antezana, Robert Hoehndorf, ..., ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
 #Before writing your rule, please read:#
@@ -18,7 +19,7 @@ There may be some overlap with the "Ten Simple Rules for Providing a Scientific 
 
 #Introduction#
 
-RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDB [ref], KEGG [ref], PubChemRDF [ref] have made their data available in RDF since more than 5 years. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF contradicts the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules which we believe will alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of 
+RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] have made their data available in RDF since more than 5 years ago. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF contradicts the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules which we believe will alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of ...
 
 #Rules#
 
@@ -34,8 +35,10 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * **Rule 4: Provide test queries to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g. annotation pipelines). They will not be happy if the newest version of the data has a major changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems.
 
-  * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
+* **Rule 5: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
 
+ * Bio databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
+  * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
 * provide a VoID dataset description 
  -> see HCLS profile
@@ -43,7 +46,6 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * make your scripts open source and free for others to modify and improve
  -> see Bio2RDF
   * this seems to be focused on a rather narrow use-case; who publishes scripts behind a database?
-
 
 * get a point about tooling
 
@@ -54,9 +56,6 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * consider use of URIs, blank nodes, or UUID
 
 * provide dereferenceable URIs
-
-* Vlidate RDF files to ensure the users use it without getting errors. 
- * Bio databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
 
 #References#
 
