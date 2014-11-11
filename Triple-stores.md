@@ -66,7 +66,7 @@ Joachim
    *  replace Yummydata's visualization with d3sparql (still evaluating)
    *  old Yummydata site is not available; temporarily (?) deployed to OpenShift (Paas)
 *  federated SPARQL query benchmarking
-   *  based on the the current Sparql builder(Yamaguchi,Kobayashi), to implement the function of cross-endpoint query
+   *  based on the the current Sparql builder(Yamaguchi,Kobayashi,etc.), to implement the function of cross-endpoint query
 *  D2R
    *  encountered that D2R's query optimization is sub-par
    *  exploring other solutions (Sparqlify -- some bugs, but better approach; requested evaluation copy of commercial tool Ultrawrap)
