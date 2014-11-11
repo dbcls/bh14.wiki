@@ -71,10 +71,10 @@ Possible extensions to CDAO or candidate classes for orthology ontology
 * New class SpeciationNode for nodes which speciation events are associated with.
 
 ```
-GeneTree subClassOf (cdao:RootedTree and has only  (Gene or EvolutionaryNode or cdao:DirectedEdge))
-EvolutionaryNode subClassOf (cdao:Node and has only cdao:cladogeneticChanges)
-DuplicationNode subClassOf (cdao:EvolutionaryNode and has only cdao:geneDuplication)
-SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
+orthology:GeneTree subClassOf (cdao:RootedTree and has only  (Gene or EvolutionaryNode or cdao:DirectedEdge))
+orthology:EvolutionaryNode subClassOf (cdao:Node and has only cdao:cladogeneticChanges)
+orthology:DuplicationNode subClassOf (cdao:EvolutionaryNode and has only cdao:geneDuplication)
+orthology: SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
 ```
 
 Aligning OGO with CDAO+RO
