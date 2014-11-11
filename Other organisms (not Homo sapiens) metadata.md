@@ -3,6 +3,8 @@ Metadata accompanying to the DNA sequences (genome, metagenome, host conditions 
 
 **TODO:** Create a Venn diagram representing the sample overlap ratio among DDBJ/EBI/NCBI BioSample DB.
 
+[[BioSample]]
+
 ## G2-2. Organic/BioMarker Metadata
 
 Metadata accompanying to the rock samples, isotope analyses, etc.
