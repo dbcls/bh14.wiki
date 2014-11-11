@@ -5,7 +5,7 @@
 * if you do not agree with a rule, please elaborate why you disagree.
 * In case you find your rule already in the proposal, please merge it with your proposal
 
-**Tentative title: Ten simple rules to publish RDF for the Life Sciences**
+**Tentative title:** _Ten simple rules to publish RDF for the Life Sciences_
 **Authors:** Erick Antezana, Robert Hoehndorf, ..., ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
 #Before writing your rule, please read:#
@@ -18,7 +18,7 @@ There may be some overlap with the "Ten Simple Rules for Providing a Scientific 
 
 #Introduction#
 
-RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDB [ref], KEGG [ref], have made their data available in RDF since more than 5 years. In spite of having a large interest in having data available in RDF and 
+RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDB [ref], KEGG [ref], PubChemRDF [ref] have made their data available in RDF since more than 5 years. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF contradicts the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules which we believe will alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of 
 
 #Rules#
 
