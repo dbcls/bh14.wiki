@@ -23,7 +23,7 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 #Rules#
 
-* **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" . Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while trying querying blindly your data.
+* **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data.
 
   * this would be an ontology and could (should?) be published in OWL? -- RH
 
