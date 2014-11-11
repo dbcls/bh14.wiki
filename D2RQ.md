@@ -13,6 +13,7 @@ Some portions of this page have been translated from [[the Japanese version|http
 
 ## Related tools
 
+* [[W3C RDB2RDF|http://www.w3.org/2001/sw/wiki/RDB2RDF]]
 * [[Virtuoso RDF View|http://virtuoso.openlinksw.com/whitepapers/relational%20rdf%20views%20mapping.html]]
 * [[Triplify|http://triplify.org/Overview]]
 * [[Spyder|http://www.revelytix.com/content/features-comparison-spyder-and-d2rq]]
