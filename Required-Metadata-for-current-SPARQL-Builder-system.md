@@ -1,3 +1,10 @@
+## Goal
+SPARQL Builder is an interactive system to support users to write a SPARQL query. 
+To assist SPARQL query construction, we use a labeled and weighted multigraph 
+whose nodes correspond to classes and edges correspond to predicates.
+To construct such graph, we uses "SPARQL Builder Metadata" 
+that is a metadata for SPARQL endpoint and its dataset.
+
 ## Vocabularies for Required Metadata
 
 * From SPARQL 1.1 Service Description (sd:)
