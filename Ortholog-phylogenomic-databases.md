@@ -56,19 +56,22 @@ ro:RO_HOM0000020 # owl:ObjectProperty "in 1 to 1 orthology relation with" pairwi
 ro:RO_HOM0000036 # owl:ObjectProperty "in many to many homology relation with" pairwise relation, historical homology that involves two members of a larger set of homologs.
 ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" pairwise relation, Orthology that involves two genes that experienced duplications more recent than the species split that created them..
 ```
-### Proposal ###
-Build the orthology ontology on top of CDAO+RO.
+### Workplan ###
+1. Build the orthology ontology on top of CDAO+RO.
+2. Define global queries for getting orthologs and paralogs using the orthology ontology
+3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
+
 
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
 RO provides a standardized set of properties.
 
-Possible extensions to CDAO or candidate classes for orthology ontology
+New classes for orthology ontology
 
-* New classes HierarchicalClusterTree and HierarchicalGeneTree to represent trees of homologs
-* New class GeneTreeNode to describe nodes of HierarchicalGeneTrees (genes, cluster of homologs)
-* New classes HomologsCluster as subclass of GeneTreeNode;
-* New classes OrthologsCluster and ParalogsCluster as subclasses of HomologsCluster, having duplication events associated with.
+* HierarchicalClusterTree and HierarchicalGeneTree to represent trees of homologs
+* GeneTreeNode to describe nodes of HierarchicalGeneTrees (genes, cluster of homologs)
+* HomologsCluster as subclass of GeneTreeNode;
+* OrthologsCluster and ParalogsCluster as subclasses of HomologsCluster, having duplication events associated with.
 
 ```
 orthology:HierarchicalGeneTree subClassOf (cdao:HierarchicalClusteringTree and has only  (GeneTreeNode))
