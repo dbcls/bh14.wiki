@@ -14,7 +14,7 @@ These samples are unique among three BioSample DBs.
 * SAMD=   13,045
 * SAME=  230,838
 
-### EBI BioSample DB (May 06)   
+### EBI BioSample DB (May 06, SPARQL endpoint)   
 * SAMN= 306,702
 * SAMD=        0
 * SAME= 2,722,371 
