@@ -1,0 +1,15 @@
+== Day 2 ==
+* Implemented a program that inserts SIFTS-derived PDB-UniProt correspondence into wwPDB/RDF (ab)using FALDO. It's working, but needs more examination. E.g., what does the following really mean?
+
+    PDBr:2DTM/pdbx_poly_seq_scheme/A,1,VAL,2
+       faldo:position 2 ;
+       faldo:reference uniprot:A2NHM3 .
+
+* Should I extend FALDO for the use at PDB???
+
+== Day 1 ==
+* The goal is to provide residue-by-residue correspondence between PDB and UniProt entries in RDF.
+* Studied PDBe's SIFTS (http://www.ebi.ac.uk/pdbe/docs/sifts/).
+** Found out SIFTS (XML) is written in such a way that we CANNOT take advantage of XML! Wrote e-mail (i.e., complaints) to Sameer (PDBe).
+** Experimental addition of pdbx_poly_seq_scheme category to wwPDB/RDF.
+** Studied FALDO and how to combine SIFTS and wwPDB/RDF using FALDO.
