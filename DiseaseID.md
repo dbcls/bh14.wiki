@@ -75,7 +75,7 @@
 ``` 
 ### 2014-11-11
   * Confirm 4 digits data. -> OK!
-  * To distinguish other class, added classification information.
+  * To distinguish other classes, added classification information.
     * If you know more good solutions, please let us know.
 ```
 prefix skos: <http://www.w3.org/2004/02/skos/core#>
