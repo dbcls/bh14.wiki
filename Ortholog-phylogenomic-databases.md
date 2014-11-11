@@ -81,11 +81,12 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 
 #### From OGO to orthology(CDAO,RO)  ####
 ```
-* ogo:HomologousCluster subClassOf orthology:HomologsCluster
-* ogo:Cluster subClassOf orthology:OrthologsCluster 
-* ogo:ParalogousCluster subClassOf orthology:ParalogsCluster 
+* ogo:HomologousCluster equivalentTo orthology:HomologsCluster
+* ogo:Cluster equivalentTo orthology:OrthologsCluster 
+* ogo:ParalogousCluster equivalentTo orthology:ParalogsCluster 
 * ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
 * ogo:hasHomologous equivalentTo orthology:hasHomologous
+* ogo:Gene equivalentTo orthology:Gene
 ```
 
 ## RDF representation of ortholog datasets ##
