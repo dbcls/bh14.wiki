@@ -5,7 +5,7 @@ Metadata accompanying to the DNA sequences (genome, metagenome, host conditions 
 Number of BioSample ID in each DB.
 * SAMN = NCBI BioSample
 * SAMD = DDBJ BioSample
-* SAME = ENA BioSample
+* SAME = EBI BioSample
 
 ### NCBI BioSample DB (Nov. 10) 
 * SAMN= 2,565,639 
@@ -18,6 +18,9 @@ Number of BioSample ID in each DB.
 * SAME= 2,722,371 
 
 Example of BioSample URI in each DB
-* NCBI= [[http://www.ncbi.nlm.nih.gov/biosample?term=SAMD00005257]]
-* DDBJ= [[http://trace.ddbj.nig.ac.jp/BSSearch/biosample?acc=SAMD00005257]]
+* SAMD00005257
+** NCBI= [[http://www.ncbi.nlm.nih.gov/biosample?term=SAMD00005257]]
+** DDBJ= [[http://trace.ddbj.nig.ac.jp/BSSearch/biosample?acc=SAMD00005257]]
+** EBI= No sample found
+
 
