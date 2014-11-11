@@ -87,7 +87,7 @@ Aligning OGO with CDAO+RO
 
 ## SPARQL and phylogenetic tree ##
 
-![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny4.png)
+![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny5.png)
 
 Q: Which ones are orthologs of X1?
 
