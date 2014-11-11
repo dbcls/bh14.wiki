@@ -16,6 +16,7 @@ Generate a linked semantic resource with information about corals, including
 * ReefLink Database: http://www.epa.gov/ged/coralreef/ a whole-system model of interactions between human society and coral reefs
 * Coral Trait Database: http://coraltraits.org/ compilation of scleractinian coral life history trait, phylogenetic and biogeographic data
 * Reef Record DB: http://globalreefrecord.org/home_scientific has videos of coral reefs, at multiple points in time so that changes become visible
+* to check: COML: http://www.comlsecretariat.org/
 
 ### Molecular data
 * http://edwards.sdsu.edu/CoralDB/ bunch of sequence data from various coral species
