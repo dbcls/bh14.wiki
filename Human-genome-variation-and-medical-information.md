@@ -21,9 +21,9 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
  * SPARQL end point: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
  * https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf
 * GEMINI (https://github.com/arq5x/gemini) -- a database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
-* Ensembl Variation data definition is here(http://asia.ensembl.org/info/genome/variation/index.html).  
- * "source" comes from several databases (http://asia.ensembl.org/info/genome/variation/sources_documentation.html).  
- * kegg medicus(http://www.kegg.jp/kegg/medicus.html) may be the one clinical annotation database.  
+* Ensembl variation data definition is [here](http://asia.ensembl.org/info/genome/variation/index.html).  
+ * ["source" comes from several databases](http://asia.ensembl.org/info/genome/variation/sources_documentation.html).  
+ * [KEGG medicus](http://www.kegg.jp/kegg/medicus.html) may be the one clinical annotation database.  
 
 # Clinical annotation of variants
 
@@ -40,11 +40,13 @@ dbnsfp (84,586,164), dbsnp (13,392,111), clinvar (169,475), mutdb (420,246), gwa
 * AnnoVar variant annotation tool: [http://www.openbioinformatics.org/annovar/](http://www.openbioinformatics.org/annovar/)
 
 ## RDFization of existing databases
+* NCBI ClinVar 
 * Thomson Reuters GVDB (commercial) -- completion of RDFization in Tohoku Medical Megabank but revision is required.
  * sharing current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
  * [GVDB variation schema](https://docs.google.com/drawings/d/1dPQPktjwHrgJ9szVvVVL4hssNLeIphESrduCYhgmroc/edit?usp=sharing) (Shigemoto-san, Takano-san, Soichi)
  * RDFization of Thomson Reuters GVDB
  * Usecase of RDF of Thomson Reuters GVDB
+   * find shared variations among disease?
 
 ## Representation of clinically-relevant concepts
 
