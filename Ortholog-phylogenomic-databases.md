@@ -56,17 +56,17 @@ Goal: Representing OGO orthology-related clusters as CDAO Trees.
 CDAO provides clases for representing Trees, which have Nodes and Edges.
 CDAO provides clases for representing EvolutionaryChanges: speciation and gene duplication.
 
-Possible extensions to CDAO
+Possible extensions to CDAO or candidate classes for orthology ontology
 New class Gene Tree, which would represent phylogenetic tree. 
 New class EvolutionaryNode, which would represent nodes in Gene Trees
 New class DuplicationNode for nodes which duplication events are associated with.
 New class SpeciationNode for nodes which speciation events are associated with.
 
 ```
-GeneTree subClassOf (Tree and has only  (Gene or EvolutionaryNode or DirectedEdge))
-EvolutionaryNode subClassOf (Node and has only cladogeneticChanges)
-DuplicationNode subClassOf (EvolutionaryNode and has only geneDuplication)
-SpeciationNode subClassOf (EvolutionaryNode and has only speciation)
+GeneTree subClassOf (cdao:Tree and has only  (Gene or EvolutionaryNode or cdao:DirectedEdge))
+EvolutionaryNode subClassOf (cdao:Node and has only cdao:cladogeneticChanges)
+DuplicationNode subClassOf (cdao:EvolutionaryNode and has only cdao:geneDuplication)
+SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
 ```
 
 Integration of OGO into the extended CDAO
