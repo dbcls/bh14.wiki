@@ -22,9 +22,9 @@
     * Useful tools? Genes to the transformation terms? Any others?
   * The issues (Day 2)
     * File separation was done.
-    * Visualization using KEGG BRITE format and KegHier
+    * Would visualization using KEGG BRITE format and KegHier help curation?
         * http://www.kegg.jp/kegg/download/kegtools.html
-    * Visualization using Cytoscape would help?
+    * Would visualization using Cytoscape help curation?
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, Erick [interested])
