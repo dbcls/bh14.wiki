@@ -8,10 +8,14 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * Testing with Ruby 1.8.7, 1.9.3, 2.0.0, 2.1, trunk (2.2)
   * BioRuby objects from/to RDF conversion
 * Biopython issues/pull-requests:
-  * Cope with UniProt format changes https://github.com/biopython/biopython/issues/369
-  * CodonAlign updates https://github.com/biopython/biopython/pull/417
-  * KEGG REST API https://github.com/biopython/biopython/pull/152
-  * Fixed dead link https://github.com/biopython/biopython/issues/404
-  * reStructuredText docstrings https://github.com/biopython/biopython/pull/376
-  * BioSQL fix for mysql-connector-python v2 https://github.com/biopython/biopython/issues/370
-  * _TODO_ - FALDO RDF from locations https://github.com/biopython/biopython/pull/346
+  * Done:
+    * Cope with UniProt format changes https://github.com/biopython/biopython/issues/369
+    * CodonAlign updates https://github.com/biopython/biopython/pull/417
+    * KEGG REST API https://github.com/biopython/biopython/pull/152
+    * Fixed dead link https://github.com/biopython/biopython/issues/404
+    * reStructuredText docstrings https://github.com/biopython/biopython/pull/376
+    * BLAST+ wrapper update https://github.com/biopython/biopython/pull/328
+    * BioSQL fix for mysql-connector-python v2 https://github.com/biopython/biopython/issues/370
+  * In progress or planned:
+    * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
+    * Split LaTeX file for Tutorial https://github.com/biopython/biopython/pull/419
