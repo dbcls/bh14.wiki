@@ -36,6 +36,7 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * **Rule 5: Communicate your data release cycle properly. If possible, fix a release schedule so your users will know where to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as  much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before. You do not want to break your users' production pipelines. ** 
 
 * **Rule 6: Define the scope of your dataset and the use-cases it should support** 
+LJGC: Not sure about this rule. This is not particular for RDF data publication but for any data publication. It actually comes before publishing, when you are designing you data model.
 
 * **Rule 7: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g. annotation pipelines). They will not be happy if the newest version of the data has a major changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
 
