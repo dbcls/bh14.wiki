@@ -11,7 +11,7 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 
 ### 2. RDFization
 * OpenAnnotation (Karin)
-* TextAnnotation (Jin-Dong)
+* ContextAnnotation (Jin-Dong)
 
 ### 3. To load annotations on Virtuoso (Jin-Dong)
 
