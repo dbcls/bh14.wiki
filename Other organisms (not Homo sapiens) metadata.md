@@ -26,6 +26,7 @@ Example: Invertebrate, coral (morphology will change depend the environment), et
 **TODO:** Listing terms describing the morphology/anatomy.
 
 ## Other information
+* Darwin Core http://www.gbif.jp/gbif_search/darwincore.html#dwc_latest
 * http://tools.gbif.org/dwca-validator/extensions.do
 * http://wiki.bgbm.org/dnabankwiki/index.php/ABCDDNA
 * http://www.geocase.eu/
