@@ -46,12 +46,11 @@
   * However some data seems old and some information seems missing.
   * Added missing information based on ICD-10 Version:2010.
   * Completed four digits ID such as B17.9.
-  * ![four_digits_venn_diagram](http://www.fastpic.jp/images.php?file=5289875857.png)
+  * ![four_digits_venn_diagram](http://www.fastpic.jp/images.php?file=6287669598.png)
   * This is an example for WHO-derived data (a bit fake for license).
     * These 9029 data use ```dcterms:hasVersion  "2010" ``` to distinguish.
 
 ```
-@prefix bf:    <http://bibframe.org/vocab/> .
 @prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
@@ -63,7 +62,6 @@
         a   owl:Class ; 
         dcterms:hasVersion  "2010" ;
         rdfs:subClassOf    <http://purl.bioontology.org/ontology/ICD10/B**> ;
-        bf:classification  "small" ; 
         umls:cui    "C0**66**"  ; 
         umls:hasSTY        <http://purl.bioontology.org/ontology/STY/T***> ;
         umls:tui        "T047" ;
@@ -77,6 +75,21 @@
 ``` 
 ### 2014-11-11
   * Confirm 4 digits data. -> OK!
+  * To distinguish other class, added classification information.
+    * If you know more good solutions, please let us know.
+```
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix owl:  <http://www.w3.org/2002/07/owl#>
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+prefix xsd: <http://www.w3.org/2001/XMLSchema#>
+prefix umls: <http://bioportal.bioontology.org/ontologies/umls/>
+prefix bf: <http://bibframe.org/vocab/>
+
+insert {?s bf:classification "small".}
+where
+{ ?s skos:notation ?id.
+         FILTER (STRLEN(?id) = 5)  }
+```
   * Try 3 digits (e.g. A09).
 ### References
 
