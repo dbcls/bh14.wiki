@@ -12,7 +12,7 @@ There may be some overlap with the "Ten Simple Rules for Providing a Scientific 
 
 #Introduction#
 
-RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDB [ref], KEGG [ref] make their data available for the scientific community is RDF. In spite of having large
+RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDB [ref], KEGG [ref], have made their data available in RDF since more than 5 years. In spite of having a large interest in having data available in RDF and 
 
 #Rules#
 
@@ -23,6 +23,11 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * **Rule 2: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
 * **Rule 3: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
+
+* **Rule 3: Communicate your data releases properly** 
+
+* **Rule 4: Provide test queries to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g. annotation pipelines). They will not be happy if the newest version of the data has a major changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems.
+
   * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
 
@@ -33,7 +38,6 @@ RDF has become one of the many standard ways of sharing biological data. Major d
  -> see Bio2RDF
   * this seems to be focused on a rather narrow use-case; who publishes scripts behind a database?
 
-* **Rule x: Provide test queries to ensure the new version will not break!**
 
 * get a point about tooling
 
