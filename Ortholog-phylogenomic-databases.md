@@ -14,7 +14,7 @@
 * [SO](http://bioportal.bioontology.org/ontologies/SO)
 * [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
 * [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
-* [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM)
+* [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM) ==> Not clear if the concepts do not refer only to pairwise relations.
 * [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
 * [COG Analysis Ontology](http://bioportal.bioontology.org/ontologies/CAO)
 
