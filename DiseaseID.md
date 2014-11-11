@@ -70,7 +70,7 @@
 ```
 
 ### 2014-11-11
-  * Confirm 4 digits data.
+  * Confirm 4 digits data. -> OK!
   * Try 3 digits (e.g. A09).
 ### References
 
