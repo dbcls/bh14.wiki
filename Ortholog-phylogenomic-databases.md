@@ -74,16 +74,18 @@ Possible extensions to CDAO or candidate classes for orthology ontology
 orthology:GeneTree subClassOf (cdao:RootedTree and has only  (Gene or EvolutionaryNode or cdao:DirectedEdge))
 orthology:EvolutionaryNode subClassOf (cdao:Node and has only cdao:cladogeneticChanges)
 orthology:DuplicationNode subClassOf (cdao:EvolutionaryNode and has only cdao:geneDuplication)
-orthology: SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
+orthology:SpeciationNode subClassOf (cdao:EvolutionaryNode and has only cdao:speciation)
+orthology:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation between cluster and a member (cluster or gene)
+orthology:isHomolog subProperty of roRO_0002350
 ```
 
 Aligning OGO with CDAO+RO
 ```
-* ogo:HomologousCluster subClassOf cdao:EvolutionaryNode ** or Node
-* ogo:Cluster subClassOf cdao:SpeciationNode ** orthologous cluster, or Node
-* ogo:ParalogousCluster subClassOf cdao:DuplicationNode ** or Node
+* ogo:HomologousCluster subClassOf orthology:EvolutionaryNode 
+* ogo:Cluster subClassOf orthology:SpeciationNode ** orthologous cluster
+* ogo:ParalogousCluster subClassOf orthology:DuplicationNode ** or Node
 * ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
-* ogo:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation between cluster and a member (cluster or gene)
+* ogo:hasHomologous equivalentTo orthology:hasHomologous
 ```
 
 ## RDF representation of ortholog datasets ##
