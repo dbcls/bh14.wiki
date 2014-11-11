@@ -4,6 +4,8 @@ Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing 
 
 _--> yes!_
 
+michel thoughts: https://docs.google.com/document/d/1YgQabYiZio1RB2wxEvMlV8gXY9dxZ5C6LHzqFM-pxts/edit
+
 #Before writing your rule, please read:#
 
 http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
