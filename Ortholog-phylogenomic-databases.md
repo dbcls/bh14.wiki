@@ -71,7 +71,7 @@ SpeciationNode subClassOf (EvolutionaryNode and has only speciation)
 Integration of OGO into the extended CDAO
 ```
 -	ogo:HomologousCluster subClassOf cdao:EvolutionaryNode
--	ogo:Cluster subClassOf cdao:SpeciationNode
+-	ogo:Cluster subClassOf cdao:SpeciationNode ** orthologous cluster
 -	ogo:ParalogousCluster subClassOf cdao:DuplicationNode
 ```
 
