@@ -8,11 +8,12 @@ See https://github.com/dbcls/bh13/wiki/Yummydata
 # State of the art
 
 ...no sparql endpoint monitoring resource dedicated to lifesciences exist as of Nov 2014 (? sure?`to check! ?)
-... existing general-purpose sparql endpoint:
-- sparqles @ okfn
-- xxx
+
+Existing general-purpose sparql endpoint monitoring:
+- [sparqles @ okfn](http://sparqles.okfn.org/availability) [paper](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf) - (down as of 2014-11-11)
 
 # Webpage and source code
 * [Git](https://github.com/sgtp/yummydata)
-* ??? re-use www.yummy-code.org or create www.yummydata.org?
+* ??? re-use www.yummydata.org (down as of 2014-11-11)
+* temporary webpage setup on openshift: http://test-yummydata.rhcloud.com/
 
