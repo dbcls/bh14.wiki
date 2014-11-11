@@ -12,7 +12,7 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
        users. 
    * Conversion of metabolomics data (Keio IAB standard Excel format, and output of Keio MasterHands software) to mzTab is complete. Gives warnings, but passes mzTab checker without error.
 
-     -> [Here](https://www.dropbox.com/s/1j3ite7v3awv7mp/metabolome_sample.mztab?dl=0) is a sample data containing metadata + 10 rows of small molecule analyses results.
+     -> [Here](https://www.dropbox.com/s/f86dg807gjxxbhq/metabolome_sample.mztab.txt?dl=0) is a sample data containing metadata + 10 rows of small molecule analyses results.
 
    * Plan to develop a command line tool to add annotations about molecules from various databases:
 * KEGG, ChEMBL, CAS, PubChem IDs
@@ -58,4 +58,3 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
      -> Testing web services..** (Done)
      
       -> Working in first version of PRIDE2RDF
-
