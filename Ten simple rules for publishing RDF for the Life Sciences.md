@@ -26,6 +26,7 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data.
 
   * this would be an ontology and could (should?) be published in OWL? -- RH
+  * once the data author builds an owl file, showing the scheme can be easily such as using http://www.essepuntato.it/lode/ etc.
 
 * **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NOSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly?) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data satisfying some query condition.
 
