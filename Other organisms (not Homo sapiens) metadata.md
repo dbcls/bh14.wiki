@@ -27,10 +27,10 @@ Example: Invertebrate, coral (morphology will change depend the environment), et
 
 ## Other information
 * Darwin Core http://www.gbif.jp/gbif_search/darwincore.html#dwc_latest
-* http://tools.gbif.org/dwca-validator/extensions.do
-* http://wiki.bgbm.org/dnabankwiki/index.php/ABCDDNA
-* http://www.geocase.eu/
-* http://www.biocase.org/
+* Darwin Core extensions (in progress) http://tools.gbif.org/dwca-validator/extensions.do
+* Geological data http://www.geocase.eu/
+* DNA http://wiki.bgbm.org/dnabankwiki/index.php/ABCDDNA
+* DNA http://www.biocase.org/
 
 <dr>
 Next discussion will be held at Wed. night (before dinner).
