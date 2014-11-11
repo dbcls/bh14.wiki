@@ -43,3 +43,6 @@
     
    * First version of the GPMDB2RDF tool to retrieve protein expression data. **(Done)**
 
+   * Working in the PRIDE2RDF using the current PRIDE Web-services.
+
+
