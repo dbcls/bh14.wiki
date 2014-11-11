@@ -27,9 +27,9 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
   * this would be an ontology and could (should?) be published in OWL? -- RH
 
-* **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NOSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can access the data, and that they can access subsets of the data that satisfy some query condition.
+* **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NOSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly?) query the data without requiring users to download your data and setting up a triple store. In such a way, users can access subsets of the data satisfying some query condition.
 
-* **Rule 3: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
+* **Rule 3: Provide examples on how to use you data in natural language along with the corresponding SPARQL query, make sure to explain or document the underlying goal for each example, ** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
 * **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behavior should be stopped. If you adopt a child ...
 
