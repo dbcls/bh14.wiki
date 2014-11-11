@@ -47,7 +47,7 @@ Everybody is invited to edit this page and add comments on this page. By the end
 * provide dereferenceable URIs
 
 * Vlidate RDF files to ensure the users use it without getting errors. 
- * Bio databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <pmid:1234567> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
+ * Bio databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
 
 #References#
 
