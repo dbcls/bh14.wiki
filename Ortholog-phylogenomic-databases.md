@@ -157,3 +157,16 @@ ex:Y2 orth:ortholog ex:X2, ex:Z1 .
 ex:Z1 orth:ortholog ex:X1, ex:X2, ex:Y1, ex:Y2 .
 ```
 
+```
+@prefix ex: <http://example.org/> .
+@prefix orth: <http://purl.jp/bio/11/orth#> .
+
+ex:W1 orth:ortholog ex:X1, ex:X2, ex:Y1, ex:Y2, ex:Z1 .
+ex:W2 orth:ortholog ex:X1, ex:X2, ex:Y1, ex:Y2, ex:Z2 .
+ex:X1 orth:ortholog ex:W1, ex:W2, ex:Y1, ex:Z1, ex:Z2 .
+ex:X2 orth:ortholog ex:W1, ex:W2, ex:Y2, ex:Z1, ex:Z2 .
+ex:Y1 orth:ortholog ex:W1, ex:W2, ex:X1, ex:Z1, ex:Z2 .
+ex:Y2 orth:ortholog ex:W1, ex:W2, ex:X2, ex:Z1, ex:Z2 .
+ex:Z1 orth:ortholog ex:W1, ex:X1, ex:X2, ex:Y1, ex:Y2 .
+ex:Z2 orth:ortholog ex:W2, ex:X1, ex:X2, ex:Y1, ex:Y2 .
+```
