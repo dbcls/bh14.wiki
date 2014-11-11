@@ -12,7 +12,7 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * develop tools to execute evaluation
 
 ## Aim 2: Approaches to RDF Data Publication
- * [https://github.com/dbcls/bh14/wiki/10-simple-rules-for-RDF](10 simple rules for publishing Linked Data in the Life Sciences) 
+ * [https://github.com/dbcls/bh14/wiki/Ten-simple-rules-for-publishing-RDF-for-the-Life-Sciences](10 simple rules for publishing Linked Data in the Life Sciences) 
 
  * Identifier Types and Mappings
   * Identifiers.org + EDAM (Sarala)
