@@ -35,10 +35,11 @@ orth:ortholog owl:equivalentProperty sio:SIO_000558 . # "is orthologous to"
 orth:paralog owl:equivalentProperty sio:SIO_000630 . # "is paralogous to"
 orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 ```
-* Related concepts
+* Related entities
 ```
 obo:CDAO_0000077 # owl:Class "geneDuplication"
 obo:CDAO_0000121 # owl:Class "speciation"
+obo:CDAO_0000181 # owl:ObjectProperty "homologous to"
 obo:SO_0000857 # owl:Class "homologous"
 obo:SO_0000858 # owl:Class "orthologous"
 obo:SO_0000859 # owl:Class "paralogous"
