@@ -18,7 +18,7 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * Identifiers.org + EDAM (Sarala)
   * Ensembl identifier types (Simon)
   * Linkset extraction (Leyla)
-  * PDB2UniProt (Akira)
+  * [PDB2UniProt](PDB2UniProt)  (Akira)
     * The goal is to provide residue-by-residue correspondence between PDB and UniProt entries in RDF.
     * Studied PDBe's SIFTS (http://www.ebi.ac.uk/pdbe/docs/sifts/).
       * Found out SIFTS (XML) is written in such a way that we CANNOT take advantage of XML! Wrote e-mail (i.e., complaints) to Sameer (PDBe).
