@@ -70,7 +70,11 @@
         skos:notation       "B**.*" ;
         skos:prefLabel       "...viral hepatitis..."@en .
 ```
-
+ * 1084 BioPortal-derived data use ```rdfs:comment``` and added information like this.
+   * If you know more good solutions, please let us know.
+```
+<http://purl.bioontology.org/ontology/ICD10/C*3.*> rdfs:comment "Deleted prior to Version:2010" .
+``` 
 ### 2014-11-11
   * Confirm 4 digits data. -> OK!
   * Try 3 digits (e.g. A09).
