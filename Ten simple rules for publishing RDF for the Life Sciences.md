@@ -8,7 +8,7 @@ http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
 
 There may be some overlap with the "Ten Simple Rules for Providing a Scientific Web Resource" paper.
 
-Everybody is invited to edit this page and add comments on this page. By the end of this week (14th of Nov 2014) we will narrow down the list to 10 rules.
+**Everybody** is invited to edit this page and add comments on this page. By the end of this week (**14th of Nov 2014**) we will narrow down the list to 10 rules.
 
 #Introduction#
 
@@ -16,6 +16,9 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 #Rules#
 
+* **Rule 1: publish the scheme of your data** The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while trying querying blindly your data.
+
+  * this would be an ontology and could (should?) be published in OWL? -- RH
 * **Rule x: Provide example queries with documentation/explanation** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
 * **Rule x: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. If you adopt a child ...
@@ -28,9 +31,6 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 * make your scripts open source and free for others to modify and improve
  -> see Bio2RDF
   * this seems to be focused on a rather narrow use-case; who publishes scripts behind a database?
-
-* publish the scheme of your data!
-  * this would be an ontology and could (should?) be published in OWL? -- RH
 
 * **Rule x: Provide test queries to ensure the new version will not break!**
 
