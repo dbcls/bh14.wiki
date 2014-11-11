@@ -1,6 +1,8 @@
 We are trying to model text annotations using the OpenAnnotation model.
 Thanks to Michel Dumontier and Jin-Dong Kim for help.
 
+This work builds on work begun (and not finished!) at BioHackathon 2013. [https://github.com/dbcls/bh13/wiki/Annotation-data-model](https://github.com/dbcls/bh13/wiki/Annotation-data-model)
+
 Original annotations we are trying to model, in JSON:
 
 `{"id":"T13","span":{"begin":1304,"end":1309},"obj":"Protein"}`
