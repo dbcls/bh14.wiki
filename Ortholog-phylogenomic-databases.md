@@ -89,11 +89,8 @@ Q: Which ones are orthologs of X1?
 
 A: Y1 and Z1. (X2 and Y2 are paralogous to X1.)
 
-### Implementation ###
-OGO
-
 ### Inference of pairwise relations from the phylogeny ###
-OrthO
+Test environment: Virtuoso 7.1.0
 
 * Dataset
 ```
