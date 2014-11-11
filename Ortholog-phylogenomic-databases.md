@@ -142,7 +142,7 @@ WHERE {
 }
 ```
 
-* Inferred triples
+* Inferred relations
 ```
 @prefix orth: <http://purl.jp/bio/11/orth#> .
 @prefix ex: <http://example.org/> .
