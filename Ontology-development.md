@@ -84,6 +84,7 @@
       * http://www2.unine.ch/ethol/page-5883.html
       * http://scholar.google.ch/citations?user=gqNipEUAAAAJ&hl=en
     * Thanks a million! :)
+    * Interaction Web Database x Pherobase
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
