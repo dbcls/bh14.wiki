@@ -94,3 +94,8 @@ LJGC: Not sure about rule 7. This is not particular for RDF data publication but
 
 * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
 * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
+
+* More on Rule #1
+
+I think Rule #1 one should be: Publish all relevant data and analysis results as RDF. Raw binary data should be uploaded in public repositories and referenced in RDF. The RDF schema should be provided to make
+use of this data easier for others. Tools like SADI can be used to convert live information to RDF (Pjotr Prins).
