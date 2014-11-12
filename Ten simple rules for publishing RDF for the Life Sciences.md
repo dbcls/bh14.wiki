@@ -60,6 +60,8 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 
 - the UniProt Consortium. (2013). **Update on activities at the Universal Protein Resource (UniProt) in 2013.** Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
 
+- Leigh Dodds and Ian Davis. **Linked Data Patterns**. (URL http://patterns.dataincubator.org)
+
 ***
 
 #More ideas and thoughts#
