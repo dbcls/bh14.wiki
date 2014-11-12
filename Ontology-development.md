@@ -21,6 +21,9 @@
     * Would visualization using Cytoscape help curation?
         * https://dl.dropboxusercontent.com/u/17348116/cyto-transformation.png
   * The issues (Days 3-4)
+    * Continuous data curation
+    * Joint KEGG BRITE representation
+    * PIERO Ver0.3 Schema
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
