@@ -29,6 +29,6 @@ status end bh13:
 # Webpage, doc and source code
 * [Git](https://github.com/sgtp/yummydata)
 * documentation: http://ceur-ws.org/Vol-952/paper_44.pdf (date bh12 or bh13?)
-* ??? re-use www.yummydata.org (down as of 2014-11-11)
+* ??? re-use www.yummydata.org (down as of 2014-11-11) - restarted by Andrea on 2014-11-12, see http://yummydata.org/test/
 * temporary webpage setup on openshift: http://test-yummydata.rhcloud.com/
 
