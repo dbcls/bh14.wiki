@@ -47,6 +47,21 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 * **Rule 10: allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats. Note: This rule is hardly the responsibility of data providers. SPARQL (a.o.) provide XML which can be transformed into 'anything'.
 
 ***
+Pjotr's list:
+
+1. Publish your data as RDF in a public container, preferably with a SPARQL end point
+2. Always use existing URI identifiers for (non-internal) linked data
+3. Re-use existing onthologies and provide an RDF schema for download
+4. Use translators such as SADI and parsers to convert live and existing data to RDF
+5. Put parsers and unit test into public repositorise and abide by the 'small tools manifesto'
+6. When you have SPARQL make it available through VoID service descriptions (SD)
+7. Provide examples of use on a public website
+8. Provide persistent and derefenceable URIs
+9. Have a strategy for long-term sustainability
+10. Provide a way to cite your resource through a digital object identifier (DOI)
+
+
+***
 
 #References#
 
