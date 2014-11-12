@@ -52,12 +52,31 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 
 * **Rule 10: allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats.
 
+* **Rule 11: 
  * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
   * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
 
+
+***
+
+#References#
+
+- **The RDF foundry: call for an initiative to build enhanced RDF resources for biological data integration** DOI: 10.1145/1988688.1988757 Conference: Proceedings of the International Conference on Web Intelligence, Mining and Semantics, WIMS 2011, Sogndal, Norway, May 25 - 27, 2011
+
+- **Best Practice Recipes for Publishing RDF Vocabularies** W3C Working Group Note 28 August 2008.
+
+- **Linked Data: Evolving the Web into a Global Data Space (1st edition)**. Synthesis Lectures on the Semantic Web: Theory and Technology, 1:1, 1-136. Morgan & Claypool.
+
+- Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
+
+- the UniProt Consortium. (2013). "Update on activities at the Universal Protein Resource (UniProt) in 2013." Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
+
+***
+
+#Other ideas#
+
 * provide a VoID dataset description 
  -> see HCLS profile
-
 * make your scripts open source and free for others to modify and improve
  -> see Bio2RDF
   * this seems to be focused on a rather narrow use-case; who publishes scripts behind a database?
@@ -73,15 +92,3 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 * consider use of URIs, blank nodes, or UUID
 
 * **Provide a way to obtain a subset (subgraph) of RDF triples.** UniProt provides a away to export the subset by searching with a Keyword (like TaxID=9606) in RDF format. Sometime released whole RDF files are too large to handle in personal computer. 
-
-#References#
-
-- **The RDF foundry: call for an initiative to build enhanced RDF resources for biological data integration** DOI: 10.1145/1988688.1988757 Conference: Proceedings of the International Conference on Web Intelligence, Mining and Semantics, WIMS 2011, Sogndal, Norway, May 25 - 27, 2011
-
-- **Best Practice Recipes for Publishing RDF Vocabularies** W3C Working Group Note 28 August 2008.
-
-- **Linked Data: Evolving the Web into a Global Data Space (1st edition)**. Synthesis Lectures on the Semantic Web: Theory and Technology, 1:1, 1-136. Morgan & Claypool.
-
-- Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
-
-- the UniProt Consortium. (2013). "Update on activities at the Universal Protein Resource (UniProt) in 2013." Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
