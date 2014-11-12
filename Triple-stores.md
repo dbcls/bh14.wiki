@@ -37,7 +37,7 @@ Joachim
 *  NoSQL databases
 *  benchmarking
    * [SPARQL test](http://www.sparqltest.org/)
-   * [SPARQL triple store survey (mainly in Japanese)](http://wiki.lifesciencedb.jp/mw/BH12.12/SPARQL11test)
+   * [triple store SPARQL support survey (mainly in Japanese)](http://wiki.lifesciencedb.jp/mw/BH12.12/SPARQL11test)
 
 ### Day 1
 
