@@ -22,6 +22,7 @@ Basic idea: use named graphs for the "content" of text annotations and associate
 
 @prefix oa: <http://www.w3.org/ns/oa#> .
 @prefix sio: <http://semanticscience.org/resource/>
+@prefix pav: <http://purl.org/pav/>
 
 @prefix pubann: <http://pubannotation.org/ontology/pubannotation.owl#> .
 @base <http://pubannotation.org/projects/NFkB-Gene/> .
@@ -90,9 +91,7 @@ Basic idea: use named graphs for the "content" of text annotations and associate
 # Details on Target of the Annotation, the text source, including span
 
 <PubMed-1134658-0-SR1> a oa:SpecificResource ;
-    oa:hasSource <http://pubannotation.org/pmdocs/1134658.txt> ;  
-#TODO: Actually need to deal with division: http://pubannotation.org/pmcdocs/PMC2869309/divs/9.txt
-#Could do this using oa:hasScope
+    oa:hasSource <http://pubannotation.org/docs/sourcedb/PMC/sourceid/1134658/divs/1.txt> ;  
     oa:hasSelector <PubMed-1134658-0-S1304-1309> .
 
 <PubMed-1134658-0-S1304-13099> a oa:TextPositionSelector ;
@@ -100,17 +99,8 @@ Basic idea: use named graphs for the "content" of text annotations and associate
     oa:end 1309 .
 #Note: TextPositionSelector assumes normalised text (i.e. HTML/XML tags removed, character entities converted, extra whitespace removed)
 
-# represent relationship to source PMID: <http://www.ncbi.nlm.nih.gov/pubmed/1134658>
 
-<http://pubannotation.org/pmcdocs/1134658.txt>
-        foaf:primaryTopic _:1 ; # europepmc.org/articles/PMCID  # alt possibility
-    rdfs:comment "something Jin-Dong produces" ;
-    dcterms:MediaType 'text/plain;charset="ascii"' ; # or dcterms:FileFormat
-
-<http://www.ncbi.nlm.nih.gov/pmc/1134658> foaf:primaryTopic _:1 .
-
-# Annotation of a relationship involving the above entity -- again wrapped for use with NanoPubs
-
+# --- Annotation of a relationship involving the above entity -- again wrapped for use with NanoPubs ---
 
 # First, the Trigger word
 :provenance2 {
@@ -135,9 +125,7 @@ Basic idea: use named graphs for the "content" of text annotations and associate
 # {"id":"R10","pred":"themeOf","subj":"T13","obj":"E1"}
 
 <PubMed-1134658-0-SR2> a oa:SpecificResource ;
-    oa:hasSource <http://pubannotation.org/pmdocs/1134658.txt> ;  
-#TODO: Actually need to deal with division: http://pubannotation.org/pmcdocs/PMC2869309/divs/9.txt
-#Could do this using oa:hasScope
+    oa:hasSource <http://pubannotation.org/docs/sourcedb/PMC/sourceid/1134658/divs/1.txt> ;  
     oa:hasSelector <PubMed-1134658-0-S1324-S1333> .
 
 <PubMed-1134658-0-S1324-S1333> a oa:TextPositionSelector ;
@@ -150,5 +138,15 @@ Basic idea: use named graphs for the "content" of text annotations and associate
   <R10> a genia:Positive_regulation .
   <PubMed-1134658-0-T13> genia:themeOf <R10>  .
 }
+
+# Now deal with Document Division structure
+
+<http://pubannotation.org/docs/sourcedb/PMC/sourceid/1134658/divs/1.txt> dcterms:isPartOf <http://pubannotation.org/docs/sourcedb/PMC/sourceid/1134658.txt> .
+
+# represent relationship to source PMID: <http://www.ncbi.nlm.nih.gov/pubmed/1134658>
+
+<http://pubannotation.org/docs/sourcedb/PMC/sourceid/1134658.txt>  # this text not yet available at this URL (will be!)
+    pav:derivedFrom <http://www.ncbi.nlm.nih.gov/pmc/1134658> ; 
+    rdfs:comment "normalized representation for PubAnnotation" .
 
 ~~~
