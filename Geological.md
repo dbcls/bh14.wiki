@@ -8,11 +8,11 @@
 
 ### Links to WebSites
 In English
+* W3C [http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services](http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services)
 * GeoRSS [http://www.georss.org/index.html](http://www.georss.org/index.html)
 
 ### References
 In English
-* W3C [http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services](http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services)
 * Xiaogang MA., et al (2011) [IAMG2011_Salzburg_145.pdf](http://www.cogeo.at/publications/iamg2011/IAMG2011_Salzburg_145.pdf)
 * Rainaud JF., et al (2008) [http://www.w3.org/2008/11/ogws-papers/rainaud.pdf](http://www.w3.org/2008/11/ogws-papers/rainaud.pdf)[http://ceur-ws.org/Vol-83/sia_2.pdf](http://ceur-ws.org/Vol-83/sia_2.pdf)
 * Lin K and Ludascher B. (2004) http://ceur-ws.org/Vol-83/sia_2.pdf
