@@ -102,4 +102,4 @@ use of this data easier for others. Tools like SADI can be used to convert live 
 
 * More on Rule #2
 
-The problem with a SPARLQ endpoint is that the underlying architecture is notoriously flaky. Current tools used in academia lead to hung and crashing systems when graph-walks run out of RAM (for example). Until we have either better FOSS SPARQL solutions, or we start using real managed and monitored services I think we can not suggest that *everyone* hosts a SPARQL end point. I, for one, won't do that (Pjotr Prins).
+The problem with a SPARLQ endpoint is that the underlying architecture is notoriously flaky. Current tools used in academia lead to hung and crashing systems when graph-walks run out of RAM (for example). Note the E-mail sent by Michel today. Until we have either better FOSS SPARQL solutions, or we start using real managed and monitored services I think we can not suggest that *everyone* hosts a SPARQL end point. I, for one, won't do that (Pjotr Prins).
