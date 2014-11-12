@@ -21,6 +21,9 @@ In English
 * Lin K and Ludascher B. (2004) http://ceur-ws.org/Vol-83/sia_2.pdf
 * Erdogdu M. and Yalsin G. (2012) [http://inspire.ec.europa.eu/events/conferences/inspire_2012/presentations/44.pdf](http://inspire.ec.europa.eu/events/conferences/inspire_2012/presentations/44.pdf)
 
+In Japanese
+* Kitamoto A and Nogi Y (2008) [http://agora.ex.nii.ac.jp/~kitamoto/research/publications/k:jpgu08a.pdf](http://agora.ex.nii.ac.jp/~kitamoto/research/publications/k:jpgu08a.pdf)
+
 In Chinese
 * Huang Y/, et al (2009) [paperID=639](http://www.scirp.org/journal/PaperDownload.aspx?paperID=639)
 * Niu et al. 2014 "An Ontology Driven Relational Geochemical Database for the Earth’s Critical Zone: CZchemDB" 
