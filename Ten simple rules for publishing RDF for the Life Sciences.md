@@ -127,6 +127,8 @@ SPARQL endpoints for "Big Data" scale datasets have certainly performance proble
 - Using SADI to encapsulate the access to the triple store, as the OpenLifeData2SADI project does for Bio2RDF (https://github.com/wilkinsonlab/OpenLifeData2SADI). 
 - Using Linked Data Fragments (LDF) to "move the burden to the client" (http://linkeddatafragments.org/).
 
+I completely agree with the scalability issue, and see an additional good practice which helps solve it. "Think about / try to anticipate user queries and enable sensible sub queries to reduce load on the system" (jdeligt)
+
 * More on Rule #3
 
 Documenting SPARQL queries defeats the purpose of the semantic web. If you ask people to do this NO ONE will publish RDF. Also in rule #1 we ask a schema. RDF allows for data and schema discovery, that is one of the major selling points. So let's not have people do double work. A few examples is fine (of course), but it should never be a requirement. Actually I think an RDF schema is also optional, but that is me, you can ignore that (pjotrp).
