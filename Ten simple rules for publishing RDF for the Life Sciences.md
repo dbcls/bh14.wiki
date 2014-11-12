@@ -4,6 +4,8 @@
  
 #Before adding your rule:#
 
+**Everybody** is invited to edit this page and add comments on this page. By the end of this week (**14th of Nov 2014**) we will narrow down the list to 10 rules.
+
 * Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF (do not forget to add your name/contact details!)
 * We aim at publishing these rules in PLoS CB
 * Try to follow the 10 rules paper series style: http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
@@ -11,11 +13,9 @@
 * if you do not agree with a rule, please elaborate why you disagree.
 * In case you find your rule already in the proposal, please merge it with your proposal
 
-**Everybody** is invited to edit this page and add comments on this page. By the end of this week (**14th of Nov 2014**) we will narrow down the list to 10 rules.
-
 #Introduction#
 
-RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] have made their data available in RDF since more than 5 years ago. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF conflicts with the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of practical experience in providing and modeling RDF resources as well as making use of them.
+RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] have made their data available in RDF since more than 5 years ago. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF conflicts with the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of practical experience in providing and modelling RDF resources as well as making use of them.
 
 #Rules#
 
@@ -26,7 +26,7 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NOSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly?) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data satisfying some query condition.
 
-* **Rule 3: Provide examples on how to use your data in natural language along with the corresponding SPARQL query, make sure to explain or document the underlying goal for each example. ** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
+* **Rule 3: Provide examples on how to use your data in natural language along with the corresponding SPARQL query, make sure to explain or document the underlying goal for each example.** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
 * **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behavior should be stopped. If you adopt a child ...
 
@@ -47,11 +47,6 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 2. Option: In the absence of long-term funding: make your dataset a community resource EARLY ON; build a community around the idea that the data is created by the community, for the community, and that you are "stewarding" the data for the community. Release the code you developed around the resource early on. Pointer: Bio2RDF
 
 * **Rule 10: allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats.
-
-* **Rule 11: 
- * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
-  * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
-
 
 ***
 
@@ -89,4 +84,7 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 
 * consider use of URIs, blank nodes, or UUID
 
-* **Provide a way to obtain a subset (subgraph) of RDF triples.** UniProt provides a away to export the subset by searching with a Keyword (like TaxID=9606) in RDF format. Sometime released whole RDF files are too large to handle in personal computer. 
+* **Provide a way to obtain a subset (subgraph) of RDF triples.** UniProt provides a away to export the subset by searching with a Keyword (like TaxID=9606) in RDF format. Sometime released whole RDF files are too large to handle in personal computer.
+
+* Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
+* there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
