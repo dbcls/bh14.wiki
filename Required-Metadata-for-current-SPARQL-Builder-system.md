@@ -9,8 +9,13 @@ The goal of this page is to extract required vocabularies .
 ## Vocabularies for Required Metadata
 
 * From SPARQL 1.1 Service Description (sd:)
-  * 
+  * predicates
+    * sd:endpoint
+  * classes
+    * sd:Service
+    * sd:Dataset
 * From VoID (void:)
+* From rdfs,    
 * Original vocabulary (sbm:)
 
 ## References
