@@ -82,7 +82,6 @@ Joachim
 
 *  SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  replace Yummydata's visualization with d3sparql (still evaluating)
-   *  old Yummydata site is not available; temporarily (?) deployed to OpenShift (PaaS)
    *  yummydata.org restarted by Andrea on 2014-11-12, see http://yummydata.org/test/
        * fuseki and website up!
        * monitoring data: to update
