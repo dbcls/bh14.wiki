@@ -65,9 +65,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
  * Lifestyle -- smoking, alcohol intake, food frequency, ...  
  * Usecases
    * Preeclampsia (Satoshi, Soichi) 
-   
-   1. Classify relationships between factors from papers about pre-eclampsia.
-
+   <br>To structuring knowledge about preeclampsia ,classifying factors associated with pre-eclampsia.
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
   * For checking the infomation of hereditary disease via genetic diagnosis.(Onami) -> constructing desease search  
 
