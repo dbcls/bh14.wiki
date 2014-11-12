@@ -118,4 +118,6 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 * Yusuke Komiyama
 * Jun-ichi Onami
 * Shoko Kawamoto
+* Yasumasa Shigemoto
+* Ryoji Takano
 * Please put your name!
