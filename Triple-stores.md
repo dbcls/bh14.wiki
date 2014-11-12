@@ -39,7 +39,7 @@ Joachim
 
 ### Day 1
 
-*  SPARQL endpoint monitoring/QA
+*  SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  Yasunori joined us!
    *  continuation/extension of [[Yummydata]] (BH12)
    *  reviewed other SPARQL QA solutions
@@ -62,7 +62,7 @@ Joachim
 
 ### Day 2
 
-*  SPARQL endpoint monitoring/QA
+*  SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  replace Yummydata's visualization with d3sparql (still evaluating)
    *  old Yummydata site is not available; temporarily (?) deployed to OpenShift (Paas)
 *  federated SPARQL query benchmarking
@@ -80,9 +80,9 @@ Joachim
 
 ### Day 3
 
-*  SPARQL endpoint monitoring/QA
+*  SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  replace Yummydata's visualization with d3sparql (still evaluating)
-   *  old Yummydata site is not available; temporarily (?) deployed to OpenShift (Paas)
+   *  old Yummydata site is not available; temporarily (?) deployed to OpenShift (PaaS)
    *  yummydata.org restarted by Andrea on 2014-11-12, see http://yummydata.org/test/
        * fuseki and website up!
        * monitoring data: to update
