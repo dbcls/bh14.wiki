@@ -15,8 +15,18 @@ The goal of this page is to extract required vocabularies .
     * sd:Service
     * sd:Dataset
 * From VoID (void:)
-* From rdfs,    
+* From refs, rd.
 * Original vocabulary (sbm:)
+  * predicates
+    * sbm:subjectClass
+    * sbm:objectClass
+    * sbm:objectDatatype
+    * sbm:crawlStartTime
+    * sbm:crawlStartTime
+    * sbm:crawlEndTime
+  * classes
+    * sbm:ClassRelation
+    * sbm:CrawlLog
 
 ## References
 
