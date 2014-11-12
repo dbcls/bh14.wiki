@@ -145,17 +145,18 @@ I think these two rules are somewhat contrived and look more like software devel
 Great initiative! Personally, I think there's some merit in keeping the rules from being purely about software/datasource-development. This will enlarge the target-group (i.e. a little bit less CS, a little bit more life science).
 
 Robin's list:
+
 1. Do not reinvent the wheel (or original): Creating new URI’s should be prevented. Instead, link to other sources. This will not only lead to lowered redundancy (and thus better performance) within the databases, but will also follow the general thought of RDF: linking data-sources together.
 
-1. Be clear and understandable: Provide a fully-covered schema and textual description of your data. Keep in mind that not all users are RDF-gurus (yet): do not overcomplicate! Keep an up-to-date log of (planned) updates and/or changes.
+1. Be clear and understandable: _Provide a fully-covered schema and textual description of your data. Keep in mind that not all users are RDF-gurus (yet): do not overcomplicate! Keep an up-to-date log of (planned) updates and/or changes._
 
-1. Keep it alive: There is nothing worse then finding out that the data you want to use is outdated. Maintain and regularly update your RDF-data appropriately.
+1. Keep it alive: _There is nothing worse then finding out that the data you want to use is outdated. Maintain and regularly update your RDF-data appropriately._
 
-1. Have a nice end: While most of the work will/should be done via the terminal, practice shows that a working web-based (SPARQL-)interface has value. Combine this with (D3-based) interactive graph-visualisation and RDF-conversion for optimal use.
+1. Have a nice end: _While most of the work will/should be done via the terminal, practice shows that a working web-based (SPARQL-)interface has value. Combine this with (D3-based) interactive graph-visualisation and RDF-conversion for optimal use._
 
-1. Publish or perish: Like any other resource or result: publish it! Provide users of your data with clear citing instructions.
+1. Publish or perish: _Like any other resource or result: publish it! Provide users of your data with clear citing instructions._
 
-1. Show and tell: Provide users usage-examples in order to let them fully take advantage of your data.
+1. Show and tell: _Provide users usage-examples in order to let them fully take advantage of your data._
 
-1. Keep it open: Use open-source licences and repositories for both the data and the accompanying software and text.
+1. Keep it open: _Use open-source licences and repositories for both the data and the accompanying software and text._
 ***
