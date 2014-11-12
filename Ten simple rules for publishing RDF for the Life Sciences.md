@@ -103,3 +103,7 @@ use of this data easier for others. Tools like SADI can be used to convert live 
 * More on Rule #2
 
 The problem with a SPARLQ endpoint is that the underlying architecture is notoriously flaky. Current tools used in academia lead to hung and crashing systems when graph-walks run out of RAM (for example). Note the E-mail sent by Michel today. Until we have either better FOSS SPARQL solutions, or we start using real managed and monitored services I think we can not suggest that *everyone* hosts a SPARQL end point. I, for one, won't do that (Pjotr Prins).
+
+* More on Rule #3
+
+Documenting SPARQL queries defeats the purpose of the semantic web. If you ask people to do this NO ONE will publish RDF. Also in rule #1 we ask a schema. RDF allows for data and schema discovery, that is one of the major selling points. So let's not have people do double work. A few examples is fine (of course), but it should never be a requirement. Actually I think an RDF schema is also optional, but that is me, you can ignore that.
