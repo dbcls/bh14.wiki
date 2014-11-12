@@ -140,3 +140,15 @@ Also, if you are going to create your own identifiers, how about using identifie
 * More on Rule #5 and #6
 
 I think these two rules are somewhat contrived and look more like software development rules. Not saying they should not be rules, but we should rethink it in terms of the data provider, rather than the data-consumer (pjotrp).
+
+----
+Great initiative! Personally, I think there's some merit in keeping the rules from being purely about software/datasource-development. This will enlarge the target-group (i.e. a little bit less CS, a little bit more life science).
+
+Robin's list:
+1. Do not reinvent the wheel (or original): _Creating new URI’s should be prevented. Instead, link to other sources. This will not only lead to lowered redundancy (and thus better performance) within the databases, but will also follow the general thought of RDF: linking data-sources together._ 
+2. Be clear and understandable: _Provide a fully-covered schema and textual description of your data. Keep in mind that not all users are RDF-gurus (yet): do not overcomplicate! Keep an up-to-date log of (planned) updates and/or changes._
+3. Keep it alive: _There is nothing worse then finding out that the data you want to use is outdated. Maintain and regularly update your RDF-data appropriately._
+4. Have a nice end: _While most of the work will/should be done via the terminal, practice shows that a working web-based (SPARQL-)interface has value. Combine this with (D3-based) interactive graph-visualisation and RDF-conversion for optimal use._
+5. Publish or perish: _Like any other resource or result: publish it! Provide users of your data with clear citing instructions._
+6. Show and tell: _Provide users usage-examples in order to let them fully take advantage of your data._
+7. Keep it open: _Use open-source licences and repositories for both the data and the accompanying software and text._
