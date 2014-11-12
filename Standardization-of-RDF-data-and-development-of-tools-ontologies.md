@@ -10,6 +10,9 @@ people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [in
   * SPARQL template queries to populate models
   * Generate example data from PubChem, DrugBank, etc
   * develop tools to execute evaluation
+* Materials for discussions
+  * [SPARQL queries to obtain statistics of an endpoint.](https://gist.github.com/yayamamo/8052bd4620c1c58adff8)
+  * [SPARQL interface to search the obtained statistics.](http://tm.dbcls.jp/tdp/)
 
 ## Aim 2: Approaches to RDF Data Publication
  * [https://github.com/dbcls/bh14/wiki/Ten-simple-rules-for-publishing-RDF-for-the-Life-Sciences](Ten simple rules for publishing RDF for the Life Sciences) 
