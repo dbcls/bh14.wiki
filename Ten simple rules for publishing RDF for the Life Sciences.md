@@ -15,27 +15,23 @@
 
 #Introduction#
 
-RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] have made their data available in RDF since more than 5 years ago. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF conflicts with the aims of the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by data providers for the life scientists. These rules are the result of several years of practical experience in providing and modelling RDF resources as well as making use of them.
+RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] have made their data available in RDF since more than 5 years ago. Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF conflicts with the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by data providers for the computational life scientists and in general the RDF consumers. These rules are the result of several years of practical experience in providing and modelling RDF resources for the life science as well as making use of them.
 
 #Rules#
 
-* **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data.
+* **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data. A good scheme should contain all the necessary components needed to be able to browse your data.
 
-* **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NOSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly?) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data satisfying some query condition.
+* **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NoSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data which satisfy some defined query conditions.
 
-* **Rule 3: Provide examples on how to use your data in natural language along with the corresponding SPARQL query, make sure to explain or document the underlying goal for each example.** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
+* **Rule 3: Provide examples on how to use your data in natural language along with the corresponding SPARQL query, make sure to explain or document the underlying goal for each example.** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate not only how rich your data is but also the benefits of using it. Every example should come along with an short description, usually the question you could answer while using your RDF data.
 
-* **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behavior should be stopped. If you adopt a child ...
+* **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. Adding new identifiers pollutes the RDF space. If you have already released such type of identifiers, clean your data in the next release.
 
-* **Rule 5: Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as  much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before. You do not want to break your users' production pipelines.
+* **Rule 5: Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before.
 
-* **Rule 6: Define the scope of your dataset and the use-cases it should support** 
-LJGC: Not sure about this rule. This is not particular for RDF data publication but for any data publication. It actually comes before publishing, when you are designing you data model.
+* **Rule 6: Test and validate your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g., annotation pipelines). They will not be happy if the latest version of the data includes changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases! You do not want to break your users' production pipelines and lose consumers, do you? Alos, you should validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
 
-* **Rule 7.1: Test your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g., annotation pipelines). They will not be happy if the latest version of the data includes changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases!
-
-* **Rule 7.2: Validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
-LJGC: This is similar to the previous rule, they can probably be merged.
+* **Rule 7: Define the scope of your dataset and the use-cases it should support** 
 
 * **Rule 8: Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, etc.)
 
@@ -57,11 +53,14 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 
 - Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
 
-- the UniProt Consortium. (2013). "Update on activities at the Universal Protein Resource (UniProt) in 2013." Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
+- the UniProt Consortium. (2013). **Update on activities at the Universal Protein Resource (UniProt) in 2013.** Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
 
 ***
 
 #More ideas and thoughts#
+
+
+LJGC: Not sure about rule 7. This is not particular for RDF data publication but for any data publication. It actually comes before publishing, when you are designing you data model.
 
 * provide a VoID dataset description 
  -> see HCLS profile
