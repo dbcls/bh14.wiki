@@ -77,3 +77,17 @@ Joachim
 *  RDF in NoSQL
    *  configured Hadoop & Hive
    *  converted more PubChemRDF into JSON-LD; loaded into Hive and run some test queries
+
+### Day 3
+
+*  SPARQL endpoint monitoring/QA
+   *  replace Yummydata's visualization with d3sparql (still evaluating)
+   *  old Yummydata site is not available; temporarily (?) deployed to OpenShift (Paas)
+   *  yummydata.org restarted by Andrea on 2014-11-12, see http://yummydata.org/test/
+       * fuseki and website up!
+       * monitoring data: to update
+*  D2R
+   *  ...
+*  on-the-fly RDFization (for SPARQL queries)
+   *  ...
+*  RDF in NoSQL
