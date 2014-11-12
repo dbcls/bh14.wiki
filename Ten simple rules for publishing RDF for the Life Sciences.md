@@ -9,7 +9,7 @@
 
 **Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
-#Before writing your rule, please read:#
+#Before writing your rule:#
 
 http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
 
