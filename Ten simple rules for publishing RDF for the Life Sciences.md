@@ -21,9 +21,6 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data.
 
-  * this would be an ontology and could (should?) be published in OWL? -- RH
-  * once the data author builds an owl file, showing the scheme can be easily such as using http://www.essepuntato.it/lode/ etc. -- YY
-
 * **Rule 2: make your data available through a SPARQL endpoint** SPARQL is the first standardized NOSQL query language and can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly?) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data satisfying some query condition.
 
 * **Rule 3: Provide examples on how to use your data in natural language along with the corresponding SPARQL query, make sure to explain or document the underlying goal for each example.** Having a series of example queries to navigate through the data will improve its consumability. Typically, examples go from simple queries, with a few sentences, to complex ones, in which you demonstrate how rich your data is. Every example should come along with an short description, usually the question you could answer while using your RDF data.
@@ -85,6 +82,11 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 * consider use of URIs, blank nodes, or UUID
 
 * **Provide a way to obtain a subset (subgraph) of RDF triples.** UniProt provides a away to export the subset by searching with a Keyword (like TaxID=9606) in RDF format. Sometime released whole RDF files are too large to handle in personal computer.
+
+* about Rule 1 above:
+
+  * this would be an ontology and could (should?) be published in OWL? -- RH
+  * once the data author builds an owl file, showing the scheme can be easily such as using http://www.essepuntato.it/lode/ etc. -- YY
 
 * Bio-databases often have a colon-separated ID system like {NAMESPACE}:{CODE}, cf pmid:1234567. Such IDs are sometime included as <code>\<pmid:1234567\></code> in Turtle formatted RDF file by using ad-hoc scripts, then we got errors to process it in RDF stores.
 * there are two components to this rule: one is about URIs for entities, the other for URIs for predicates/relations
