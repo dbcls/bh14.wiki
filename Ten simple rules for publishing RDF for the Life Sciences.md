@@ -116,7 +116,7 @@ Documenting SPARQL queries defeats the purpose of the semantic web. If you ask p
 
 Ontologies allow for remapping identifiers. I think it is fine to use your own internal identifiers and afterwards map them to match outside resources (pjotrp).
 
-Also, if you are going to create your own identifiers, how about using identifiers.org?
+Also, if you are going to create your own identifiers, how about using identifiers.org (or similar)? (Mikel Egaña Aranguren)
 
 * More on Rule #5 and #6
 
