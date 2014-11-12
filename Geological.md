@@ -11,7 +11,7 @@ In English
 * W3C [http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services](http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services)
 * GeoRSS [http://www.georss.org/index.html](http://www.georss.org/index.html)
 * GeoNames [http://www.geonames.org/ontology/documentation.html](http://www.geonames.org/ontology/documentation.html)
-       english, norwegian and swedish, russian, bulgarian
+       -- english, norwegian and swedish, russian, bulgarian
 
 ### References
 In English
