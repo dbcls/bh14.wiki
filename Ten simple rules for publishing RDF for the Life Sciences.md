@@ -53,7 +53,7 @@ Pjotr's list:
 2. Always use existing URI identifiers for (non-internal) linked data
 3. Re-use existing onthologies and provide an RDF schema for download
 4. Use translators such as SADI and parsers to convert live and existing data to RDF
-5. Put parsers and unit test into public repositorise and abide by the 'small tools manifesto'
+5. Put parsers and unit test into public repositorise and abide by the [small tools manifesto](https://github.com/pjotrp/bioinformatics)
 6. When you have SPARQL make it available through VoID service descriptions (SD)
 7. Provide examples of use on a public website
 8. Provide persistent and derefenceable URIs
