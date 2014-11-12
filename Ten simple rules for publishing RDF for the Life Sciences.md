@@ -106,4 +106,8 @@ The problem with a SPARLQ endpoint is that the underlying architecture is notori
 
 * More on Rule #3
 
-Documenting SPARQL queries defeats the purpose of the semantic web. If you ask people to do this NO ONE will publish RDF. Also in rule #1 we ask a schema. RDF allows for data and schema discovery, that is one of the major selling points. So let's not have people do double work. A few examples is fine (of course), but it should never be a requirement. Actually I think an RDF schema is also optional, but that is me, you can ignore that.
+Documenting SPARQL queries defeats the purpose of the semantic web. If you ask people to do this NO ONE will publish RDF. Also in rule #1 we ask a schema. RDF allows for data and schema discovery, that is one of the major selling points. So let's not have people do double work. A few examples is fine (of course), but it should never be a requirement. Actually I think an RDF schema is also optional, but that is me, you can ignore that (pjotrp).
+
+* More on Rule #4
+
+Ontologies allow for remapping identifiers. I think it is fine to use your own internal identifiers and afterwards map them to match outside resources (pjotrp).
