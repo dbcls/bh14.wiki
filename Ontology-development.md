@@ -20,6 +20,7 @@
         * http://www.kegg.jp/kegg/download/kegtools.html
     * Would visualization using Cytoscape help curation?
         * https://dl.dropboxusercontent.com/u/17348116/cyto-transformation.png
+  * The issues (Days 3-4)
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
@@ -75,6 +76,7 @@
       * insect-microbe interaction: 8 papers (or reviews)
       * plant-microbe interaction: 2 papers (or reviews)
       * insect-plant-microbe interaction: 5 papers (or reviews)
+  * The issues (Days 3-4)
 
 you may find additional support through these persons:
   * http://www2.unine.ch/ethol/page-5883.html
