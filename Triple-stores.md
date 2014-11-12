@@ -92,4 +92,5 @@ Joachim
 *  on-the-fly RDFization (for SPARQL queries)
    *  ...
 *  RDF in NoSQL
-   *  ...
+   *  Elasticsearch installed, configured, test data loaded
+   *  pondered about benchmarking use cases -- no fair solution across Hive, Elasticsearch, others
