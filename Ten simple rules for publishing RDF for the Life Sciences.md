@@ -141,6 +141,10 @@ Also, if you are going to create your own identifiers, how about using identifie
 
 I think these two rules are somewhat contrived and look more like software development rules. Not saying they should not be rules, but we should rethink it in terms of the data provider, rather than the data-consumer (pjotrp).
 
+* More on Rule #6 
+
+In research reproducibility is key. I think this could be part of rule 6, i.e.; Always ensure that old versioned graphs remain available to ensure reproducibility (jdeligt).
+
 ***
 Great initiative! Personally, I think there's some merit in keeping the rules from being purely about software/datasource-development. This will enlarge the target-group (i.e. a little bit less CS, a little bit more life science).
 
