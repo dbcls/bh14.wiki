@@ -77,10 +77,10 @@
       * plant-microbe interaction: 2 papers (or reviews)
       * insect-plant-microbe interaction: 5 papers (or reviews)
   * The issues (Days 3-4)
-
-you may find additional support through these persons:
-  * http://www2.unine.ch/ethol/page-5883.html
-  * http://scholar.google.ch/citations?user=gqNipEUAAAAJ&hl=en
+    * you may find additional support through these persons:
+      * http://www2.unine.ch/ethol/page-5883.html
+      * http://scholar.google.ch/citations?user=gqNipEUAAAAJ&hl=en
+    * Thanks a million! :)
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
