@@ -6,6 +6,10 @@
 * test
 
 
+### Links to WebSites
+In English
+* GeoRSS [http://www.georss.org/index.html](http://www.georss.org/index.html)
+
 ### References
 In English
 * W3C [http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services](http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services)
