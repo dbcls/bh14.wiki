@@ -16,6 +16,7 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * reStructuredText docstrings https://github.com/biopython/biopython/pull/376
     * BLAST+ wrapper update https://github.com/biopython/biopython/pull/328
     * BioSQL fix for mysql-connector-python v2 https://github.com/biopython/biopython/issues/370
+    * Relative paths in sequence indexes https://github.com/biopython/biopython/pull/381
+    * Split LaTeX file for Tutorial https://github.com/biopython/biopython/pull/419
   * In progress or planned:
     * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
-    * Split LaTeX file for Tutorial https://github.com/biopython/biopython/pull/419
