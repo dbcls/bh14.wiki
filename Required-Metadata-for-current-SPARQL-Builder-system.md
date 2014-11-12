@@ -4,29 +4,11 @@ To assist SPARQL query construction, we use a labeled and weighted multigraph
 whose nodes correspond to classes and edges correspond to predicates.
 To construct such graph, we uses "SPARQL Builder Metadata" 
 that is a metadata for SPARQL endpoint and its dataset.
-The goal of this page is to extract required vocabularies .
+The goal of this page is to extract required metadata and to describe SPARQL queries for them.
 
-## Vocabularies for Required Metadata
+## Required Metadata and SPARQL queries
+* 
 
-* From SPARQL 1.1 Service Description (sd:)
-  * predicates
-    * sd:endpoint
-  * classes
-    * sd:Service
-    * sd:Dataset
-* From VoID (void:)
-* From refs, rd.
-* Original vocabulary (sbm:)
-  * predicates
-    * sbm:subjectClass
-    * sbm:objectClass
-    * sbm:objectDatatype
-    * sbm:crawlStartTime
-    * sbm:crawlStartTime
-    * sbm:crawlEndTime
-  * classes
-    * sbm:ClassRelation
-    * sbm:CrawlLog
 
 ## References
 
