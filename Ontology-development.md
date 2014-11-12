@@ -1,9 +1,3 @@
-## Ontology Mapping / Extension 
-(Jung-jae)
-* find overlaps between BioPortal/OBO ontologies 
-(..., …, …, …, Erick [interested])
-* extend ontologies using ontology mapping/learning
-
 ## PIERO reaction ontology - data curation and tool development 
 (Mas Kot, T Toki, mol, Yosuke, Erick [interested])
   * http://reactionontology.org/
@@ -85,6 +79,12 @@
 you may find additional support through these persons:
   * http://www2.unine.ch/ethol/page-5883.html
   * http://scholar.google.ch/citations?user=gqNipEUAAAAJ&hl=en
+
+## Ontology Mapping / Extension 
+(Jung-jae)
+* find overlaps between BioPortal/OBO ontologies 
+(..., …, …, …, Erick [interested])
+* extend ontologies using ontology mapping/learning
 
 ## Work on the FALDO paper 
 (Peter) 
