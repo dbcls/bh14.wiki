@@ -1,19 +1,15 @@
-* Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF (do not forget to add your name!)
-* We aim at publishing the rules in PLoS CB
-* michel thoughts: https://docs.google.com/document/d/1YgQabYiZio1RB2wxEvMlV8gXY9dxZ5C6LHzqFM-pxts/edit
-* Try to follow the 10 rules paper series style ;-)
-* if you do not agree with a rule, please elaborate why you disagree.
-* In case you find your rule already in the proposal, please merge it with your proposal
-
 **Tentative title:** _Ten simple rules to publish RDF for the Life Sciences_
 
 **Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
-#Before writing your rule:#
+#Before adding your rule:#
 
-http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
-
-There may be some overlap with the "Ten Simple Rules for Providing a Scientific Web Resource" paper.
+* Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF (do not forget to add your name/contact details!)
+* We aim at publishing these rules in PLoS CB
+* Try to follow the 10 rules paper series style: http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
+* There may be some overlap with the "Ten Simple Rules for Providing a Scientific Web Resource" paper.
+* if you do not agree with a rule, please elaborate why you disagree.
+* In case you find your rule already in the proposal, please merge it with your proposal
 
 **Everybody** is invited to edit this page and add comments on this page. By the end of this week (**14th of Nov 2014**) we will narrow down the list to 10 rules.
 
@@ -73,7 +69,7 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 
 ***
 
-#Other ideas#
+#More ideas and thoughts#
 
 * provide a VoID dataset description 
  -> see HCLS profile
@@ -88,6 +84,8 @@ LJGC: This is similar to the previous rule, they can probably be merged.
 ** use persistent URIs 
 ** provide dereferenceable URIs
 ** Rule 4 would also be part of these principles
+
+* michel thoughts: https://docs.google.com/document/d/1YgQabYiZio1RB2wxEvMlV8gXY9dxZ5C6LHzqFM-pxts/edit
 
 * consider use of URIs, blank nodes, or UUID
 
