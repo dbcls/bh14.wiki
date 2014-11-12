@@ -46,7 +46,7 @@
   * However some data seems old and some information seems missing.
   * Added missing information based on ICD-10 Version:2010.
   * Completed four digits ID such as B17.9.
-  * ![four_digits_venn_diagram](http://www.fastpic.jp/images.php?file=6287669598.png)
+  * ![four_digits_venn_diagram](http://www.fastpic.jp/images.php?file=8349581308.png)
   * This is an example for WHO-derived data (a bit fake for license).
     * These 9029 data use ```dcterms:hasVersion  "2010" ``` to distinguish.
 
@@ -91,6 +91,32 @@ where
          FILTER (STRLEN(?id) = 5)  }
 ```
   * Try 3 digits (e.g. A09).
+
+### 2014-11-12
+  * Confirm the four digits data again.
+    * 1042 data have no rdfs:subClassOf, so added the superClass.
+```
+prefix bf:    <http://bibframe.org/vocab/> 
+prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> 
+prefix skos:  <http://www.w3.org/2004/02/skos/core#> 
+prefix umls:  <http://bioportal.bioontology.org/ontologies/umls/> 
+prefix dcterms:   <http://purl.org/dc/terms/> 
+prefix owl:   <http://www.w3.org/2002/07/owl#> 
+
+insert { ?s rdfs:subClassOf ?parenturi.}
+where {
+?s skos:notation  ?id.
+OPTIONAL{?s rdfs:subClassOf ?parent.}
+FILTER(!bound(?parent))
+
+ BIND(substr(?id,0,4) as ?parentid)
+ BIND (URI(CONCAT("http://purl.bioontology.org/ontology/ICD10/",?parentid)) as ?parenturi)
+ FILTER (STRLEN(?id) = 5)
+
+}
+```
+
 ### References
 
  * [DiseaseID on SPARQLTHON.](http://wiki.lifesciencedb.jp/mw/DiseaseID) (Japanese)
