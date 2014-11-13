@@ -19,6 +19,7 @@ Generate a linked semantic resource with information about corals, including
 * Coral Trait Database: http://coraltraits.org/ compilation of scleractinian coral life history trait, phylogenetic and biogeographic data
 * Reef Record DB: http://globalreefrecord.org/home_scientific has videos of coral reefs, at multiple points in time so that changes become visible
 * to check: COML: http://www.comlsecretariat.org/
+* OBIS: Oceanic Biogeographic Information System http://iobis.org/home
 
 ### Molecular data
 * http://edwards.sdsu.edu/CoralDB/ bunch of sequence data from various coral species
