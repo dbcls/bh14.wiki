@@ -23,7 +23,7 @@
   * The issues (Days 3-4)
     * Continuous data curation
     * Joint KEGG BRITE representation
-    * PIERO Ver0.3 Schema <img src="https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png">
+    * PIERO Ver0.3 Schema <img src="https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png"> This is a future plan of PIERO. Not all of this has been implemented at this moment.
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
