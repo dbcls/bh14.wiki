@@ -127,7 +127,7 @@ Semantic Web Integration Tool (SWIT)
 </map>
 ```
 
-Now the RDF are stored in Virtuoso
+Now the RDF is stored in Virtuoso
 * -> test the SPARQL queries
 
 ## SPARQL and phylogenetic tree ##
