@@ -285,8 +285,8 @@ PREFIX orthology:<http://miuras.inf.um.es/ontologies/orthology.owl#>
 SELECT ?idgene1 ?idgene2 
 WHERE{
 ?cluster2 rdf:type/rdfs:subClassOf* orthology:OrthologsCluster.
-?cluster2 orthology:hasHomologous* ?cluster3.
-?cluster2 orthology:hasHomologous* ?cluster4.
+?cluster2 orthology:hasHomologous ?cluster3.
+?cluster2 orthology:hasHomologous ?cluster4.
 ?cluster3 orthology:hasHomologous* ?gene1.
 ?cluster4 orthology:hasHomologous* ?gene2.
 ?gene1 rdf:type orthology:OrthologyGene.
