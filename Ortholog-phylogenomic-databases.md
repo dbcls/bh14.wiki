@@ -278,17 +278,28 @@ Results
 ### Using the common ontology ###
 All pairs of orthologs  (using orthology ontology)
 ```
-SELECT ?gene1 ?gene2
-WHERE { 
-?cluster2 rdf:type/rdfs:subClassOf orthology:OrthologsCluster.
-?cluster2 orthology:hasHomologous ?cluster3.
-?cluster2 orthology:hasHomologous ?cluster4.
+PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX obo:<http://purl.obolibrary.org/obo/>
+PREFIX orthology:<http://miuras.inf.um.es/ontologies/orthology.owl#>
+
+SELECT ?idgene1 ?idgene2 
+WHERE{
+?cluster2 rdf:type/rdfs:subClassOf* orthology:OrthologsCluster.
+?cluster2 orthology:hasHomologous* ?cluster3.
+?cluster2 orthology:hasHomologous* ?cluster4.
 ?cluster3 orthology:hasHomologous* ?gene1.
 ?cluster4 orthology:hasHomologous* ?gene2.
-?gene1 rdf:type orthology:Gene.
-?gene2 rdf:type orthology:Gene.
-FILTER( ?cluster3 != ?cluster4).
+?gene1 rdf:type orthology:OrthologyGene.
+?gene2 rdf:type orthology:OrthologyGene.
+?gene1 orthology:identifier ?idgene1.
+?gene2 orthology:identifier ?idgene2.
+?gene1 obo:RO_0002162 ?specie1.
+?gene2 obo:RO_0002162 ?specie2.
+FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 && ?specie1 != ?specie2).
 }
+GROUP BY ?gene1
+ORDER BY asc(?gene1)
+
 ```
 
 All pairs of paralogs (using orthology ontology)
