@@ -83,7 +83,7 @@
     * you may find additional support through these persons:
       * http://www2.unine.ch/ethol/page-5883.html
       * http://scholar.google.ch/citations?user=gqNipEUAAAAJ&hl=en
-    * Thanks a million! :)
+    　* Thanks a million! :)
     * Analysis of insect-chemical-plant relationships using InsectInDB and Pherobase
       * Butterflies as an example <img src="https://dl.dropboxusercontent.com/u/17348116/Lepidoptera.png">
       * Mapping of food-web networks and pollination networks onto this tripartite graph needs species data standardization. 
