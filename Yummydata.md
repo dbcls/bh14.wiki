@@ -20,7 +20,7 @@ Existing general-purpose sparql endpoint monitoring:
 - [sparqles @ okfn website](http://sparqles.okfn.org/availability) (down as of 2014-11-11) - [paper](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf)
 
 #Things to do
-
+![BH14 YummyData project](https://www.evernote.com/shard/s8/sh/73b1bc9f-1811-4020-b058-418e8042e94a/2e81b846260fb74a/res/683a41b3-37a1-45d9-b2d0-f575709bf992/IMG_2758.JPG)
 
 #Code review
 status end bh13:
