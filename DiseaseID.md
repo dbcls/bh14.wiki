@@ -127,6 +127,7 @@ FILTER(!bound(?parent))
   * Confirm the hierarchy gap.
     * There are 3 patterns in the ICD10 hierarchy.
     * Confirm the patterns and correspondence ID.
+    * IDs shown below are the example.
 
 ![hierarchy between ID](http://www.fastpic.jp/images.php?file=4537988354.png)
 
