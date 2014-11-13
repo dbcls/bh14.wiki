@@ -33,7 +33,7 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 * **Rule 7: Define the scope of your dataset and the use-cases it should support** Data consumers expect a description of the scope and coverage of your data, it should be explicitly stated which domain and subdomains your data relates to. Use-cases complement such description and make the scope even clearer.
 
-* **Rule 8: Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, etc.)
+* **Rule 8: Provide a license and a way to cite your resource** It has to be clear how your data could be used. Usually, if the RDF you will release is based on other data sources, you should check their licenses and propose yours according to those (e.g. making it more restrictive or keeping the identical rights). While doing this license checking exercise of your input sources, you might realise that some have more restrictions than others (e.g. ...), then you should probably define yours according to the most restrictive license. Moreover, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, URL in sourceforge, etc.)
 
 * **Rule 9: Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
 
@@ -181,5 +181,4 @@ JM, SJ:
 5. Documentation and examples are critical
 
 6. 
-
 
