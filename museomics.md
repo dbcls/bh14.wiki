@@ -7,6 +7,8 @@ Other related resource (in Japanese): https://sites.google.com/site/museumbioinf
 * day1: listing related resource and ontology
 * day2: checking geography ontology (isotope, soil, environment, etc)
 * day2: understanding ontology mapping between biology and geology
+* day3: listing metadata and data structure [here: ver2](https://docs.google.com/drawings/d/1U7dhA8cWq-bbedNiZia88fHtXOgALCr_9EUveitjM0Y/edit?usp=sharing)
+* day3: trying to extract attributes from references via BioSample ID or Taxonomy ID 
 
 ## Topics
 ### integration of ancient biomolecular data and archeological records 
