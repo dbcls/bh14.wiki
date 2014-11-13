@@ -208,4 +208,4 @@ Yasset Ideas:
  -> Get the right tool: It would be interesting to cite tools that are stable, for schema validation, SPARQL query 
     design, etc. (http://www.ploscompbiol.org/article/fetchObject.action?uri=info%3Adoi%2F10.1371%2Fjournal.pcbi.1003833&representation=PDF)
 
- ->   
+ ->  One example (http://www.ploscollections.org/article/fetchObject.action?uri=info%3Adoi%2F10.1371%2Fjournal.pcbi.1003285&representation=PDF) 
