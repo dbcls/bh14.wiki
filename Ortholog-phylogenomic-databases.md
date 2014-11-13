@@ -308,4 +308,4 @@ FILTER( ?cluster3 != ?cluster4).
 
 ## Search Interface ##
 * http://mbgd.nibb.ac.jp/sparql/
-* http://mbgd.nibb.ac.jp:8033/sparql/
+* http://mbgd.nibb.ac.jp/sparql/editable/
