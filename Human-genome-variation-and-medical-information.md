@@ -59,7 +59,7 @@ SELECT DISTINCT ?transcript ?id ?variant_label ?allele_label ?consequence ?type_
    ?transcript obo:SO_transcribed_from ensembl:ENSG00000139618 ;
                dcterms:identifier ?id .
  }
- SERVICE <http://54.148.37.72:8891/sparql> {
+ SERVICE <http://local:8890/sparql> {
 	?gene_variant obo:so_overlaps ?transcript .
     ?gene_variant a ?consequence .
     ?variant ensemblvar:has_clinical_significance ?clinsig . 
