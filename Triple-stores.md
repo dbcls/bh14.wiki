@@ -131,4 +131,18 @@ Joachim
       * input: two input classes & an endpoint list
       * out: SPARQL query (on going)
           * the generated queries are nearly exponential growth as the length of paths increase(need reducing search space)
-   
+
+### Day 5
+
+*  Thierry/Yasunori: SPARQL endpoint monitoring/QA - see [[Yummydata]]
+   *  Monitoring results: data types refactoring (plain literals -> XML literals) <-> Andrea
+*  D2R
+   *  [...]
+*  on-the-fly RDFization
+   *  [...]
+*  Joachim: RDF in NoSQL
+   *  [...]
+*  Tazro: Converting Joachim's script into docker file
+   *  [...]
+*  Hongyan: federated SPARQL query benchmarking
+   *  [...]
