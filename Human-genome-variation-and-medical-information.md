@@ -4,10 +4,9 @@
 captures relationships between genes, transcripts, proteins, genomic regions
  * Human variation
   * Current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
+  * SPARQL endpoint running on Amazon EC2 server 
+  * Example ttl file for all variants on BRCA2 gene here http://www.ebi.ac.uk/~jupp/downloads/human_77_variation.ttl.gz
 
-Example ttl file for all variants on BRCA2 gene here http://www.ebi.ac.uk/~jupp/downloads/human_77_variation.ttl.gz
-
-SPARQL endpoint running on Amazon EC2 server (note may be down) http://54.148.37.72:8891/sparql
 
 Example queries
 ~~~
