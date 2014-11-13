@@ -184,6 +184,10 @@ JM, SJ:
 
 ----------------------------------
 Yasset Ideas:
+
+    In the introduction is important to highlight why do we need this ten rules. Posible citations to errors in data 
+    integration, bad example of RDF databases.  
+
  -> Rule 1. Design of Schema is not commented, scalability, redundancy, performance can be really good topics to 
     also comment. Comment about target users and uses cases and its relation with the data schema.
 
@@ -197,4 +201,10 @@ Yasset Ideas:
  -> Rule 7. Should be moved close to rule 1. Rule one & 7 share lot of ideas, I think you you highlight firstly 
     target audience, uses cases. (rule 1). Then you should talk about schema and related things (rule 2).  
 
- -> Rule 10. 
+ Missing points in the rules are:
+ 
+ -> the ontologies: which ontology we should use, relation between ontologies, tools. 
+
+ -> tools: It would be interesting to cite tools that are stable, for schema validation, SPARQL query design, etc.
+
+ ->   
