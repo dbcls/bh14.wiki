@@ -98,18 +98,21 @@ Joachim
    *  using d3sparql for results in graphics/plot - ongoing
    *  development/test server setup at DBCLS, with local Fuseki installation
 *  D2R
-   *  Robert: Sparqlify environment setup, fixing bugs
-      *  concurrent query planning bugs
-      *  web app crashes if PostgreSQL queries are killed
-      *  incomplete JAR deployed
+   *  Robert
+      *  Sparqlify environment setup, fixing bugs
+         *  concurrent query planning bugs
+         *  web app crashes if PostgreSQL queries are killed
+         *  incomplete JAR deployed
    *  Toyofumi
       *  documented approach (D2R & Medline) in BioHackathon wiki
       *  Allie (searches abbreviations, gives you the long form), web service content negotiation for JSON-LD added
 *  on-the-fly RDFization
-   *  Raoul & Francesco: able to perform SPARQL 1.1 queries on VCF files (Picard libraries)
-   *  Raoul & Francesco: working on a SPARQL endpoint in JRuby (Ruby RDF)
-   *  Raoul & Francesco: experimenting with different indexes for better performance
-   *  Simon: on-the-fly RDFization using Sesame (based on Jerven's code) as well as Jena (new approach)
+   *  Raoul & Francesco
+      *  able to perform SPARQL 1.1 queries on VCF files (Picard libraries)
+      *  working on a SPARQL endpoint in JRuby (Ruby RDF)
+      *  experimenting with different indexes for better performance
+   *  Simon
+      *  on-the-fly RDFization using Sesame (based on Jerven's code) as well as Jena (new approach)
 *  Joachim: RDF in NoSQL
    *  Elasticsearch configured and some test data loaded
    *  converting DBpedia, more PubChemRDF, and Mouse variation data to JSON-LD
