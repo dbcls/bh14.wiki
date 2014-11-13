@@ -127,7 +127,7 @@ Joachim
       * establised with FedX for Bio2RDF data (done)
       * to do: out put hint message when system exception or error occurs
      
-   * generate SPARQL query:
+   * generate SPARQL query[see G8]:
       * input: two input classes & an endpoint list
       * out: SPARQL query (on going)
           * the generated queries are nearly exponential growth as the length of paths increase(need reducing search space)
