@@ -46,7 +46,9 @@
   * However some data seems old and some information seems missing.
   * Added missing information based on ICD-10 Version:2010.
   * Completed four digits ID such as B17.9.
-  * ![four_digits_venn_diagram](http://www.fastpic.jp/images.php?file=8349581308.png)
+
+![four_digits_venn_diagram](http://www.fastpic.jp/images.php?file=8349581308.png)
+
   * This is an example for WHO-derived data (a bit fake for license).
     * These 9029 data use ```dcterms:hasVersion  "2010" ``` to distinguish.
 
@@ -85,7 +87,7 @@ prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 prefix umls: <http://bioportal.bioontology.org/ontologies/umls/>
 prefix bf: <http://bibframe.org/vocab/>
 
-insert {?s bf:classification "small".}
+insert {?s bf:classification "four-character_subcategories".}
 where
 { ?s skos:notation ?id.
          FILTER (STRLEN(?id) = 5)  }
@@ -94,7 +96,7 @@ where
 
 ### 2014-11-12
   * Confirm the four digits data again.
-    * 1042 data have no rdfs:subClassOf, so added the superClass.
+    * 1042 data have no rdfs:subClassOf, so added them.
 ```
 prefix bf:    <http://bibframe.org/vocab/> 
 prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
@@ -116,6 +118,14 @@ FILTER(!bound(?parent))
 
 }
 ```
+
+  * Check the three digits data.
+
+![three digits diagram](http://www.fastpic.jp/images.php?file=3016626632.png)
+
+  * Added these WHO only data and all of them are added dcterms:hasVersion  ”2010”
+  * Confirm the hierarchy gap.
+    * There are 3 patterns in the ICD10 hierarchy.
 
 ### References
 
