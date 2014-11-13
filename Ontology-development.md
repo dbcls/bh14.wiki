@@ -86,7 +86,7 @@
     * Thanks a million! :)
     * Analysis of insect-chemical-plant relationships using Pherobase
       * Papilio butterflies as an example https://dl.dropboxusercontent.com/u/17348116/Papilio.png
-    * Interaction Web Database x Pherobase
+      * Adding the food-web information may help?
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
