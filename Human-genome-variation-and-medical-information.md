@@ -14,51 +14,41 @@ Example queries
 
 Ex 1. Get all variants for a given transcript
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX ensembltranscript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
 PREFIX ensemblvar: <http://rdf.ebi.ac.uk/terms/ensemblvariation/>
 
 SELECT ?variant ?type_label ?allele ?type WHERE {
-
 ?gene_variant obo:so_overlaps ?transcript .
 ?allele ensemblvar:has_variant_effect ?gene_variant . 
 ?variant ?hasallele ?allele .
 ?variant a ?type .
 ?type rdfs:label ?type_label .
- 
 }
 
 Ex 2. Get all variants for range on chromosome 13:32300000-32400000
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 
 SELECT ?variant ?chromosome ?begin ?end WHERE {
-
-?variant faldo:location ?location .
-?location faldo:reference ?ref . 
-?ref rdfs:label ?chromosome . 
-?location faldo:begin [  faldo:position ?begin ] . 
-?location faldo:end [  faldo:position ?end ] .
-FILTER (?begin >= 32300000) .
-FILTER (?end <= 32400000) .
-
-VALUES ?ref {<http://rdf.ebi.ac.uk/resource/ensembl/77/chromosome:GRCh38:13>}
+ ?variant faldo:location ?location .
+ ?location faldo:reference ?ref . 
+ ?ref rdfs:label ?chromosome . 
+ ?location faldo:begin [  faldo:position ?begin ] . 
+ ?location faldo:end [  faldo:position ?end ] .
+ FILTER (?begin >= 32300000) .
+ FILTER (?end <= 32400000) .
+ VALUES ?ref {<http://rdf.ebi.ac.uk/resource/ensembl/77/chromosome:GRCh38:13>}
 }
 
-3. Federated query from ensembl, get variants for a given gene (ENSG00000139618)
+3. Federated query from ensembl (http://wwwdev.ebi.ac.uk/rdf/services/ensembl/sparql), get variants for a given gene (ENSG00000139618)
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
-PREFIX ensembltranscript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
 PREFIX ensemblvar: <http://rdf.ebi.ac.uk/terms/ensemblvariation/>
-PREFIX ensemblterms: <http://rdf.ebi.ac.uk/terms/ensembl/>
 
 SELECT DISTINCT ?transcript ?id ?variant_label ?allele_label WHERE {
 
@@ -71,8 +61,8 @@ SELECT DISTINCT ?transcript ?id ?variant_label ?allele_label WHERE {
 	?gene_variant obo:so_overlaps ?transcript .
 	?allele ensemblvar:has_variant_effect ?gene_variant . 
 	?variant ?hasallele ?allele .
-    ?allele rdfs:label ?allele_label .
-    ?variant rdfs:label ?variant_label .
+        ?allele rdfs:label ?allele_label .
+        ?variant rdfs:label ?variant_label .
 	?variant a ?type .
 	?type rdfs:label ?type_label .
    }
