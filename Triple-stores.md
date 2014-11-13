@@ -113,6 +113,11 @@ Joachim
 *  Joachim: RDF in NoSQL
    *  Elasticsearch configured and some test data loaded
    *  converting DBpedia, more PubChemRDF, and Mouse variation data to JSON-LD
+*  Tazro: Converting Joachim's script into docker file
+   *  Dockerfiles are on [my github repo](http://github.com/inutano/bh14-docker-recipes)
+   *  can be pulled from [Docker Hub Repository](https://hub.docker.com/u/inutano/)
+   *  Push to github repo will automatically build on docker hub
+   *  Next: data uploading script into the container and configuration
 *  Hongyan: federated SPARQL query benchmarking
     
    * http://fsearch.dbcls.jp/bio2rdf/ -ongoing
@@ -124,4 +129,3 @@ Joachim
       * out: SPARQL query (on going)
           * the generated queries are nearly exponential growth as the length of paths increase(need reducing search space)
    
-
