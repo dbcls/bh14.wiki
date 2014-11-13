@@ -115,7 +115,8 @@ OrthoXML
 
 Semantic Web Integration Tool (SWIT)
 * http://sele.inf.um.es/swit/
-
+* XML file + mapping file -> RDF
+* mapping file
 ```
 <map>
         <type>Arch2Class</type>
@@ -125,6 +126,9 @@ Semantic Web Integration Tool (SWIT)
         </arch>
 </map>
 ```
+
+Now stored in Virtuoso
+* -> test SPARQL queries
 
 ## SPARQL and phylogenetic tree ##
 
