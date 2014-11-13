@@ -96,7 +96,7 @@
 (Peter) 
   * http://biorxiv.org/content/early/2014/02/02/002121 (preprint) 
   * https://github.com/JervenBolleman/FALDO-paper (LaTex source)
-
+  * Pull request to clarify representing INSDC compound locations https://github.com/JervenBolleman/FALDO-paper/pull/29 - see also the RDF Summit held May 2014 in Japan, https://github.com/dbcls/rdfsummit/wiki
 
 ## Back to the top
 https://github.com/dbcls/bh14/wiki
