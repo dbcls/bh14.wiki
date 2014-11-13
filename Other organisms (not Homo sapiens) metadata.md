@@ -50,4 +50,5 @@ Next discussion will be held at Wed. night (before dinner).
 * shinya
 * shu
 * maskot
+* robert H.
 * ...
