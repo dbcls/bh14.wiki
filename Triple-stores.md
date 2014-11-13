@@ -105,8 +105,10 @@ Joachim
    *  Toyofumi
       *  documented approach (D2R & Medline) in BioHackathon wiki
       *  Allie (searches abbreviations, gives you the long form), web service content negotiation for JSON-LD added
-*  on-the-fly RDFization (for SPARQL queries)
-   *  ...
+*  on-the-fly RDFization
+   *  able to perform SPARQL 1.1 queries on VCF files (Picard libraries)
+   *  working on a SPARQL endpoint in JRuby (Ruby RDF)
+   *  Simon: on-the-fly RDFization using Sesame (based on Jerven's code) as well as Jena (new approach)
 *  RDF in NoSQL
    *  Elasticsearch configured and some test data loaded
    *  converting DBpedia, more PubChemRDF, and Mouse variation data to JSON-LD
