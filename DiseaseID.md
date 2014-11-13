@@ -136,6 +136,71 @@ FILTER(!bound(?parent))
   * Ignore the hierarchy first and check the difference between BioPortal.
   * Before that, cut the after the decimal point based on WHO data.
     * e.g. A00-A09.9 -> A00-A09
+  * Just cut after the decimal point skos:notation ?id.
+```
+prefix bf:    <http://bibframe.org/vocab/>
+prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos:  <http://www.w3.org/2004/02/skos/core#>
+prefix umls:  <http://bioportal.bioontology.org/ontologies/umls/>
+prefix dcterms:   <http://purl.org/dc/terms/>
+prefix owl:   <http://www.w3.org/2002/07/owl#>
+
+delete {?s skos:notation ?id.}
+insert {?s skos:notation ?whoid.}
+where {
+?s skos:notation  ?id.
+FILTER (STRLEN(?id) = 9 )
+BIND(substr(?id,0,8) as ?whoid)
+}
+```
+   * Modify the subjects.
+```
+prefix bf:    <http://bibframe.org/vocab/>
+prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos:  <http://www.w3.org/2004/02/skos/core#>
+prefix umls:  <http://bioportal.bioontology.org/ontologies/umls/>
+prefix dcterms:   <http://purl.org/dc/terms/>
+prefix owl:   <http://www.w3.org/2002/07/owl#>
+
+delete {?s ?p ?o.}
+insert {?whouri ?p ?o.}
+where {
+?s skos:notation  ?id;
+?p ?o.
+
+BIND(substr(?id,0,8) as ?whoid)
+BIND (URI(CONCAT("http://purl.bioontology.org/ontology/ICD10/",?whoid)) as ?whouri)
+FILTER (STRLEN(?id) = 7 )
+
+}
+```
+   * Modify the object of rdfs:subClassOf
+```
+prefix bf:    <http://bibframe.org/vocab/>
+prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos:  <http://www.w3.org/2004/02/skos/core#>
+prefix umls:  <http://bioportal.bioontology.org/ontologies/umls/>
+prefix dcterms:   <http://purl.org/dc/terms/>
+prefix owl:   <http://www.w3.org/2002/07/owl#>
+
+delete{?s rdfs:subClassOf ?parent.}
+insert {?s rdfs:subClassOf ?whoparent.}
+where {
+?s skos:notation  ?id;
+rdfs:subClassOf ?parent.
+
+BIND(substr(str(?parent),44,10) as ?parentid)
+BIND(substr(str(?parent),44,7) as ?parentshortid)
+BIND (URI(CONCAT("http://purl.bioontology.org/ontology/ICD10/",?parentshortid)) as ?whoparent)
+#OPTIONAL{?s bf:classification ?class.}
+FILTER (STRLEN(?parentid) = 9 )
+
+}
+```
+
 
 ### References
 
