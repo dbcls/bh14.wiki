@@ -19,7 +19,7 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 * https://github.com/dbcls/bh14/wiki/Sample-searches-for-PubAnnotation
 
 ### 5. To test search (All)
-
+![](file:///Users/kev/Dropbox/BioHackathon%202014/screenshot8.png)
 ## Task 2
 
 To visualize text annotation in JBrowser (Robert B.)
