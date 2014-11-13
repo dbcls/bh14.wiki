@@ -20,6 +20,16 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
 * Rhea reactions?
 * KEGG Pathway, BRITE hierarchy?
 
+  * Perl annotation script takes mzTab file and looks for the "opt_global_kegg" field.
+    * From the KEGG Compound ID, retrieves KEGG cross reference info with KEGG REST API.
+      * BRITE, Pathway, Drug, Disease
+    * KEGG Compound ID is converted to ChEBI and ChEMBL IDs with LinkDB SPARQL EP
+    * ChEBI ID is searched in Reactome and MetaCyc to retrieve more pathways
+    * ChEMBL ID is queried to ChEMBL SPARQL EP to annotate compound properties
+      * InChI Key
+      * SMILES
+      * Molecular Formula
+
 ## G4-2. PROXI Specification
 
    * Definition of ontologies and PSI formats to be use. (https://github.com/psi-proxi) 
