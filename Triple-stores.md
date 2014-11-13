@@ -94,3 +94,16 @@ Joachim
 *  RDF in NoSQL
    *  Elasticsearch installed, configured, test data loaded
    *  pondered about benchmarking use cases -- no fair solution across Hive, Elasticsearch, others
+
+### Day 4
+
+*  SPARQL endpoint monitoring/QA - see [[Yummydata]]
+   *  using d3sparql to show list of monitoring results - done
+   *  using d3sparql for results in graphics/plot - ongoing
+   *  test server setup at dbcls, with local fuseki installation
+*  D2R
+   *  ...
+*  on-the-fly RDFization (for SPARQL queries)
+   *  ...
+*  RDF in NoSQL
+   *  ...
