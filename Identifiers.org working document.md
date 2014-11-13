@@ -1,7 +1,7 @@
 ### RDF data model for Identifiers.org
 
 Data model for Identifiers.org entity content
-* [Schema diagram]
+* ![Schema diagram](https://docs.google.com/drawings/d/1YPr7lZQHVr3rSRolevEXdn5f41ijvQ5XTZJI22wnW3I/edit)
 * Example code
 ~~~
 @prefix dc: <http://purl.org/dc/terms/> .
