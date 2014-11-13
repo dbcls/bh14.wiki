@@ -237,7 +237,20 @@ WHERE{
         [] rdf:type ?c.
 }
 
-... to be continued...
+// To get properties apearing in the dataset:
+SELECT DISTINCT ?p
+        FROM <graphURI>...
+WHERE{
+        ?s ?p ?o.
+}
+
+// To get datatypes apearing in	the dataset:
+SELECT DISTINCT (datatype(?o) AS ?ldt)
+        FROM <graphURI>...
+WHERE{
+        [] <propertyURI> ?o.
+        FILTER(isLiteral(?o))
+}
 </pre>
 
 ## References
