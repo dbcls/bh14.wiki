@@ -16,7 +16,7 @@ Metadata accompanying to the rock samples, isotope analyses, etc.
 ## G2-3. Artifacts Metadata (Archeological)
 Example: Specimens excavated from ruins, tombs, etc.
 
-**TODO:** Listing example metadata category to describe them.
+**TODO:** Listing example metadata category to describe them. => [result (Nov. 13)](https://docs.google.com/drawings/d/1U7dhA8cWq-bbedNiZia88fHtXOgALCr_9EUveitjM0Y/edit?usp=sharing)
 
 [[museomics]]
 
