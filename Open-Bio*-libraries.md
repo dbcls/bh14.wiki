@@ -26,3 +26,4 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * NCBI Entrez elink https://github.com/biopython/biopython/issues/361
   * In progress or planned:
     * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
+    * Pure Python SAM/BAM support https://github.com/peterjc/biopython/tree/SamBam2014a
