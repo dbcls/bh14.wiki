@@ -9,6 +9,7 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
   * BioRuby objects from/to RDF conversion
 * Biopython issues/pull-requests:
   * Done:
+    * GitHub issue tracker triage (e.g. closing already resolved issues)
     * Cope with UniProt format changes https://github.com/biopython/biopython/issues/369
     * CodonAlign updates https://github.com/biopython/biopython/pull/417
     * KEGG REST API https://github.com/biopython/biopython/pull/152
@@ -20,5 +21,8 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * Relative paths in sequence indexes https://github.com/biopython/biopython/pull/381
     * Split LaTeX file for Tutorial https://github.com/biopython/biopython/pull/419
     * MedLine parser fix for MESH terms https://github.com/biopython/biopython/issues/286
+  * Reviewed but not resolved:
+    * Restriction Enzyme rewrite https://github.com/biopython/biopython/pull/268
+    * NCBI Entrez elink https://github.com/biopython/biopython/issues/361
   * In progress or planned:
     * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
