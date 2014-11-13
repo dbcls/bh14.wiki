@@ -2,7 +2,6 @@
 
 ## Links ##
 * [Quest for Orthologs] (http://questfororthologs.org)
-* [OrthoXML] (http://orthoxml.org/xml/Main.html)
 
 ## Review and alignment of existing ontologies ##
 
@@ -106,6 +105,9 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 * [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
 
 ### From OrthoXML to RDF ###
+
+OrthoXML
+* [OrthoXML] (http://orthoxml.org/xml/Main.html)
 
 Semantic Web Integration Tool (SWIT)
 * http://sele.inf.um.es/swit/
