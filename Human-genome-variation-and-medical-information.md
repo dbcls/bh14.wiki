@@ -5,7 +5,7 @@ captures relationships between genes, transcripts, proteins, genomic regions
  * Human variation
   * Current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
 
-Example ttl file for all variants on BRCA2 gene
+Example ttl file for all variants on BRCA2 gene here http://www.ebi.ac.uk/~jupp/downloads/human_77_variation.ttl.gz
 
 Example queries
 ~~~
