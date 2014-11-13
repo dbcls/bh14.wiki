@@ -28,6 +28,7 @@ Generate a linked semantic resource with information about corals, including
 * Reef Record DB: http://globalreefrecord.org/home_scientific has videos of coral reefs, at multiple points in time so that changes become visible
 * to check: COML: http://www.comlsecretariat.org/
 * OBIS: Oceanic Biogeographic Information System http://iobis.org/home
+* List of coral and marine biodiversity data: http://data.unep-wcmc.org/
 
 ### Molecular data
 * http://edwards.sdsu.edu/CoralDB/ bunch of sequence data from various coral species
