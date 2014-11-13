@@ -58,3 +58,9 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
      -> Testing web services..** (Done)
      
       -> Working in first version of PRIDE2RDF
+
+# Discussions about new PROJECt The proteomics expression database project:
+  https://docs.google.com/document/d/1mRW3U3k_cHHMvc6CZJljzfWeA1lpMUU4Ppa-pZOMtIw/edit?usp=sharing
+
+
+ 
