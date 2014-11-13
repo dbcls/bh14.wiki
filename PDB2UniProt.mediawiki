@@ -4,13 +4,13 @@ From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-develop
 Sent an e-mail to Jerven asking if the usage of Day 2 was correct. 
 Then changed to the following:
 
- PDBr:2DTM/pdbx_poly_seq_scheme/B,2,TYR,93
-      faldo:position   93 ;
-      faldo:reference PDBr:2dtm/struct_asym/B ;
-      PDBr:uniprot_position PDBr:2dtm/uniprot_position/B,93 .
- PDBr:2dtm/uniprot_position/B,93 .
-      faldo:position   93 ;
-      faldo:reference uniprot:P18527 .
+ PDBr:1A00/pdbx_poly_seq_scheme/A,1,VAL,1
+      faldo:position   1 ;
+      faldo:reference PDBr:1A00/struct_asym/A ;
+      PDBr:uniprot_position PDBr:1A00/uniprot_position/A,1 .
+ PDBr:1A00/uniprot_position/A,1 .
+      faldo:position   2 ;
+      faldo:reference uniprot:P69905 .
 
 Additional classes and predicates are required in PDBx Ontology.
 
