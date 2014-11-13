@@ -24,6 +24,7 @@ Example: Specimens excavated from ruins, tombs, etc.
 Example: Invertebrate, coral (morphology will change depend the environment), etc.
 
 [[General Morphology]]
+
 [[Corals]]
 
 **TODO:** Listing terms describing the morphology/anatomy.
