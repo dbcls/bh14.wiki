@@ -107,6 +107,9 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 
 ### From OrthoXML to RDF ###
 
+Semantic Web Integration Tool (SWIT)
+* http://sele.inf.um.es/swit/
+
 ## SPARQL and phylogenetic tree ##
 
 ![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny5.png)
