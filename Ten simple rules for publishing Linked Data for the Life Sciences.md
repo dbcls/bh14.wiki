@@ -186,17 +186,15 @@ JM, SJ:
 6. 
 
 ----------------------------------
-Yasset Ideas:
+Yasset's ideas:
 
-    In the introduction is important to highlight why do we need this ten rules. Posible citations to errors in data 
-    integration, bad example of RDF databases.  
+    In the introduction is important to highlight why do we need this ten rules. Possible citations to errors in data integration, bad example of RDF databases.  
 
- -> Rule 1. Design of Schema is not commented, scalability, redundancy, performance can be really good topics to 
-    also comment. Comment about target users and uses cases and its relation with the data schema.
+ -> Rule 1. Design of Schema is not commented, scalability, redundancy, performance can be really good topics to also comment. Comment about target users and uses cases and its relation with the data schema.
 
  -> Rule 2. Set-up your own SPARQL endpoint or look for public end-points, integration with other resources.
 
- -> Rule 4. Services for mapping identifiers (should be good to cite some of them) for example Uniprot id map 
+ -> Rule 4. Services for mapping identifiers (should be good to cite some of them) for example UniProt id map 
     services. My point is also that you should provide a way to solve a problem or a reference. For example (http://nar.oxfordjournals.org/content/40/W1/W276)    is really useful for Protein identifier resolution. 
 
  -> Rule 5-6. Should be merge in an strong Rule and you will get more space for another one.
