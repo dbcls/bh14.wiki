@@ -11,7 +11,7 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 
 ### 2. RDFization
 * [[OpenAnnotation]] (Karin)
-* ContextAnnotation (Jin-Dong)
+* TextAnnotation (Jin-Dong)
 
 ### 3. To prepare benchmark questions (Kevin)
 * https://github.com/dbcls/bh14/wiki/Sample-searches-for-PubAnnotation
