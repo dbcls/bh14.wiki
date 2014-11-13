@@ -87,10 +87,6 @@ Joachim
    *  yummydata.org restarted by Andrea on 2014-11-12, see http://yummydata.org/test/
        * fuseki and website up!
        * monitoring data: to update
-*  D2R
-   *  ...
-*  on-the-fly RDFization (for SPARQL queries)
-   *  ...
 *  RDF in NoSQL
    *  Elasticsearch installed, configured, test data loaded
    *  pondered about benchmarking use cases -- no fair solution across Hive, Elasticsearch, others
@@ -100,13 +96,20 @@ Joachim
 *  SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  using d3sparql to show list of monitoring results - done
    *  using d3sparql for results in graphics/plot - ongoing
-   *  test server setup at dbcls, with local fuseki installation
+   *  development/test server setup at DBCLS, with local Fuseki installation
 *  D2R
-   *  ...
+   *  Robert: Sparqlify environment setup, fixing bugs
+      *  concurrent query planning bugs
+      *  web app crashes if PostgreSQL queries are killed
+      *  incomplete JAR deployed
+   *  Toyofumi
+      *  documented approach (D2R & Medline) in BioHackathon wiki
+      *  Allie (searches abbreviations, gives you the long form), web service content negotiation for JSON-LD added
 *  on-the-fly RDFization (for SPARQL queries)
    *  ...
 *  RDF in NoSQL
-   *  ...
+   *  Elasticsearch configured and some test data loaded
+   *  converting DBpedia, more PubChemRDF, and Mouse variation data to JSON-LD
 *  federated SPARQL query benchmarking
     
    * http://fsearch.dbcls.jp/bio2rdf/ -ongoing
