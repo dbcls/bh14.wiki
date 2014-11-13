@@ -116,6 +116,6 @@ Joachim
    * generate SPARQL query:
       * input: two input classes & an endpoint list
       * out: SPARQL query (on going)
-          the generated query is nearly exponential growth with the length of paths (need reducing search space)
+          *the generated query is nearly exponential growth with the length of paths (need reducing search space)
    
 
