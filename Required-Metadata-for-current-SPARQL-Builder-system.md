@@ -129,6 +129,4 @@ WHERE{
 
 ## References
 
-* SPARQL Builder Metadata Specification
-* SPARQL 1.1 Service Description
-* VoID
+* [SPARQL Builder Metadata Specification](http://www.sparqlbuilder.org/)
