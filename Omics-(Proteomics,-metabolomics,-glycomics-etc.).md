@@ -65,7 +65,7 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
 
    * Working in the PRIDE2RDF using the current PRIDE Web-services (high-priority).
      
-     -> Testing web services..** (Done)
+     -> Testing web services..** (http://data.dbcls.jp/~kawano/pride2rdf/PXD001328_part.nt)
      
       -> Working in first version of PRIDE2RDF
 
