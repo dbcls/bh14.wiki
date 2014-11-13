@@ -108,6 +108,7 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 
 OrthoXML
 * [OrthoXML] (http://orthoxml.org/xml/Main.html)
+* [documentation] (http://orthoxml.org/0.3/orthoxml_doc_v0.3.html)
 
 Semantic Web Integration Tool (SWIT)
 * http://sele.inf.um.es/swit/
