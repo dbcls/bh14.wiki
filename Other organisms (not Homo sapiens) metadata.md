@@ -9,7 +9,8 @@ Metadata accompanying to the DNA sequences (genome, metagenome, host conditions 
 
 Metadata accompanying to the rock samples, isotope analyses, etc.
 
-**TODO:** Listing example metadata category to describe the samples/analyses.
+**DONE:** Listing example metadata category to describe the samples/analyses.
+**TODO:** Making example datasets
 
 [[Geological]]
 
