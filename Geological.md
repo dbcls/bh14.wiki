@@ -18,6 +18,11 @@ In English
 * GeoNames [http://www.geonames.org/ontology/documentation.html](http://www.geonames.org/ontology/documentation.html)
        -- english, norwegian and swedish, russian, bulgarian
 
+### Possible Related Journal
+In English
+ * Computers & Geosciences [Journal of http://www.sciencedirect.com/science/journal/00983004](Journal of http://www.sciencedirect.com/science/journal/00983004)
+
+
 ### References
 In English
 * Raskin RG and Pan MJ (2005) [http://www.sciencedirect.com/science/article/pii/S0098300405001020#](http://www.sciencedirect.com/science/article/pii/S0098300405001020#)
