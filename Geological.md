@@ -20,6 +20,7 @@ In English
 
 ### References
 In English
+* Raskin RG and Pan MJ (2005) http://www.sciencedirect.com/science/article/pii/S0098300405001020#
 * Xiaogang MA., et al (2011) [IAMG2011_Salzburg_145.pdf](http://www.cogeo.at/publications/iamg2011/IAMG2011_Salzburg_145.pdf)
 * Rainaud JF., et al (2008) [http://www.w3.org/2008/11/ogws-papers/rainaud.pdf](http://www.w3.org/2008/11/ogws-papers/rainaud.pdf)[http://ceur-ws.org/Vol-83/sia_2.pdf](http://ceur-ws.org/Vol-83/sia_2.pdf)
 * Lin K and Ludascher B. (2004) http://ceur-ws.org/Vol-83/sia_2.pdf
