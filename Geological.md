@@ -3,7 +3,8 @@
 ## Overview of resources
 ### General
 
-* test
+* Here, we survey geological ontologies that are potentially useful for constructing a database for GeoGenomics field.
+* SWEET created by NASA seems to be a best established metadata and ontology at present survey.
 
 
 ### Links to WebSites
