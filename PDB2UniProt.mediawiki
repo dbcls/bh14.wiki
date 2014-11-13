@@ -1,6 +1,7 @@
 From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-development-of-tools-ontologies Standardization of RDF data and development of tools ontologies]
 
 == Day 4 ==
+Sent an e-mail to Jerven asking if the usage below was correct...
 
 == Day 3 ==
 Excursion
