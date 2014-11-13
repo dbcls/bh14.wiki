@@ -51,4 +51,4 @@ Other TODOs
 * BioMinder visualization
 * YummyData visualization
 * SPARQL endpoint metadata visualization/documentation
-  * sorted [Required Metadata](Required-Metadata-for-current-SPARQL-Builder-system) out for current SPARQL Builder system from SPARQL Builder metadata
+  * [Metadata](Metadata-for-current-SPARQL-Builder-system) with SPARQL queries for current SPARQL Builder system .
