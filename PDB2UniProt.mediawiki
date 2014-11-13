@@ -14,7 +14,7 @@ Then changed to the following:
 
 Additional classes and predicates are required in PDBx Ontology.
 
-* Found a possible bug in FALDO spec.
+* Found a possible bug in FALDO spec. ( https://github.com/JervenBolleman/FALDO/blob/master/faldo.ttl )
   :location
        rdf:type owl:ObjectProperty ;
        rdfs:domain
