@@ -1,6 +1,6 @@
 **Tentative title:** _Ten simple rules to publish RDF for the Life Sciences_
 
-**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
+**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
 #Before adding your rule:#
 
@@ -45,6 +45,8 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 SPARQL endpoints for public biomedical data as a free software managed service. This actually is plumbing and should not be managed by academic research groups.
 
 * **Rule 10: allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats. Note: This rule is hardly the responsibility of data providers. SPARQL (a.o.) provide XML which can be transformed into 'anything'.
+
+
 
 ***
 Pjotr's list:
@@ -166,3 +168,18 @@ Robin's list:
 
 1. Keep it open: _Use open-source licences and repositories for both the data and the accompanying software and text._
 ***
+JM, SJ:
+
+1. Use shared reference ontologies where possible
+
+2. Maintain release cycle with source
+
+3. Maintain stable identifiers for the same entities over time
+
+4. Minimise blank nodes
+
+5. Documentation and examples are critical
+
+6. 
+
+
