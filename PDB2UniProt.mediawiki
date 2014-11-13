@@ -1,5 +1,9 @@
 From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-development-of-tools-ontologies Standardization of RDF data and development of tools ontologies]
 
+== Day 4 ==
+
+== Day 3 ==
+Excursion
 == Day 2 ==
 * Implemented a program that inserts SIFTS-derived PDB-UniProt correspondence into wwPDB/RDF (ab)using FALDO. It's working, but needs more consideration and examination. E.g., what does the following really mean?
 
