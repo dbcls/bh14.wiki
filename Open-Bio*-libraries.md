@@ -19,5 +19,6 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * BioSQL fix for mysql-connector-python v2 https://github.com/biopython/biopython/issues/370
     * Relative paths in sequence indexes https://github.com/biopython/biopython/pull/381
     * Split LaTeX file for Tutorial https://github.com/biopython/biopython/pull/419
+    * MedLine parser fix for MESH terms https://github.com/biopython/biopython/issues/286
   * In progress or planned:
     * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
