@@ -117,7 +117,7 @@ Joachim
    *  Dockerfiles are on [my github repo](http://github.com/inutano/bh14-docker-recipes)
    *  can be pulled from [Docker Hub Repository](https://hub.docker.com/u/inutano/)
    *  Push to github repo will automatically build on docker hub
-   *  Next: data uploading script into the container and configuration
+   *  Next: data loading scripts into the container and configuration
 *  Hongyan: federated SPARQL query benchmarking
     
    * http://fsearch.dbcls.jp/bio2rdf/ -ongoing
