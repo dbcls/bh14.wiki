@@ -123,9 +123,9 @@ FILTER(!bound(?parent))
 
 ![three digits diagram](http://www.fastpic.jp/images.php?file=3016626632.png)
 
-  * Added these WHO only data and all of them are added dcterms:hasVersion  ”2010”
+  * Added these WHO only data and all of them are added dcterms:hasVersion  ”2010”.
   * Confirm the hierarchy gap.
-    * There are 3 patterns in the ICD10 hierarchy.
+    * There are 3 patterns in the ICD-10 hierarchy.
     * Confirm the patterns and correspondence ID.
     * IDs shown below are the example.
 
