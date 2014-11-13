@@ -205,6 +205,7 @@ Yasset Ideas:
  
  -> the ontologies: which ontology we should use, relation between ontologies, tools. 
 
- -> tools: It would be interesting to cite tools that are stable, for schema validation, SPARQL query design, etc.
+ -> Get the right tool: It would be interesting to cite tools that are stable, for schema validation, SPARQL query 
+    design, etc. (http://www.ploscompbiol.org/article/fetchObject.action?uri=info%3Adoi%2F10.1371%2Fjournal.pcbi.1003833&representation=PDF)
 
  ->   
