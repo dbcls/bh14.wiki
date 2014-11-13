@@ -51,7 +51,7 @@ https://docs.google.com/spreadsheets/d/1TqkjD3FK7PGimpnnKobkEqNjleJuSjwkmwysLAsp
  * RDFization of life science data
   * Glycoinfo - linking molecular structure (molecule + residue) (Issaku)
   * PDBj-RDF <-> glycoinfo.org (plan: http://glycoinfo.org/rdf/glycan/inchikey/MNQZXJOMYWMBOU-VKHMYHEASA-N)
-  * Nikkakji-RDF (ref. http://goo.gl/kSYiqA ) <-> glycoinfo.org (plan: InChI, InChIKey, WURCS, Accession Number)
+  * Nikkakji-RDF (Tatsuya)(ref. http://goo.gl/kSYiqA ) <-> glycoinfo.org (plan: InChI, InChIKey, WURCS, Accession Number)
   * PubChem, ChEMBL
   * GlyTouCan: Glycan Structure Repository
   * RefEx (Shuichi)
