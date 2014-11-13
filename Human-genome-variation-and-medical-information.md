@@ -43,13 +43,16 @@ SELECT ?variant ?chromosome ?begin ?end WHERE {
 
 3. Federated query from ensembl (http://wwwdev.ebi.ac.uk/rdf/services/ensembl/sparql), get variants for a given gene (ENSG00000139618)
 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
+PREFIX ensembltranscript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
 PREFIX ensemblvar: <http://rdf.ebi.ac.uk/terms/ensemblvariation/>
+PREFIX ensemblterms: <http://rdf.ebi.ac.uk/terms/ensembl/>
 
-SELECT DISTINCT ?transcript ?id ?variant_label ?allele_label WHERE {
+SELECT DISTINCT ?transcript ?id ?variant_label ?allele_label ?consequence ?type_label ?clinsig ?pheno WHERE {
 
  # query human data only
  GRAPH <http://rdf.ebi.ac.uk/dataset/ensembl/76/9606> {
@@ -58,12 +61,16 @@ SELECT DISTINCT ?transcript ?id ?variant_label ?allele_label WHERE {
  }
  SERVICE <http://54.148.37.72:8891/sparql> {
 	?gene_variant obo:so_overlaps ?transcript .
+    ?gene_variant a ?consequence .
+    ?variant ensemblvar:has_clinical_significance ?clinsig . 
 	?allele ensemblvar:has_variant_effect ?gene_variant . 
 	?variant ?hasallele ?allele .
-        ?allele rdfs:label ?allele_label .
-        ?variant rdfs:label ?variant_label .
-	?variant a ?type .
-	?type rdfs:label ?type_label .
+    ?allele rdfs:label ?allele_label .
+    ?variant rdfs:label ?variant_label .
+	?variant a obo:SO_0001483 .
+	?consequence rdfs:label ?type_label .
+    ?variant ensemblvar:has_source "dbSNP" .
+    ?variant ensemblvar:has_phenotype_annotation ?pheno .
    }
 }
 
