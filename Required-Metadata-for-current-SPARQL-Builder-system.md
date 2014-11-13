@@ -129,4 +129,4 @@ WHERE{
 
 ## References
 
-* [SPARQL Builder Metadata Specification](http://www.sparqlbuilder.org/)
+* [SPARQL Builder Metadata Specification](http://www.sparqlbuilder.org/doc/?page_id=20)
