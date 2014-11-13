@@ -1,7 +1,18 @@
 From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-development-of-tools-ontologies Standardization of RDF data and development of tools ontologies]
 
 == Day 4 ==
-Sent an e-mail to Jerven asking if the usage below was correct...
+Sent an e-mail to Jerven asking if the usage of Day 2 was correct. 
+Then changed to the following:
+
+ PDBr:2DTM/pdbx_poly_seq_scheme/B,2,TYR,93
+      faldo:position   93 ;
+      faldo:reference PDBr:2dtm/struct_asym/B ;
+      PDBr:uniprot_position PDBr:2dtm/uniprot_position/B,93 .
+ PDBr:uniprot_position PDBr:2dtm/uniprot_position/B,93 .
+      faldo:position   93 ;
+      faldo:reference uniprot:P18527 .
+
+Additional classes and predicates are required in PDBx Ontology.
 
 == Day 3 ==
 Excursion
