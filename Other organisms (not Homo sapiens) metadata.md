@@ -9,15 +9,15 @@ Metadata accompanying to the DNA sequences (genome, metagenome, host conditions 
 
 Metadata accompanying to the rock samples, isotope analyses, etc.
 
-**DONE:** Listing example metadata category to describe the samples/analyses.
-**TODO:** Making example datasets
+**TODO:** Listing example metadata category to describe the samples/analyses.
 
 [[Geological]]
 
 ## G2-3. Artifacts Metadata (Archeological)
 Example: Specimens excavated from ruins, tombs, etc.
 
-**TODO:** Listing example metadata category to describe them. => [result (Nov. 13)](https://docs.google.com/drawings/d/1U7dhA8cWq-bbedNiZia88fHtXOgALCr_9EUveitjM0Y/edit?usp=sharing)
+**DONE:** Listing example metadata category to describe them. => [result (Nov. 13)](https://docs.google.com/drawings/d/1U7dhA8cWq-bbedNiZia88fHtXOgALCr_9EUveitjM0Y/edit?usp=sharing)
+**TODO:** Making example datasets
 
 [[museomics]]
 
