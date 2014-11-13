@@ -5,7 +5,7 @@ To construct such graph, we uses "SPARQL Builder Metadata"
 that is a metadata for SPARQL endpoint and its dataset.
 The goal of this page is to describe required metadata and to describe SPARQL queries for them.
 
-## Required Metadata and SPARQL queries
+## SPARQL Builder metadata and their SPARQL queries
 <pre>
 //To get graph URIs for the endpoint:
 SELECT DISTINCT ?g
