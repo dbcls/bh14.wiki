@@ -1,7 +1,7 @@
 From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-development-of-tools-ontologies Standardization of RDF data and development of tools ontologies]
 
 == Day 4 ==
-Sent an e-mail to Jerven asking if the usage of Day 2 was correct. 
+* Sent an e-mail to Jerven asking if the usage of Day 2 was correct. 
 Then changed to the following:
 
  PDBr:1A00/pdbx_poly_seq_scheme/A,1,VAL,1
@@ -13,6 +13,16 @@ Then changed to the following:
       faldo:reference uniprot:P69905 .
 
 Additional classes and predicates are required in PDBx Ontology.
+
+* Found a possible bug in FALDO spec.
+  :location
+       rdf:type owl:ObjectProperty ;
+       rdfs:domain
+               [ rdf:type owl:Class ;
+                 owl:unionOf (:CollectionOfRegions :Region :Position)
+               ] .
+
+Here, rdfs:domain should be rdfs:range?
 
 == Day 3 ==
 Excursion
