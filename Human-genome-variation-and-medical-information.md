@@ -112,9 +112,9 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 # Members
 * Soichi Ogishima
 * Karin Verspoor
-* ...
-* ...
-* ...
+* James Malone
+* Will McLaren
+* Simon Jupp
 * Katsuhiko Murakami
 * Riu Yamashita
 * Shin Kawano
