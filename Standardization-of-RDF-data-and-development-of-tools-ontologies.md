@@ -22,7 +22,16 @@ people: Evan, Tore, Michel, Shuichi [interested], Sayaka [interested], Yasunori,
  * Identifier Types and Mappings
   * Identifiers.org + EDAM (Sarala)
   * Ensembl identifier types (Simon)
-    * Working spreadsheet of identifiers types and identifiers.org type mapping https://docs.google.com/spreadsheets/d/1TqkjD3FK7PGimpnnKobkEqNjleJuSjwkmwysLAsp7lU
+    * Working spreadsheet of identifiers types and identifiers.org type mapping 
+    * Ensembl id representation updated to use SIO identifier pattern e.g
+
+ensembl:ENSG00000139618 a obo:SIO_000985 (protein coding gene)
+ensembl:ENSG00000139618 sio:'has-attribute' [ sio:has-value "ENSG00000139618" .
+                                              a <http://idtype.identifiers.org/ensembl>,											
+                                                <http://edamontology.org/data_1027> ]
+
+ 
+https://docs.google.com/spreadsheets/d/1TqkjD3FK7PGimpnnKobkEqNjleJuSjwkmwysLAsp7lU
   * Linkset extraction (Leyla)
   * [PDB2UniProt](PDB2UniProt)  (Akira)
     * The goal is to provide residue-by-residue correspondence between PDB and UniProt entries in RDF.
