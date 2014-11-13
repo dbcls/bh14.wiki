@@ -93,7 +93,7 @@ Joachim
 
 ### Day 4
 
-*  Thierry: SPARQL endpoint monitoring/QA - see [[Yummydata]]
+*  Thierry/Yasunori: SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  using d3sparql to show list of monitoring results - done
    *  using d3sparql for results in graphics/plot - ongoing
    *  development/test server setup at DBCLS, with local Fuseki installation
