@@ -5,6 +5,79 @@ captures relationships between genes, transcripts, proteins, genomic regions
  * Human variation
   * Current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
 
+Example ttl file for all variants on BRCA2 gene
+
+Example queries
+~~~
+
+Ex 1. Get all variants for a given transcript
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX ensembltranscript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
+PREFIX ensemblvar: <http://rdf.ebi.ac.uk/terms/ensemblvariation/>
+
+SELECT ?variant ?type_label ?allele ?type WHERE {
+
+?gene_variant obo:so_overlaps ?transcript .
+?allele ensemblvar:has_variant_effect ?gene_variant . 
+?variant ?hasallele ?allele .
+?variant a ?type .
+?type rdfs:label ?type_label .
+ 
+}
+
+Ex 2. Get all variants for range on chromosome 13:32300000-32400000
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX faldo: <http://biohackathon.org/resource/faldo#>
+
+SELECT ?variant ?chromosome ?begin ?end WHERE {
+
+?variant faldo:location ?location .
+?location faldo:reference ?ref . 
+?ref rdfs:label ?chromosome . 
+?location faldo:begin [  faldo:position ?begin ] . 
+?location faldo:end [  faldo:position ?end ] .
+FILTER (?begin >= 32300000) .
+FILTER (?end <= 32400000) .
+
+VALUES ?ref {<http://rdf.ebi.ac.uk/resource/ensembl/77/chromosome:GRCh38:13>}
+}
+
+3. Federated query from ensembl, get variants for a given gene (ENSG00000139618)
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
+PREFIX ensembltranscript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
+PREFIX ensemblvar: <http://rdf.ebi.ac.uk/terms/ensemblvariation/>
+PREFIX ensemblterms: <http://rdf.ebi.ac.uk/terms/ensembl/>
+
+SELECT DISTINCT ?transcript ?id ?variant_label ?allele_label WHERE {
+
+ # query human data only
+ GRAPH <http://rdf.ebi.ac.uk/dataset/ensembl/76/9606> {
+   ?transcript obo:SO_transcribed_from ensembl:ENSG00000139618 ;
+               dcterms:identifier ?id .
+ }
+ SERVICE <http://54.148.37.72:8891/sparql> {
+	?gene_variant obo:so_overlaps ?transcript .
+	?allele ensemblvar:has_variant_effect ?gene_variant . 
+	?variant ?hasallele ?allele .
+    ?allele rdfs:label ?allele_label .
+    ?variant rdfs:label ?variant_label .
+	?variant a ?type .
+	?type rdfs:label ?type_label .
+   }
+}
+
+~~~
+
 # Human genome annotations/modifications 
  * Ensembl HGVS Sparql endpoint<br>
 GENE:HGVSvariant
