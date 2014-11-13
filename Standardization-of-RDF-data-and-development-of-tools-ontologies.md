@@ -20,7 +20,7 @@ people: Evan, Tore, Michel, Shuichi [interested], Sayaka [interested], Yasunori,
  * [https://github.com/dbcls/bh14/wiki/Ten-simple-rules-for-publishing-RDF-for-the-Life-Sciences](Ten simple rules for publishing RDF for the Life Sciences) 
 
  * Identifier Types and Mappings
-  * Identifiers.org + EDAM (Sarala)
+  * Identifiers.org + EDAM (Sarala)([working document](https://github.com/dbcls/bh14/wiki/Identifiers.org-working-document))
   * Ensembl identifier types (Simon)
     * Working spreadsheet of identifiers types and identifiers.org type mapping 
     * Ensembl id representation updated to use SIO identifier pattern e.g
