@@ -126,6 +126,15 @@ FILTER(!bound(?parent))
   * Added these WHO only data and all of them are added dcterms:hasVersion  ”2010”
   * Confirm the hierarchy gap.
     * There are 3 patterns in the ICD10 hierarchy.
+    * Confirm the patterns and correspondence ID.
+
+![hierarchy between ID](http://www.fastpic.jp/images.php?file=4537988354.png)
+
+### 2014-11-13
+  * Move to seven digits (e.g. A00-B99)
+  * Ignore the hierarchy first and check the difference between BioPortal.
+  * Before that, cut the after the decimal point based on WHO data.
+    * e.g. A00-A09.9 -> A00-A09
 
 ### References
 
