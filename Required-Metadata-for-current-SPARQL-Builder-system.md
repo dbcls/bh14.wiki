@@ -125,6 +125,46 @@ SELECT (count(?i) AS ?numTriples) (count(DISTINCT ?i) AS ?numDomIns) (count(DIST
 WHERE{
    ?i <propURI> ?o.
 }
+
+// For each propery propURI,
+// to get the number of triples whose subjects have classes, and the number of distinct subject instances
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT (count(DISTINCT ?i) AS ?numDomIns) (count(?i) AS ?numTriplesWithDom)
+        FROM <graphURI>...
+WHERE {
+        SELECT DISTINCT ?i ?o
+        WHERE{
+                ?i <propURI> ?o.
+                ?i rdf:type ?d.
+        }
+}
+
+// For each propery propURI,
+// to get the number of triples whose objects have classes, and the number of distinct object instances
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT (count(DISTINCT ?o) AS ?numRanIns) (count(?o) AS ?numTriplesWithRan)
+        FROM <graphURI>...
+WHERE {
+        SELECT DISTINCT ?i ?o
+        WHERE{
+                ?i <propURI> ?o.
+                ?o rdf:type ?r.
+        }
+}
+
+// For each propery propURI,
+// to get the number of triples whose objects are literals, and the number of distinct object literals
+SELECT (count(DISTINCT ?o) AS ?numRanIns) (count(?o) AS ?numTriplesWithRan)
+        FROM <graphURI>...
+WHERE {
+        SELECT DISTINCT ?i ?o
+        WHERE{
+                ?i <propURI> ?o.
+                FILTER(isLiteral(?o))
+        }
+}
+
+... to be continued...
 </pre>
 
 ## References
