@@ -21,10 +21,11 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
 * KEGG Pathway, BRITE hierarchy?
 
   * Perl annotation script takes mzTab file and looks for the "opt_global_kegg" field.
+    -> [Here](https://www.dropbox.com/s/rlfr41xt0lwsg68/annotated_sample.txt?dl=0) is an annotated version of the sample data above.
     * From the KEGG Compound ID, retrieves KEGG cross reference info with KEGG REST API.
       * BRITE, Pathway, Drug, Disease
     * KEGG Compound ID is converted to ChEBI and ChEMBL IDs with LinkDB SPARQL EP
-    * ChEBI ID is searched in Reactome and MetaCyc to retrieve more pathways
+    * ChEBI ID is searched in Reactome and MetaCyc to retrieve more pathways (Not finished yet)
     * ChEMBL ID is queried to ChEMBL SPARQL EP to annotate compound properties
       * InChI Key
       * SMILES
