@@ -100,6 +100,8 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 * orth:Gene equivalentClass orthology:Gene
 ```
 
+#### Automatic alignment ###
+
 ## RDF representation of ortholog datasets ##
 
 * [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
@@ -112,6 +114,23 @@ OrthoXML
 
 Semantic Web Integration Tool (SWIT)
 * http://sele.inf.um.es/swit/
+
+```
+<map>
+        <type>Arch2Class</type>
+        <class><id>http://miuras.inf.um.es/ontologies/orthology.owl#OrthologsCluster</id></class>
+        <arch>
+                <nodepath>//:orthologGroup</nodepath>
+        </arch>
+</map>
+<map>
+        <type>Arch2Class</type>
+        <class><id>http://miuras.inf.um.es/ontologies/orthology.owl#OrthologyGene</id></class>
+        <arch>
+                <nodepath>/:orthoXML/:species/:database/:genes/:gene/@id</nodepath>
+        </arch>
+</map>
+```
 
 ## SPARQL and phylogenetic tree ##
 
