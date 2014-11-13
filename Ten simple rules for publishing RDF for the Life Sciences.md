@@ -185,9 +185,16 @@ JM, SJ:
 ----------------------------------
 Yasset Ideas:
  -> Rule 1. Design of Schema is not commented, scalability, redundancy, performance can be really good topics to 
-    also comment.
+    also comment. Comment about target users and uses cases and its relation with the data schema.
 
  -> Rule 2. Set-up your own SPARQL endpoint or look for public end-points, integration with other resources.
 
  -> Rule 4. Services for mapping identifiers (should be good to cite some of them) for example Uniprot id map 
-    services. My point is also that you sohuld provide a way to solve a problem or a reference. For example ()    
+    services. My point is also that you should provide a way to solve a problem or a reference. For example (http://nar.oxfordjournals.org/content/40/W1/W276)    is really useful for Protein identifier resolution. 
+
+ -> Rule 5-6. Should be merge in an strong Rule and you will get more space for another one.
+
+ -> Rule 7. Should be moved close to rule 1. Rule one & 7 share lot of ideas, I think you you highlight firstly 
+    target audience, uses cases. (rule 1). Then you should talk about schema and related things (rule 2).  
+
+ -> Rule 10. 
