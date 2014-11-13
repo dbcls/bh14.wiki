@@ -14,6 +14,7 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * KEGG REST API https://github.com/biopython/biopython/pull/152
     * Fixed dead link https://github.com/biopython/biopython/issues/404
     * reStructuredText docstrings https://github.com/biopython/biopython/pull/376
+    * PEP8 style conformance https://github.com/biopython/biopython/pull/414 https://github.com/biopython/biopython/pull/415 https://github.com/biopython/biopython/pull/417 https://github.com/biopython/biopython/pull/420 https://github.com/biopython/biopython/pull/422 https://github.com/biopython/biopython/pull/423 (etc?)
     * BLAST+ wrapper update https://github.com/biopython/biopython/pull/328
     * BioSQL fix for mysql-connector-python v2 https://github.com/biopython/biopython/issues/370
     * Relative paths in sequence indexes https://github.com/biopython/biopython/pull/381
