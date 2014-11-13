@@ -86,7 +86,7 @@
     * Thanks a million! :)
     * Analysis of insect-chemical-plant relationships using InsectInDB and Pherobase
       * Butterflies as an example https://dl.dropboxusercontent.com/u/17348116/Lepidoptera.png
-      * Connection of InsectInDB with Pherobase needs species data integration.
+      * Connection of InsectInDB with Pherobase needs species data matching.
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
