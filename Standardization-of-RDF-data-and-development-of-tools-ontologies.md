@@ -2,7 +2,7 @@
 
 ## Aim 1: Methods for capturing the provenance of assertions
 
-people: Evan, Tore, Michel, Shuichi [interested]、Tore [interested], Sayaka [interested], Yasunori, Takatomo [interested]
+people: Evan, Tore, Michel, Shuichi [interested], Sayaka [interested], Yasunori, Takatomo [interested]
 
 * description of nanopublication collection model (Michel)
 * Comparison of 3 models: singleton property (RDF), nanopublications (RDF graphs), SIO approach (OWL) -- (Evan, Tore, Michel)
