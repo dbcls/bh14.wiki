@@ -1,6 +1,7 @@
 Miscellaneous work on Open Bioinformatics Libraries, including:
 
-* BioRuby
+# BioRuby
+
   * BioRuby 1.5 release
     * Resolving issues and pull requests on https://github.com/bioruby/bioruby/
       * Pull Request #96 by Joachim is split into a new Biogem plugin bio-location-rdfize. http://rubygems.org/gems/bio-location-rdfize
@@ -8,7 +9,9 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
       * Resolved https://github.com/bioruby/bioruby/issues/75
     * Testing with Ruby 1.8.7, 1.9.3, 2.0.0, 2.1, trunk (2.2)
   * BioRuby objects from/to RDF conversion
-* Biopython issues/pull-requests:
+
+# Biopython
+
   * Done:
     * GitHub issue tracker triage (e.g. closing already resolved issues)
     * Cope with UniProt format changes https://github.com/biopython/biopython/issues/369
