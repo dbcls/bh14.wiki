@@ -100,7 +100,7 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 * orth:Gene equivalentClass orthology:Gene
 ```
 
-#### Automatic alignment ###
+### Automatic alignment of ontologies ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
 ## RDF representation of ortholog datasets ##
