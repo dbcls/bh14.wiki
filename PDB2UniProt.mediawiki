@@ -22,7 +22,7 @@ Additional classes and predicates are required in PDBx Ontology.
                  owl:unionOf (:CollectionOfRegions :Region :Position)
                ] .
 
-Here, rdfs:domain should be rdfs:range?
+Here, rdfs:domain should be rdfs:range? Reported to Fujisawa-san.
 
 == Day 3 ==
 Excursion
