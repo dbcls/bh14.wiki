@@ -7,6 +7,7 @@ that is a metadata for SPARQL endpoint and its dataset.
 The goal of this page is to extract required metadata and to describe SPARQL queries for them.
 
 ## Required Metadata and SPARQL queries
+<pre>
 //To get graph URIs for the endpoint:
 SELECT DISTINCT ?g
 WHERE{
@@ -51,6 +52,8 @@ WHERE{
 }
 
 
+
+</pre>
 
 ## References
 
