@@ -93,7 +93,7 @@ Joachim
 
 ### Day 4
 
-*  SPARQL endpoint monitoring/QA - see [[Yummydata]]
+*  Thierry: SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  using d3sparql to show list of monitoring results - done
    *  using d3sparql for results in graphics/plot - ongoing
    *  development/test server setup at DBCLS, with local Fuseki installation
@@ -106,14 +106,14 @@ Joachim
       *  documented approach (D2R & Medline) in BioHackathon wiki
       *  Allie (searches abbreviations, gives you the long form), web service content negotiation for JSON-LD added
 *  on-the-fly RDFization
-   *  able to perform SPARQL 1.1 queries on VCF files (Picard libraries)
-   *  working on a SPARQL endpoint in JRuby (Ruby RDF)
-   *  experimenting with different indexes for better performance
+   *  Raoul & Francesco: able to perform SPARQL 1.1 queries on VCF files (Picard libraries)
+   *  Raoul & Francesco: working on a SPARQL endpoint in JRuby (Ruby RDF)
+   *  Raoul & Francesco: experimenting with different indexes for better performance
    *  Simon: on-the-fly RDFization using Sesame (based on Jerven's code) as well as Jena (new approach)
-*  RDF in NoSQL
+*  Joachim: RDF in NoSQL
    *  Elasticsearch configured and some test data loaded
    *  converting DBpedia, more PubChemRDF, and Mouse variation data to JSON-LD
-*  federated SPARQL query benchmarking
+*  Hongyan: federated SPARQL query benchmarking
     
    * http://fsearch.dbcls.jp/bio2rdf/ -ongoing
       * establised with FedX for Bio2RDF data (done)
