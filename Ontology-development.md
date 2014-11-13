@@ -19,7 +19,7 @@
     * Would visualization using KEGG BRITE format and KegHier help curation?
         * http://www.kegg.jp/kegg/download/kegtools.html
     * Would visualization using Cytoscape help curation?
-        * https://dl.dropboxusercontent.com/u/17348116/cyto-transformation.png
+        * <img src="https://dl.dropboxusercontent.com/u/17348116/cyto-transformation.png">
   * The issues (Days 3-4)
     * Continuous data curation
     * Joint KEGG BRITE representation
