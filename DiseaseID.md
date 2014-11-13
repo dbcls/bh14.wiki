@@ -131,6 +131,23 @@ FILTER(!bound(?parent))
 
 ![hierarchy between ID](http://www.fastpic.jp/images.php?file=4537988354.png)
 
+ * Added dcterms:hasVersion "2010" and bf:classification  "three-character_categories" to all three digits data.
+```
+prefix bf:    <http://bibframe.org/vocab/>
+prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos:  <http://www.w3.org/2004/02/skos/core#>
+prefix umls:  <http://bioportal.bioontology.org/ontologies/umls/>
+prefix dcterms:   <http://purl.org/dc/terms/>
+prefix owl:   <http://www.w3.org/2002/07/owl#>
+
+insert {?s  dcterms:hasVersion  "2010";
+bf:classification  "three-character_categories".}
+where {
+?s skos:notation  ?id.
+FILTER (STRLEN(?id) = 3 )
+}
+```
 ### 2014-11-13
   * Move to seven digits (e.g. A00-B99)
   * Ignore the hierarchy first and check the difference between BioPortal.
@@ -197,10 +214,9 @@ BIND(substr(str(?parent),44,7) as ?parentshortid)
 BIND (URI(CONCAT("http://purl.bioontology.org/ontology/ICD10/",?parentshortid)) as ?whoparent)
 #OPTIONAL{?s bf:classification ?class.}
 FILTER (STRLEN(?parentid) = 9 )
-
 }
 ```
-
+ 
 
 ### References
 
