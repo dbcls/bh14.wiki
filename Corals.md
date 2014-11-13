@@ -9,6 +9,14 @@ Generate a linked semantic resource with information about corals, including
 * environmental information
 * (coral disease)
 
+## State of the project
+* generate basic ontology/datamodel -> done
+* import taxonomic data
+* import reef data and reef composition -> started
+* import genomic data -> started
+* import environmental data -> started
+* import disease and coral bleaching information -> started
+
 ## Overview of resources
 ### General
 * Reefbase: http://www.reefbase.org/main.aspx: per-country information about coral reefs (location and structure), coral reef fish, and threats to coral reefs
