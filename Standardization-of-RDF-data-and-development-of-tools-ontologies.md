@@ -13,6 +13,7 @@ people: Evan, Tore, Michel, Shuichi [interested], Sayaka [interested], Yasunori,
 * Materials for discussions
   * [SPARQL queries to obtain statistics of an endpoint.](https://gist.github.com/yayamamo/8052bd4620c1c58adff8)
   * [SPARQL interface to search the obtained statistics.](http://tm.dbcls.jp/tdp/)
+  * [SPARQL queries for SPARQL Builder metadata](https://github.com/dbcls/bh14/wiki/Metadata-for-current-SPARQL-Builder-system)
 * Modelling linksets in Ensembl RDF (Simon, Leyla)
   * Example query and visualisation with D3 http://www.ebi.ac.uk/~jupp/d3sparql/d3sparql-sankey.html
 
