@@ -29,6 +29,12 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
       * InChI Key
       * SMILES
       * Molecular Formula
+  * Things to do
+    * Use CV terms for optional mzTab field if possible
+    * Reactome pathways are organism specific?
+      * Redundant when annotated
+    * Create software to perform simple analysis pipeline
+      * Apply pathway enrichment analysis based on mzTab metadata
 
 ## G4-2. PROXI Specification
 
