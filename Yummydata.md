@@ -19,6 +19,9 @@ See https://github.com/dbcls/bh13/wiki/Yummydata
 Existing general-purpose sparql endpoint monitoring:
 - [sparqles @ okfn website](http://sparqles.okfn.org/availability) (down as of 2014-11-11) - [paper](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf)
 
+#Things to do
+
+
 #Code review
 status end bh13:
 - using maven
