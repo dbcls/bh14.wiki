@@ -86,7 +86,7 @@
     * Thanks a million! :)
     * Analysis of insect-chemical-plant relationships using InsectInDB and Pherobase
       * Butterflies as an example <img src="https://dl.dropboxusercontent.com/u/17348116/Lepidoptera.png">
-      * Mapping of food-web network and pollination networks onto insect-chemical-plant relationships needs species data standardization. 
+      * Mapping of food-web network and pollination networks onto this tripartite graph needs species data standardization. 
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
