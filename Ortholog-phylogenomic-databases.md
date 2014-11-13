@@ -305,6 +305,9 @@ ORDER BY asc(?gene1)
 Within species paralogs (using orthology ontology)
 ```
 SELECT ?idgene1 ?specie1 ?idgene2 ?specie2 
+{
+{
+SELECT ?idgene1 ?specie1 ?idgene2 ?specie2 
 WHERE{
 ?cluster2 rdf:type/rdfs:subClassOf* orthology:OrthologsCluster.
 ?cluster2 orthology:hasHomologous ?cluster3.
@@ -317,7 +320,30 @@ WHERE{
 ?gene2 orthology:identifier ?idgene2.
 ?gene1 obo:RO_0002162 ?specie1.
 ?gene2 obo:RO_0002162 ?specie2.
+
 FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 && ?specie1 = ?specie2).
+}
+}
+
+UNION
+{
+SELECT ?idgene1 ?specie1 ?idgene2 ?specie2 
+WHERE{
+?cluster2 rdf:type/rdfs:subClassOf* orthology:ParalogsCluster.
+?cluster2 orthology:hasHomologous ?cluster3.
+?cluster2 orthology:hasHomologous ?cluster4.
+?cluster3 orthology:hasHomologous* ?gene1.
+?cluster4 orthology:hasHomologous* ?gene2.
+?gene1 rdf:type orthology:OrthologyGene.
+?gene2 rdf:type orthology:OrthologyGene.
+?gene1 orthology:identifier ?idgene1.
+?gene2 orthology:identifier ?idgene2.
+?gene1 obo:RO_0002162 ?specie1.
+?gene2 obo:RO_0002162 ?specie2.
+FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
+}
+}
+}
 ```
 
 ## Search Interface ##
