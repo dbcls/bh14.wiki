@@ -118,13 +118,6 @@ Semantic Web Integration Tool (SWIT)
 ```
 <map>
         <type>Arch2Class</type>
-        <class><id>http://miuras.inf.um.es/ontologies/orthology.owl#OrthologsCluster</id></class>
-        <arch>
-                <nodepath>//:orthologGroup</nodepath>
-        </arch>
-</map>
-<map>
-        <type>Arch2Class</type>
         <class><id>http://miuras.inf.um.es/ontologies/orthology.owl#OrthologyGene</id></class>
         <arch>
                 <nodepath>/:orthoXML/:species/:database/:genes/:gene/@id</nodepath>
