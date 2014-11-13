@@ -1,6 +1,6 @@
 **Tentative title:** _Ten simple rules for publishing Linked Data for the Life Sciences_
 
-**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
+**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, ..., ..., Tim Lee-Berners (not to be confused with Sir Tim Berners-Lee)
  
 #Before adding your rule:#
 
@@ -15,7 +15,7 @@
 
 #Introduction#
 
-RDF has become one of the many standard ways of sharing biological data. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] [EBI RDF]( http://www.ebi.ac.uk/rdf/platform) have made their data available in RDF since more than 5 years ago (Note NCBI is also looking into RDF). Despite the life science community has a large interest in having data available in RDF, the heterogeneity of ways in which the data providers publish their RDF conflicts with the semantic web and linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by data providers for the computational life scientists and in general the RDF consumers. These rules are the result of several years of practical experience in providing and modelling RDF resources for the life science as well as making use of them.
+Linked Data has become one of the many standard ways of sharing biological data [ref]. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] [EBI RDF]( http://www.ebi.ac.uk/rdf/platform) have made their data available in a linked data form (typically in RDF) since more than 5 years ago [_Note NCBI is also looking into RDF_]. Despite the life science community has a large interest in having data available in the form Linked Data requires, the heterogeneity of ways in which the data providers publish their data conflicts with the linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by data providers for the computational life scientists and in general the linked data consumers. These rules are the result of several years of practical experience in providing and modelling linked data resources for the life science as well as making use of them.
 
 #Rules#
 
