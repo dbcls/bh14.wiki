@@ -19,6 +19,8 @@ RDF has become one of the many standard ways of sharing biological data. Major d
 
 #Rules#
 
+* **Rule 0. Have a use-case before starting** First, converting data from one format to another is the hobby of all bioinformaticians. Before embarking on yet another conversion exercise, you should think about the why you need such a conversion and how you and your potential users plan to use it. Second, if you are not converting or translating data from an available resource, you fall under the rare category of pure RDF data providers; however, you still need a motivation expressed in terms of use-cases which drives your research.
+
 * **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data. A good scheme should contain all the necessary components needed to be able to browse your data.
 
 * **Rule 2: make your data available through a SPARQL endpoint** SPARQL can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data which satisfy some defined query conditions.
