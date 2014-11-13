@@ -201,6 +201,42 @@ WHERE {
         }
 }
 
+// To get properties having domain and range, domains for the properties, ranges for the properties
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?p ?d ?r
+        FROM <graphURI>...
+WHERE{
+        ?p rdfs:domain ?d.
+        ?p rdfs:range ?r.
+}
+
+// To get classes apearing in the dataset:
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?c
+        FROM <graphURI>...
+WHERE{
+        { ?c rdf:type rdfs:Class. }
+        UNION
+        { [] rdf:type ?c. }
+        UNION
+        { [] rdfs:domain ?c. }
+        UNION
+        { [] rdfs:range ?c. }
+        UNION
+        { ?c rdfs:subclassOf []. }
+        UNION
+        { [] rdfs:subclassOf ?c. }
+}
+
+// To get classes having instances
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?c
+        FROM <graphURI>...
+WHERE{
+        [] rdf:type ?c.
+}
+
 ... to be continued...
 </pre>
 
