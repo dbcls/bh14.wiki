@@ -1,4 +1,4 @@
-**Tentative title:** _Ten simple rules to publish RDF for the Life Sciences_
+**Tentative title:** _Ten simple rules for publishing Linked Data for the Life Sciences_
 
 **Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, ..., ..., Tim Lee-Berners (not to be confused with T. Berners-Lee)
  
