@@ -22,6 +22,7 @@ people: Evan, Tore, Michel, Shuichi [interested], Sayaka [interested], Yasunori,
  * Identifier Types and Mappings
   * Identifiers.org + EDAM (Sarala)
   * Ensembl identifier types (Simon)
+    * Working spreadsheet of identifiers types and identifiers.org type mapping https://docs.google.com/spreadsheets/d/1TqkjD3FK7PGimpnnKobkEqNjleJuSjwkmwysLAsp7lU
   * Linkset extraction (Leyla)
   * [PDB2UniProt](PDB2UniProt)  (Akira)
     * The goal is to provide residue-by-residue correspondence between PDB and UniProt entries in RDF.
