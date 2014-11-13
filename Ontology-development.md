@@ -23,7 +23,7 @@
   * The issues (Days 3-4)
     * Continuous data curation
     * Joint KEGG BRITE representation
-    * PIERO Ver0.3 Schema https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png
+    * PIERO Ver0.3 Schema <img src="https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png">
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
@@ -85,8 +85,8 @@
       * http://scholar.google.ch/citations?user=gqNipEUAAAAJ&hl=en
     * Thanks a million! :)
     * Analysis of insect-chemical-plant relationships using InsectInDB and Pherobase
-      * Butterflies as an example https://dl.dropboxusercontent.com/u/17348116/Lepidoptera.png
-      * Mapping of food-web network and pollination networks onto insect-chemical-plant relationships needs species data standardization. <img src="https://dl.dropboxusercontent.com/u/17348116/Lepidoptera.png">
+      * Butterflies as an example <img src="https://dl.dropboxusercontent.com/u/17348116/Lepidoptera.png">
+      * Mapping of food-web network and pollination networks onto insect-chemical-plant relationships needs species data standardization. 
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
