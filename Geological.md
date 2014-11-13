@@ -5,12 +5,13 @@
 
 * Here, we survey geological ontologies that are potentially useful for constructing a database for GeoGenomics field.
 * SWEET created by NASA seems to be a best established metadata and ontology at present survey.
+* GCMD is an integrated database managed by NASA for geoscience field. SWEET is the Metadata set for GCMD.
 
 
 ### Links to WebSites
 In English
 * W3C [http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services](http://www.w3.org/2005/Incubator/geo/XGR-geo-ont-20071023/#services)
-* GCMD [http://gcmd.nasa.gov/index.html](http://gcmd.nasa.gov/index.html)
+* NASA GCMD [http://gcmd.nasa.gov/index.html](http://gcmd.nasa.gov/index.html)
 * NASA [https://sweet.jpl.nasa.gov/](https://sweet.jpl.nasa.gov/)
 * GeoRSS [http://www.georss.org/index.html](http://www.georss.org/index.html)
 * GeoNames [http://www.geonames.org/ontology/documentation.html](http://www.geonames.org/ontology/documentation.html)
