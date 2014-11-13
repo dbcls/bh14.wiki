@@ -13,6 +13,8 @@ people: Evan, Tore, Michel, Shuichi [interested], Sayaka [interested], Yasunori,
 * Materials for discussions
   * [SPARQL queries to obtain statistics of an endpoint.](https://gist.github.com/yayamamo/8052bd4620c1c58adff8)
   * [SPARQL interface to search the obtained statistics.](http://tm.dbcls.jp/tdp/)
+* Modelling linksets in Ensembl RDF (Simon, Leyla)
+  * Example query and visualisation with D3 http://www.ebi.ac.uk/~jupp/d3sparql/d3sparql-sankey.html
 
 ## Aim 2: Approaches to RDF Data Publication
  * [https://github.com/dbcls/bh14/wiki/Ten-simple-rules-for-publishing-RDF-for-the-Life-Sciences](Ten simple rules for publishing RDF for the Life Sciences) 
