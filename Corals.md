@@ -37,9 +37,15 @@ Generate a linked semantic resource with information about corals, including
 * Fishbase: http://www.fishbase.org/
 * PaleoDB: http://fossilworks.org/
 
-# Data availablibility
+# Data availability
 * Coral Reef Temperature Anomaly Database (CoRTAD): ftp://ftp.nodc.noaa.gov/pub/data.nodc/cortad/
 * Coral Data of the world: ftp://ftp.ncdc.noaa.gov/pub/data/paleo/coral/
 * Coral Traits: http://coraltraits.org/download
 * Reefbase
   * GeoInformation: http://www.reefbase.org/gis_maps/datasets.aspx
+
+
+# Linked Coral Data
+
+* Github repo available at https://github.com/leechuck/coro
+* Output ontology at https://github.com/leechuck/coro/raw/master/coro.owl
