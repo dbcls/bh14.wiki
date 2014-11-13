@@ -107,3 +107,15 @@ Joachim
    *  ...
 *  RDF in NoSQL
    *  ...
+*  federated SPARQL query benchmarking
+    
+   * http://fsearch.dbcls.jp/bio2rdf/ -ongoing
+      * establised with FedX for Bio2RDF data (done)
+      * to do: out put hint message when system exception or error occurs
+     
+   * generate SPARQL query:
+      * input: two input classes & an endpoint list
+      * out: SPARQL query (on going)
+          the generated query is nearly exponential growth with the length of paths (need reduce search space)
+   
+
