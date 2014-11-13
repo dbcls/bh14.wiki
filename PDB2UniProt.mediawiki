@@ -8,7 +8,7 @@ Then changed to the following:
       faldo:position   93 ;
       faldo:reference PDBr:2dtm/struct_asym/B ;
       PDBr:uniprot_position PDBr:2dtm/uniprot_position/B,93 .
- PDBr:uniprot_position PDBr:2dtm/uniprot_position/B,93 .
+ PDBr:2dtm/uniprot_position/B,93 .
       faldo:position   93 ;
       faldo:reference uniprot:P18527 .
 
