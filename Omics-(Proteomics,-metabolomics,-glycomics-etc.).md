@@ -38,7 +38,7 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
       * Redundant when annotated
     * Create software to perform simple analysis pipeline
       * Apply pathway enrichment analysis based on mzTab metadata
-  * A sample [TogoDB Database](http://togodb.org/db/mztab_sample) is available for access.
+  * A sample [TogoDB Database](http://togodb.org/db/mztab_sample) and its SPARQL Endpoint (http://togodb.org/sparql/mztab_sample) is available for access.
 
 ## G4-2. PROXI Specification
 
