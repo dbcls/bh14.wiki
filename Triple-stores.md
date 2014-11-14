@@ -26,10 +26,10 @@ Thierry & Yasunori
 
 Robert & Toyofumi, Yasunori
 
-*  GMOD Chado (Robert)
+*  [SPARQL on GMOD Chado] (Robert B)
 *  MEDLINE (Toyofumi)
 *  D2R mapping (relational database to RDF mapping) ( [[project page|D2RQ]], [D2RQ info. (in Japanese)](ttp://wiki.lifesciencedb.jp/mw/BH13.13/D2RQ))
-*  JBrowse (Robert)
+*  JBrowse on PubAnnotation (Robert B)
 
 Joachim
 
