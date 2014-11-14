@@ -9,9 +9,6 @@
 
 4. Search Interface
 
-## Links ##
-* [Quest for Orthologs] (http://questfororthologs.org)
-
 ## 1. Review and alignment of existing ontologies ##
 
 * [OGO](http://miuras.inf.um.es/~ogo/)
@@ -358,3 +355,6 @@ FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
 ## 4. Search Interface ##
 * http://mbgd.nibb.ac.jp/sparql/
 * http://mbgd.nibb.ac.jp/sparql/editable/
+
+## Links ##
+* [Quest for Orthologs] (http://questfororthologs.org)
