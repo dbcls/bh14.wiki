@@ -90,7 +90,9 @@ jruby endpoint.rb example.vcf.gz query_parameters.sparql config.yml
 
 ![](http://i.imgur.com/ZINMuXi.png)
 
-We have created also a Docker image to deploy the full working app easily. Just fetch the content of the link below, which contains the Dockerfile and all the other required files to run an example.
+We have created also a Docker image to deploy the full working app easily. If you clone the GitHub repository all the docker files are inside the "docker" folder. 
+
+If you want only the Docker stuff, just fetch the content of the link below, which contains the Dockerfile and all the other required files to run an example.
 
 * [VCF-otf Docker](https://github.com/fstrozzi/dockerfiles/tree/master/VCFotf)
 
@@ -102,7 +104,7 @@ If you point your browser to http://your.app.address:8080/query you will connect
 
 ### Query interface 2: SPARQL Endpoint
 
-The OTF converter is also a proper endpoint responding to specific SPARQL queries. The endpoint is reachable at http://your.app.address:8080/sparql . 
+The OTF converter is also a proper endpoint responding to few specific SPARQL queries. The endpoint is reachable at http://your.app.address:8080/sparql . 
 
 Here is an example done using [d3sparql](https://github.com/ktym/d3sparql) to plot quality values for each variation in the returned query.
 
