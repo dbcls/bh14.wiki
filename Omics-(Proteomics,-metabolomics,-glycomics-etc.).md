@@ -32,6 +32,7 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
       * InChI Key
       * SMILES
       * Molecular Formula
+
 | Origin        | Service         | Destination       |
 |---------------|-----------------|-------------------|
 | KEGG Compound | KEGG REST API   | KEGG BRITE        |
