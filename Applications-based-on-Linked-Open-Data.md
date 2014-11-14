@@ -65,8 +65,6 @@ JSON-LD supports Quads
 
 * http://www.w3.org/TR/json-ld/#named-graphs
 
-***
-
 ### Rewriting SPARQL in JSON
 
 SPARQLjs can convert SPARQL query into JSON (using jison -- http://zaach.github.io/jison/docs/ which takes a context-free grammer as input and outputs a JavaScript file like Bison or Yacc)
@@ -150,6 +148,12 @@ fs.readFile('./query.rq', 'utf8', function(err, text) {
 Reactome > Protein - Pathway
 
 * http://biohackathon.org/d3sparql/d3sparql-sparql-builder.html
+
+### OpenBioCloud
+
+Drug Space
+
+* http://openbiocloud.org/openbiocloud/dataspaces/1
 
 ### Other visualizations in BH14
 
