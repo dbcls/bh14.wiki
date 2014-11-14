@@ -27,7 +27,7 @@ status end bh13:
 - using maven
 - backend using scala and jena-fuseki
 - frontend using php (sparqllib.php) and javascript (sgvizler/d3)
-=> bh14: replace/add visualization of monitoring results with d3sparql?
+=> bh14: replace/add visualization of monitoring results with d3sparql? // replace cron jobs with quartz?
 
 # Webpage, doc and source code
 * [Git](https://github.com/sgtp/yummydata)
