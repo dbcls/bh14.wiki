@@ -337,7 +337,7 @@ WHERE{
 ?gene1 obo:RO_0002162 ?specie1.
 ?gene2 obo:RO_0002162 ?specie2.
 
-FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 && ?specie1 = ?specie2).
+FILTER( ?cluster3 != ?cluster4 && ?specie1 = ?specie2).
 }
 }
 
@@ -356,7 +356,7 @@ WHERE{
 ?gene2 orthology:identifier ?idgene2.
 ?gene1 obo:RO_0002162 ?specie1.
 ?gene2 obo:RO_0002162 ?specie2.
-FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
+FILTER( ?cluster3 != ?cluster4 ).
 }
 }
 }
