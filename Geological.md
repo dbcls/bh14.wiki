@@ -33,6 +33,9 @@ In English
 * Lin K and Ludascher B. (2004) http://ceur-ws.org/Vol-83/sia_2.pdf
 * Erdogdu M. and Yalsin G. (2012) [http://inspire.ec.europa.eu/events/conferences/inspire_2012/presentations/44.pdf](http://inspire.ec.europa.eu/events/conferences/inspire_2012/presentations/44.pdf)
 
+<Visualization>
+MLTGTS [http://www.sciencedirect.com/science/article/pii/S0098300411000744](http://www.sciencedirect.com/science/article/pii/S0098300411000744)
+
 In Japanese
 * Kitamoto A and Nogi Y (2008) [http://agora.ex.nii.ac.jp/~kitamoto/research/publications/k:jpgu08a.pdf](http://agora.ex.nii.ac.jp/~kitamoto/research/publications/k:jpgu08a.pdf)
 
