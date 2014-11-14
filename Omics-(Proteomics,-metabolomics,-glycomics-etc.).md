@@ -59,6 +59,12 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
       * A [quick demo movie](https://www.dropbox.com/s/qt4jx4egsz99wjy/enrichment_demo.mov?dl=0) showing the enrichment analysis of pathway categories.
   * A sample [TogoDB Database](http://togodb.org/db/mztab_sample) and its SPARQL Endpoint (http://togodb.org/sparql/mztab_sample) is available for access.
 
+```
+library(scatterplot3d) 
+x=read.delim("hoge.tab")
+attach(x)
+scatterplot3d(exp_mass_to_charge,retention_time,opt_assay.1._Rel_Area, pch=16, highlight.3d=TRUE, type="h", main="assay 1")```
+
 ## G4-2. PROXI Specification
 
    * Definition of ontologies and PSI formats to be use. (https://github.com/psi-proxi) 
