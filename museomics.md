@@ -34,9 +34,9 @@ making a database from literature for missing resource (Takeru)
 * isotope  http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0020834
 
 ### ontology of archeology
-* "Semantic Technologies for Archaeological Resources" (PDF)  http://www.iskouk.org/conf2009/presentations/vlachidis_ISKOUK2009_presentation.pdf
+* "Semantic Technologies for Archaeological Resources (University of Glamorgan)" (PDF)  http://www.iskouk.org/conf2009/presentations/vlachidis_ISKOUK2009_presentation.pdf
 * CRM
-* CRM-EH: http://hypermedia.research.southwales.ac.uk/kos/CRM/
+* CRM-EH (University of South Wales): http://hypermedia.research.southwales.ac.uk/kos/CRM/
 * SKOS
 * Attributes of BioSample: http://trace.ddbj.nig.ac.jp/biosample/attribute.html?all=all
 
