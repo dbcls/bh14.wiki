@@ -69,6 +69,36 @@ scatterplot3d(exp_mass_to_charge,retention_time,opt_assay.1._Rel_Area, pch=16, h
 ```
 https://dl.dropboxusercontent.com/u/429864/3dplot.png
 
+  * Sample G-language code for PCA
+```
+G > @one = readFile("cut -f 45 hoge.tab | sed \"s/null/0/g\"", 1); shift @one
+G > @two = readFile("cut -f 46 hoge.tab | sed \"s/null/0/g\"", 1); shift @two
+G > @three = readFile("cut -f 47 hoge.tab | sed \"s/null/0/g\"", 1); shift @three
+G > @four = readFile("cut -f 48 hoge.tab | sed \"s/null/0/g\"", 1); shift @four
+G > pca(\@one, \@two, \@three, \@four,\@one, \@two, \@three, \@four, -category=>["A", "A", "T", "T", "A", "A", "T", "T"])
+                             PC1       PC2      PC3         PC4          PC5
+Standard deviation     0.2695456 0.1990142 0.079776 1.27281e-16 2.863227e-17
+Proportion of Variance 0.6124700 0.3338800 0.053650 0.00000e+00 0.000000e+00
+Cumulative Proportion  0.6124700 0.9463500 1.000000 1.00000e+00 1.000000e+00
+                                PC6
+Standard deviation     1.147997e-17
+Proportion of Variance 0.000000e+00
+Cumulative Proportion  1.000000e+00
+
+[PC1 Top 10 Factors]
+ Factor7 Factor71 Factor59 Factor22 Factor46  Factor1 Factor94 Factor35 
+  -0.563   -0.284   -0.281   -0.262   -0.228   -0.211   -0.207   -0.204 
+Factor16 Factor27 
+  -0.175   -0.162 
+
+[PC2 Top 10 Factors]
+ Factor7 Factor22 Factor46  Factor6 Factor27 Factor71 Factor35 Factor59 
+   0.704    -0.27   -0.251    0.229    0.218   -0.207     -0.2   -0.165 
+Factor63 Factor48 
+  -0.136   -0.126 
+```
+https://dl.dropboxusercontent.com/u/429864/pca.png
+
 ## G4-2. PROXI Specification
 
    * Definition of ontologies and PSI formats to be use. (https://github.com/psi-proxi) 
