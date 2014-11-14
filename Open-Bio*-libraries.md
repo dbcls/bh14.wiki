@@ -36,6 +36,7 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
   * Reviewed but not resolved:
     * Restriction Enzyme rewrite https://github.com/biopython/biopython/pull/268
     * NCBI Entrez elink https://github.com/biopython/biopython/issues/361
+    * Python 3 fix for phyloXML output https://github.com/biopython/biopython/issues/368
   * In progress or planned:
     * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
     * Merging pure Python SAM/BAM branch https://github.com/peterjc/biopython/tree/SamBam2014a
