@@ -72,7 +72,7 @@ WHERE {
 
 Everything is on GitHub https://github.com/helios/bio-sparql-otf
 
-
+![](https://dl.dropboxusercontent.com/u/16636340/Screen%20Shot%202014-11-14%20at%202.35.47%20PM.png)
 
 
 Approach 2. Modified SPARLQ-BED to create SPARQL-VCF. Reads through tabix VCF file and filters results based on query to generate RDF triples on the fly.  Current implementation is still too slow. 
