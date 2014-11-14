@@ -31,6 +31,7 @@
   * GitHub: http://github.com/piero-ontology/piero
   * d3sparql: http://web.kuicr.kyoto-u.ac.jp/supp/moriya/piero/schema/d3s-piero.html
   * Developing stanzas using PIERO ontology (e.g. for pathway analysis)
+  * If interested, contact to Mas Kot (the paper will be published next December)
 
 # Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
