@@ -52,11 +52,11 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * Key Feature: Summary function http://rest.g-language.org/help/summary
         * Produces statistical overview for given data or data set
         * For a single array or array reference:
-           * Data is nominal: Shows boxplot of categories 
-           * Data is continuous: Shows histogram of distribution
+           * Data is nominal: Shows boxplot of categories https://dl.dropboxusercontent.com/u/429864/uni-n.png
+           * Data is continuous: Shows histogram of distribution https://dl.dropboxusercontent.com/u/429864/uni-c.png
         * For two arrays references:
-           * Both is nominal: Shows cross table with Cramer's V
-           * Either is nominal: Shows boxplot of categories and ANOVA
-           * Both is continuous: Shows correlation matrix
+           * Both is nominal: Shows cross table with Cramer's  Vhttps://dl.dropboxusercontent.com/u/429864/nvn.png
+           * Either is nominal: Shows boxplot of categories and ANOVA https://dl.dropboxusercontent.com/u/429864/nvc.png
+           * Both is continuous: Shows correlation matrix https://dl.dropboxusercontent.com/u/429864/multi-c.png
         * For more array references:
-           * All data is continuous: Shows correlation matrix
+           * All data is continuous: Shows correlation matrix https://dl.dropboxusercontent.com/u/429864/multi-c.png
