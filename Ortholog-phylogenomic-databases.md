@@ -24,6 +24,9 @@
 * [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
 * [COG Analysis Ontology](http://bioportal.bioontology.org/ontologies/CAO)
 
+### Automatic alignment of ontologies ###
+[Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
+
 ### Mappings ###
 ```
 orth:OrthologGroup owl:equivalentClass ogo:Cluster .
@@ -106,9 +109,6 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 * orth:taxon subClassOf ro:RO_0002162 ** in taxon
 * orth:Gene equivalentClass orthology:Gene
 ```
-
-### Automatic alignment of ontologies ###
-[Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
 ## 2. RDF representation of ortholog datasets ##
 
