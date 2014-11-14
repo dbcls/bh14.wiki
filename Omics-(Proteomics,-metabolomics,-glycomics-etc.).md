@@ -2,6 +2,8 @@
 Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
          Hidetoshi Itaya  (celery@g-language.org)
 
+ * introductory slide for wrap-up https://www.dropbox.com/s/dmcf9xl3j0lgb06/biohack.pdf?dl=0
+
    * Review of file standards for metabolomics data.
 
    * We started to implement the exporter from keio metabolimics data from excel files to mzTab files.  
