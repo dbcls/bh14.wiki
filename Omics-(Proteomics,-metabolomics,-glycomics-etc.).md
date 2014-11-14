@@ -12,7 +12,7 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
 
      -> trying to  map text to control vocabulary terms. Possible solutions is interaction by command line for the 
        users. 
-   * Conversion of metabolomics data (Keio IAB standard Excel format, and output of Keio MasterHands software) to mzTab is complete. Gives warnings, but passes mzTab checker without error.
+   * Conversion of metabolomics data (Keio IAB standard Excel format, and output of Keio MasterHands software) to mzTab is complete. Gives warnings, but passes mzTab checker without error. (Source code is closed.)
 
      -> [Here](https://www.dropbox.com/s/1iuqtfvcfzykx0k/sample.txt?dl=0) is a sample data containing metadata + 10 rows of small molecule peaks.
 
