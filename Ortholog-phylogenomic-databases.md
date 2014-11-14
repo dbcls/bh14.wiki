@@ -9,6 +9,8 @@
 
 4. Improvement of SPARQL querying interface
 
+5. Further work
+
 ## 1. Alignment and integration of existing ontologies ##
 
 ### Existing ontologies ###
@@ -361,6 +363,13 @@ FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
 ## 4. Improvement of SPARQL querying interface ##
 * http://mbgd.nibb.ac.jp/sparql/
 * http://mbgd.nibb.ac.jp/sparql/editable/
+
+## 5. Further work ##
+
+* Complete the documentation of the orthology ontology
+* Systematic application of the transformation method to datasets from the OrthoXML-compliant databases and evaluation of the resulting datasets.
+* Improvement of the time perfomance of the SWIT transformation by enabling transformation profiles that define the types of axioms to be generated and the checkings to be done. 
+* Definition of the SPARQL queries for other orthology-related concepts that can be inferred from the semantic datasets.
 
 ## References ##
 * [Quest for Orthologs] (http://questfororthologs.org)
