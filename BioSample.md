@@ -37,7 +37,7 @@ SAMEA712817
 * EBI= [[http://www.ebi.ac.uk/biosamples/sample/SAMEA712817]]
 
 ##Last Day
-We converted DDBJ BioSample XML data to RDF.
+We have converted DDBJ BioSample XML data to RDF.
 Example of original XML file
      
 
