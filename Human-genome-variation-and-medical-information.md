@@ -206,10 +206,11 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
  * SPARQL search and graph visualization
  * Planning to revision of Thomson Reuters GVDB RDF
 
-* Muzuno-san, Me
- * Knowledge database in Tohoku Medical Megabank Organization (ToMMo)
+* Muzuno-san, Soichi
  * Development of preeclampsia knowledge RDF schema 
  * Planning to RDFization of preeclampsia knowledge
+ * To be imported to knowledge database in Tohoku Medical Megabank Organization (ToMMo)
+
 
 * Ito-san
  * Revision of ICD-10 RDFs provided by BioPortal with mapping to WHO ICD-10 XML
