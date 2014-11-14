@@ -55,7 +55,7 @@ https://docs.google.com/spreadsheets/d/1TqkjD3FK7PGimpnnKobkEqNjleJuSjwkmwysLAsp
   * Nikkakji-RDF (Tatsuya)(ref. http://goo.gl/kSYiqA ) <-> glycoinfo.org (plan: InChI, InChIKey, WURCS, Accession Number)
   * PubChem, ChEMBL
   * GlyTouCan: Glycan Structure Repository
-  * RefEx (Shuichi)
+  * RefEx (Shuichi) [[RefEx]]
  * Use cases
   * Bio2RDF query examples (Michel)
   * RDF for drug discovery (Kaz & Daisuke)
