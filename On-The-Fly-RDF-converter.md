@@ -15,7 +15,7 @@ We are exploring several approaches to query data in a VCF file using a SPARQL q
 Approach 1. JRuby
 
 Main query
-~~~
+~~~sparql
 prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
 prefix faldo: <http://biohackathon.org/resource/faldo#>
 prefix taxon: <http://identifiers.org/taxonomy/>
