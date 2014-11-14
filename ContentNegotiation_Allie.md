@@ -3,7 +3,7 @@
 We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]] 
 (Allie is a search service for abbreviations and long forms utilized in the life science domain) .
 
-
+* The combination of Content-negotiation and JSON-LD works like this
 [[http://blog.seevl.fm/wp-content/uploads/2011/08/conneg-jsonld1.png]]
 
 
