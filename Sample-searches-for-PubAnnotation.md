@@ -1,3 +1,13 @@
+## Problem that we are trying to help with
+
+PropBank-style frame file:
+
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/cornerstoneScreenShot.png)
+
+VerbNet-style representation:
+
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/vnScreenShot.png)
+
 Broad categories of searches:
 
 * Single annotation layer
