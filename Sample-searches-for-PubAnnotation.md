@@ -8,6 +8,8 @@ VerbNet-style representation:
 
 ![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/vnScreenShot.png)
 
+_How can you find the linguistic patterns that should appear in the PropBank-style representation?  How can you determine empirically what kinds of constraints should appear in the VerbNet-style representation?_
+
 Broad categories of searches:
 
 * Single annotation layer
