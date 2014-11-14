@@ -1,6 +1,6 @@
 ## Overview of resources
 
-RefEx [[http://refex.dbcls.jp/]]
+RefEx [[http://refex.dbcls.jp/index.php?lang=en]]
 
 * RefEx ontology
 * RefEx Fantom5 Sample RDF (Human): 51,431,421 triples
