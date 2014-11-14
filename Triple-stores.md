@@ -137,6 +137,7 @@ Joachim
 *  Thierry/Yasunori: SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  Monitoring results: data types refactoring (plain literals -> XML literals) <-> Andrea
    *  evaluating Quartz to replace cron for scheduled monitoring tasks
+   *  documented project in [[Yummydata]]
 *  D2R
    * Robert: Sparqlify query generation is much better than D2R's, but is a bit odd in that the SPARQL-to-SQL translation seems partly non-deterministic; the same query structure is translated differently every time.  This can confuse Postgres's query planner and cause unstable performance.
    *  *live demo*
