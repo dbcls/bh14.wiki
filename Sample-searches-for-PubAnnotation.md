@@ -43,7 +43,7 @@ Lemma + term: find all sentences containing "promotes" followed by any ontology 
 
 ![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/queryPromotesConcept.png)
 
-![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/queryPromotesConcept.png)
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/screenshot12.png)
 
 Syntax + term: find all VPs dominating any term
 
