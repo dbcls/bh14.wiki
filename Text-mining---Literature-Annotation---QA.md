@@ -1,4 +1,4 @@
-# 1'st day plan
+# ~~1'st day~~ plan
 
 ## Task 1
 To enable SPARQL search over multiple layers of annotation to PubMed or PMC articles.
