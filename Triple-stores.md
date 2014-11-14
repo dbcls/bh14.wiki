@@ -153,6 +153,7 @@ Joachim
    *  *live demo*
 *  Tazro: Converting Joachim's script into docker file
    *  [bh14-docker-recipes](https://github.com/inutano/bh14-docker-recipes)
+   *  For instance, `sudo yum update && sudo yum install -y docker && sudo service docker start && sudo docker run -it -p 8890:8890 inutano/virtuoso` to run docker container to launch virtuoso on a plain AWS instance.
    *  *live demo?*
 *  Hongyan: federated SPARQL query benchmarking
    *   Modify the program to facilitate an early branch-and-cut algorithm
