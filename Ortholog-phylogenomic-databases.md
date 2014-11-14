@@ -1,13 +1,13 @@
 [Back to the Top page] (https://github.com/dbcls/bh14/wiki)
 
 ## Summary ##
-1. Alignment/integration of existing ontologies
+1. Alignment and integration of existing ontologies
 
-2. Representation of ortholog datasets
+2. XML and RDF representation of ortholog datasets
 
-3. SPARQL and phylogenetic tree
+3. SPARQL for analyzing phylogenetic tree
 
-4. Search Interface
+4. SPARQL querying interface
 
 ## 1. Review and alignment of existing ontologies ##
 
