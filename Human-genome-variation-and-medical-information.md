@@ -211,7 +211,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
  * Revision of ICD-10 RDFs provided by BioPortal with mapping to WHO ICD-10 XML
 * **Yamashita-san** (ToMMo), Kawano-san (DBCLS), Komiyama-san (Univ Tokyo)
  * Development of DBTSS RDF schema
-* Kawamoto-san (DBCLS / Kinki Univ)
+* Kawamoto-san (DBCLS / Kinki Univ), Onami-san (NBDC)
  * Generating documents for genetic counselor by using cross-search on life science database.
 
 # Members
