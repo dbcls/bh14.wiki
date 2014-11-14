@@ -1,6 +1,6 @@
 [Back to the Top page] (https://github.com/dbcls/bh14/wiki)
 
-## Summary ##
+## Structure ##
 1. Alignment and integration of existing ontologies
 
 2. XML and RDF representation of ortholog datasets
@@ -9,7 +9,9 @@
 
 4. Improvement of SPARQL querying interface
 
-5. Further work
+5. Summary of the results 
+
+6. Further work
 
 ## 1. Alignment and integration of existing ontologies ##
 
@@ -364,9 +366,16 @@ FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
 * http://mbgd.nibb.ac.jp/sparql/
 * http://mbgd.nibb.ac.jp/sparql/editable/
 
-## 5. Further work ##
+## 5. Summary of the results ##
+* Alignment Ortho and OGO, which were the ontologies used to represent RDF datasets so far
+* Definition of the core concepts of the common orthology ontology
+* Definition of the mappings from OrthoXML to the orthology ontology
+* Test and evaluation of sample OrthoXML files and automatic creation of RDF datasets in Virtuoso
+* Definition of SPARQL queries for inferring basic homology pairwise relations
 
-* Complete the documentation of the orthology ontology
+## 6. Further work ##
+
+* Complete and document the orthology ontology
 * Systematic application of the transformation method to datasets to the OrthoXML-compliant databases and evaluation of the resulting datasets.
 * Improvement of the time perfomance of the SWIT transformation by enabling transformation profiles that define the types of axioms to be generated and the checkings to be done. 
 * Definition of the SPARQL queries for other orthology-related concepts that can be inferred from the semantic datasets.
