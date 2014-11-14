@@ -25,7 +25,7 @@
     * Joint KEGG BRITE representation
 
 ### Summary (Day 5)
-  * PIERO reaction ontology to extract "partial" characteristics from enzymatic reaction formula (not from proteins) 
+  * PIERO reaction ontology to extract "partial" characteristics from enzymatic reaction formula (not from proteins), which is independent from EC nomenclature. 
   * PIERO Ver0.3 Schema <img src="https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png"> Just a future plan of PIERO. Not all have been implemented at this moment.
   * TopPage: http://dev.genome.jp/reactionontology/
   * Virtuoso: http://dev.genome.jp/reactionontology/sparql/
