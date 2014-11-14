@@ -21,18 +21,13 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
  curl -IH 'Accept: application/ld+json' 'http://allie.dbcls.jp/pair/SPF;specific+pathogen-free' 
 ```
 
+* Response:
 
-* Supported formats are “TURTLE”, “RDF/XML”, “RDF/XML-ABBREV”, “N3”, and “N-TRIPLE”(default).
-
-
-Taking the following SPARQL query as an example,
 ```
-SELECT DISTINCT ?s ?o WHERE {
-  ?s togows:ti ?o ;
-    colil:pdate ?d .
-FILTER(?d = "2014-01-02")
-}
+ HTTP/1.1 303 See Other
+ Date: Fri, 14 Nov 2014 03:16:06 GMT
+ Server: Apache/2.2.23 (Unix) Phusion_Passenger/2.2.7
+ Content-Type: application/ld+json
+ Location: http://allie.dbcls.jp/pair/SPF%3bspecific+pathogen-free.jsonld
 ```
-
-` curl -IH 'Accept: application/ld+json' 'http://allie.dbcls.jp/pair/SPF;specific+pathogen-free' `
 
