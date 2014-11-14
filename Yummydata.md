@@ -34,4 +34,4 @@ status end bh13:
 * documentation: http://ceur-ws.org/Vol-952/paper_44.pdf (date: bh12 or bh13?)
 * ??? re-use www.yummydata.org (down as of 2014-11-11) - restarted by Andrea on 2014-11-12, see http://yummydata.org/test/
 * temporary webpage setup on openshift: http://test-yummydata.rhcloud.com/
-* temporary webpage setup at DBCLS: http://tm.dbcls.jp/yummydata/
+* test/devel webpage setup at DBCLS: http://tm.dbcls.jp/yummydata/
