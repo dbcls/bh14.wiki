@@ -65,6 +65,7 @@ x=read.delim("hoge.tab")
 attach(x)
 scatterplot3d(exp_mass_to_charge,retention_time,opt_assay.1._Rel_Area, pch=16, highlight.3d=TRUE, type="h", main="assay 1")
 ```
+https://dl.dropboxusercontent.com/u/429864/3dplot.png
 
 ## G4-2. PROXI Specification
 
