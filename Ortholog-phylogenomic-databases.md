@@ -367,7 +367,7 @@ FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
 ## 5. Further work ##
 
 * Complete the documentation of the orthology ontology
-* Systematic application of the transformation method to datasets from the OrthoXML-compliant databases and evaluation of the resulting datasets.
+* Systematic application of the transformation method to datasets to the OrthoXML-compliant databases and evaluation of the resulting datasets.
 * Improvement of the time perfomance of the SWIT transformation by enabling transformation profiles that define the types of axioms to be generated and the checkings to be done. 
 * Definition of the SPARQL queries for other orthology-related concepts that can be inferred from the semantic datasets.
 
