@@ -224,7 +224,7 @@ FILTER (STRLEN(?parentid) = 9 )
 ### 2014-11-14
   * Check the missing rdfs:subClassOf.
     * Complemented the data.
-  * [Schema Image](https://docs.google.com/drawings/d/1vJs907QouxSgx1FXwaeDbOdeUi0Ltais16BRrB0PWD0/edit?usp=sharing)
+![Schema Image](https://docs.google.com/drawings/d/1vJs907QouxSgx1FXwaeDbOdeUi0Ltais16BRrB0PWD0/pub?w=960&h=720)
   
 ### References
 
