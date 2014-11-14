@@ -27,8 +27,8 @@ To test adaptability of LODQA (an automatic SPARQL generation system from natura
 
 * Bio2RDF (Michel) **HALF-DONE**
 ```
-parser_url: "http://bionlp.dbcls.jp/enju"
 endpoint_url: "http://s2.semanticscience.org:13000/sparql"
+dictionary_url: "http://pubdictionaries.org:80/dictionaries/id_mapping?dictionaries=%5B%22bio2rdf-lodqa%22%5D&output_format=simple&threshold=0.5&top_n=0"
 ignore_predicates:
  - "http://rdfs.org/ns/void#inDataset"
  - "http://bio2rdf.org/omim_vocabulary:refers-to"
@@ -37,7 +37,15 @@ ignore_predicates:
 sortal_predicates:
  - "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
  - "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-dictionary_url: "http://pubdictionaries.org:80/dictionaries/id_mapping?dictionaries=%5B%22bio2rdf-lodqa%22%5D&output_format=simple&threshold=0.5&top_n=0"
-query: "what genes are associated with parkinsonism?"
+parser_url: "http://bionlp.dbcls.jp/enju"
 ```
 * BioGateWay (Erick) **HALF-DONE**
+```
+endpoint_url: "http://www.semantic-systems-biology.org/biogateway/endpoint"
+dictionary_url: "http://pubdictionaries.org:80/dictionaries/id_mapping?dictionaries=%5B%22biogateway5%22%2C%22biogateway4%22%2C%22biogateway3%22%2C%22biogateway2%22%2C%22biogateway1%22%5D&output_format=simple&threshold=0.6&top_n=0"
+ignore_predicates:
+sortal_predicates:
+ - "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+ - "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+parser_url: "http://bionlp.dbcls.jp/enju"
+```
