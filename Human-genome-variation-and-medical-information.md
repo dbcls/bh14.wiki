@@ -213,9 +213,6 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
  * Development of DBTSS RDF schema
 * Kawamoto-san (DBCLS / Kinki Univ)
  * Generating disease data for genetic counselor by using cross-search on life science database.
-* Related works in other groups
- * Raoul - SPARQL on (human genome) VCF data
- * Joachim - Elastic search  
 
 # Members
 * Soichi Ogishima
