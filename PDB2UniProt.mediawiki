@@ -1,5 +1,21 @@
 From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-development-of-tools-ontologies Standardization of RDF data and development of tools ontologies]
 
+Member: Akira R. KINJO
+
+
+=== Technical details ===
+==== SIFTS uses author-based residue numbers and chain IDs ====
+PDBe's [http://www.ebi.ac.uk/pdbe/docs/sifts/ SIFTS] uses author-based residue numbers and chain ID's (auth_seq_id + pdbx_PDB_ins_code, auth_asym_id) for indexing PDB residues rather than PDBx/mmCIF-based indexes (label_seq_id, label_asym_id). Since the author-based residue "numbers" are not really numbers but are texts that can be arbitrarily ordered, they are not useful for mapping using FALDO in which a residue position (object of the faldo:position predicate) must be an integer.
+
+This problem of SIFTS makes it impossible to convert SIFTS XML files into RDF by XSLT. So what I did were:
+# Ask the SIFTS developer to include the PDBx/mmCIF-based numbering scheme.
+# Write an [http://caml.inria.org OCaml] code to parse the contents of SIFTS and convert them "manually" into wwPDB/RDF-compatible format.
+
+==== Residue-wise meta data are currently omitted in wwPDB/RDF ====
+Since PDBx/mmCIF categories for residue-wise annotations such as [http://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v40.dic/Categories/pdbx_poly_seq_scheme.html pdbx_poly_seq_scheme] and [http://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v40.dic/Categories/entity_poly_seq.html entity_poly_seq] contain a lot of items of little usefulness, they are not included in the current wwPDB/RDF. But with PDB-UniProt mapping, they can be useful. 
+
+In the present implementation, I have used the pdbx_poly_seq_scheme category for describing the PDB-UniProt mapping. I chose this because most people are interested in the "chains" in PDB entries. However, using this category may not be optimal in terms of compactness of data representation because identical molecular entities may appear as multiple chains so that the same residue-residue mapping may appear multiple times. From this point of view, it would be better to use the entity_poly_seq category where each molecular entity appears exactly once. Nevertheless, users preference should be studied.
+
 == Day 5 ==
 * A little more modifications.
  PDBr:1A00/pdbx_poly_seq_scheme/A,1,VAL,1
