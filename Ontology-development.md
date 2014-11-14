@@ -105,6 +105,7 @@
   * Seeking for the case where insects enzymatically modify plant metabolites using this data source.
   * Preparing for the paper
   * Making links to SRA and PubChem
+  * Should link to behavior ontology? 
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
