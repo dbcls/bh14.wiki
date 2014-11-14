@@ -9,7 +9,7 @@
 
 4. SPARQL querying interface
 
-## 1. Review and alignment of existing ontologies ##
+## 1. Alignment and integration of existing ontologies ##
 
 ### Existing ontologies ###
 * [OGO](http://miuras.inf.um.es/~ogo/)
