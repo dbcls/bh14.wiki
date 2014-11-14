@@ -1,6 +1,6 @@
 **Tentative title:** _Ten simple rules for publishing Linked Data for the Life Sciences_
 
-**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, ..., ..., Tim Lee-Berners (not to be confused with Sir Tim Berners-Lee)
+**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, Sarala Wimalaratne, ..., ..., Tim Lee-Berners (not to be confused with Sir Tim Berners-Lee)
  
 #Before adding your rule:#
 
@@ -28,7 +28,7 @@ Linked Data has become one of the many standard ways of sharing biological data 
 
 * **Rule 3: provide a set of representative queries on how to use your data in natural language along with the corresponding SPARQL query** Having a series of example queries to navigate through the data will improve enormously its consumability. Typically, examples should go from simple queries, with a few sentences, to complex ones, in which you demonstrate not only how rich your data is but also the benefits of using it. Every example should come along with an short description about the purpose of the query as well as the expected results. Avoid duplicated queries or very similar queries.
 
-* **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. Adding new identifiers pollutes the RDF space. If you have already released such type of identifiers, clean your data in the next release.
+* **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. Adding new identifiers pollutes the RDF space. If you have already released such type of identifiers, clean your data in the next release. (May be some guidelines for this as well - For example, canonical URIs should be used when existing databases, already provide stable URIs. In cases where no canonical URIs are provided by external resources, the Identifiers.org registry of scientific identifiers should be used to provide a referencing URI.)
 
 * **Rule 5: Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before.
 
