@@ -7,7 +7,7 @@
 
 3. SPARQL for analyzing phylogenetic tree
 
-4. SPARQL querying interface
+4. Improvement of SPARQL querying interface
 
 ## 1. Alignment and integration of existing ontologies ##
 
