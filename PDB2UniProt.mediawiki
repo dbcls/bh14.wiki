@@ -3,18 +3,18 @@ From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-develop
 == Day 5 ==
 * A little more modifications.
  PDBr:1A00/pdbx_poly_seq_scheme/A,1,VAL,1
-      a  PDBo:PDBPosition ; specifically typed. Subclass of faldo:position.
+      a  PDBo:PDBPosition ; specifically typed. Subclass of faldo:ExactPosition.
       faldo:position   1 ;
       faldo:reference PDBr:1A00/struct_asym/A ;
       faldo:location PDBr:1A00/uniprot_position/A,1 . # now use "faldo:location"
  PDBr:1A00/uniprot_position/A,1 .
-      a PDBo:UniProtPositionInPDB ; # specifically typed. Subclass of faldo:Position.
+      a PDBo:UniProtPositionInPDB ; # specifically typed. Subclass of faldo:ExactPosition.
       faldo:position   2 ;
       faldo:reference uniprot:P69905 .
 
 * PDBx OWL additional classes.
- PDBo:PDBPosition rdfs:subClassOf faldo:Position .
- PDBo:UniProtPositionInPDB rdfs:subClassOf faldo:Position .
+ PDBo:PDBPosition rdfs:subClassOf faldo:ExactPosition .
+ PDBo:UniProtPositionInPDB rdfs:subClassOf faldo:ExactPosition .
 
 == Day 4 ==
 * Sent an e-mail to Jerven asking if the usage of Day 2 was correct. 
