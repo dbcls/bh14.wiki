@@ -6,8 +6,8 @@ Here is the more-or-less working technology and configuration stack I eventually
 
 * [Tomato genome data (ITAG2.4 release)](http://solgenomics.net/tomato_genome)
 * Loaded into a [Chado schema](http://gmod.org/wiki/Chado) inside [PostgreSQL](http://postgresql.org)
-* Exposed as a SPARQL endpoint using [Sparqlify](http://aksw.org/Projects/Sparqlify.html) with [this mapping configuration](#sparqlify-config)
-* Viewed in [JBrowse](http://jbrowse.org) using [this JBrowse configuration](#jbrowse-config)
+* Exposed as a SPARQL endpoint using [Sparqlify](http://aksw.org/Projects/Sparqlify.html) with [this mapping configuration](#sparqlify-mapping-configuration)
+* Viewed in [JBrowse](http://jbrowse.org) using [this JBrowse configuration](#jbrowse-tracks.conf)
 
 ### Sparqlify Mapping Configuration
 ```
