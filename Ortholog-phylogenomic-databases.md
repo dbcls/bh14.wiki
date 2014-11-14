@@ -15,7 +15,7 @@
 
 ## 1. Alignment and integration of related ontologies ##
 
-### Related ontologies ###
+### Ontologies ###
 * [OGO](http://miuras.inf.um.es/~ogo/)
  * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
 * [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
