@@ -7,7 +7,7 @@
 * Soichi Ogishima (Tohoku Medical Megabank Organization, Japan)
  * Integrated database and triplestore in prospective cohort study at the Tohoku Medical Megabank Project
 * Simon Jupp (European Bioinformatics Institute, UK)
- * Embracing Semantic Web Technologies at the European Bioinformatics Institute
+ * [Embracing Semantic Web Technologies at the European Bioinformatics Institute](https://www.dropbox.com/s/aj7jhfxqdq4nq7h/biohackathon_2014.pptx?dl=0)
 * Sarala Wimalaratne (European Bioinformatics Institute, UK)
  * Identifiers.org: new services to support the Semantic Web community
 * Leyla Jael Garcia Castro (European Bioinformatics Institute, UK)
