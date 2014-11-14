@@ -6,7 +6,7 @@ captures relationships between genes, transcripts, proteins, genomic regions
   * Current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit)
   * SPARQL endpoint running on Amazon EC2 server 
   * Example ttl file for all variants on BRCA2 gene here http://www.ebi.ac.uk/~jupp/downloads/human_77_variation.ttl.gz
-
+  * [Wrap up session slides](https://www.dropbox.com/s/8hd6v3bazuu8i17/wrap_up.pptx?dl=0)
 
 Example queries
 ~~~
