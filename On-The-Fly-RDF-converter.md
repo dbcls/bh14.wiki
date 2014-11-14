@@ -14,6 +14,8 @@ We are exploring several approaches to query data in a VCF file using a SPARQL q
 
 ## Approach 1. JRuby
 
+With JRuby we can use [samtools/htslib](https://samtools.github.io/) libraries for manipulating VCF, BED, SAM, BAM files. With this approach we can quickly prototype our solution and maybe later create proper Java libraries, sharable by alternatives approaches and/or applications.
+
 Main query
 ~~~sparql
 PREFIX ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
