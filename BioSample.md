@@ -39,6 +39,11 @@ SAMEA712817
 ##Last Day
 We have converted DDBJ BioSample XML data to RDF.
 
+entries: 14,362 (samples)
+
+triples: 252,527
+
+
 Example of original XML file
 ```XML
 <BioSample access="public" publication_date="2014-04-07T00:00:00+09:00" last_update="2014-09-25T09:58:01+09:00">
