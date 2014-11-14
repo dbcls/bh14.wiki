@@ -23,14 +23,14 @@
   * The issues (Days 3-4)
     * Continuous data curation
     * Joint KEGG BRITE representation
-    * PIERO Ver0.3 Schema <img src="https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png"> Just a future plan of PIERO. Not all have been implemented at this moment.
 
-### The issues (Day 5)
-    * TopPage: http://dev.genome.jp/reactionontology/
-    * Virtuoso: http://dev.genome.jp/reactionontology/sparql/
-    * GitHub: http://github.com/piero-ontology/piero
-    * d3sparql: http://web.kuicr.kyoto-u.ac.jp/supp/moriya/piero/schema/d3s-piero.html
-    * Developing stanzas using PIERO ontology (e.g. for pathway analysis)
+### Summary (Day 5)
+  * PIERO Ver0.3 Schema <img src="https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png"> Just a future plan of PIERO. Not all have been implemented at this moment.
+  * TopPage: http://dev.genome.jp/reactionontology/
+  * Virtuoso: http://dev.genome.jp/reactionontology/sparql/
+  * GitHub: http://github.com/piero-ontology/piero
+  * d3sparql: http://web.kuicr.kyoto-u.ac.jp/supp/moriya/piero/schema/d3s-piero.html
+  * Developing stanzas using PIERO ontology (e.g. for pathway analysis)
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
