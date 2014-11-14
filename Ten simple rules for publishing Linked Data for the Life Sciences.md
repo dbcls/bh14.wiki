@@ -101,6 +101,7 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 
 #More ideas and thoughts#
 
+JM: So these articles are intended for a general audience but specific to the topic in hand. Anything which can generally apply such as get funding to keep it going or don't let the API go down are out of scope/na for the article; this applies to all resources (even if sparql endpoints are one of the worst offenders). 
 
 LJGC: Not sure about rule 7. This is not particular for RDF data publication but for any data publication. It actually comes before publishing, when you are designing you data model.
 
