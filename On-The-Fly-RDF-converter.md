@@ -14,6 +14,7 @@ We are exploring several approaches to query data in a VCF file using a SPARQL q
 
 Approach 1. JRuby
 
+Main query
 ~~~
 prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
 prefix faldo: <http://biohackathon.org/resource/faldo#>
@@ -41,9 +42,9 @@ select ?s ?quality where {
 FILTER(?begin >= 2749180) .
 FILTER(?end <= 2755180) .
 }
-
 ~~~
 
+We need to extract those values, why not query the content of the where clause and extract them ?
 ~~~
 prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
 prefix faldo: <http://biohackathon.org/resource/faldo#>
@@ -68,6 +69,11 @@ WHERE {
 }
 
 ~~~
+
+Everything is on GitHub https://github.com/helios/bio-sparql-otf
+
+
+
 
 Approach 2. Modified SPARLQ-BED to create SPARQL-VCF. Reads through tabix VCF file and filters results based on query to generate RDF triples on the fly.  Current implementation is still too slow. 
 
