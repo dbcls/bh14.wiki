@@ -102,9 +102,12 @@ https://dl.dropboxusercontent.com/u/429864/3dplot.png
 
    * Working in the PRIDE2RDF using the current PRIDE Web-services (high-priority).
      
-     -> Testing web services..** (http://data.dbcls.jp/~kawano/pride2rdf/PXD001328_part.nt)
+     -> Testing web services..** (http://data.dbcls.jp/~kawano/pride2rdf/PXD001328_part.ttl)
      
       -> Working in first version of PRIDE2RDF
+
+      -> PRIDE RDF in Virtuoso server (http://data.togotable.dbcls.jp/sparql)
+ 
 
 # Discussions about new PROJECt The proteomics expression database project:
   https://docs.google.com/document/d/1mRW3U3k_cHHMvc6CZJljzfWeA1lpMUU4Ppa-pZOMtIw/edit?usp=sharing
