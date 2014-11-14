@@ -189,7 +189,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
     * sample data
        * https://drive.google.com/file/d/0B8kt8D1vgvi1MU5ycElJU2JIR1k/view?usp=sharing
     * RDF schema diagram
-       * https://drive.google.com/file/d/0B8kt8D1vgvi1cGlWQVRiOEJnYmM/view?usp=sharing
+       * https://drive.google.com/file/d/0B8kt8D1vgvi1SXh1OHNmX2VSWWM/view?usp=sharing
 
 # Brief Summary
 * **Simon, Will, James** (EBI)
