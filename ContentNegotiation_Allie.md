@@ -32,3 +32,10 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
 ```
 
 * The Location header gives the URL of the document that you requested
+
+```
+ http://allie.dbcls.jp/pair/SPF%3bspecific+pathogen-free.jsonld
+```
+
+
+
