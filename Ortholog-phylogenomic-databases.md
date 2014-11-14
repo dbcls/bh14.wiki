@@ -5,7 +5,7 @@
 
 2. XML and RDF representation of ortholog datasets
 
-3. SPARQL queries for analyzing phylogenetic tree
+3. SPARQL queries for analyzing phylogenetic trees
 
 4. Improvement of SPARQL querying interface
 
