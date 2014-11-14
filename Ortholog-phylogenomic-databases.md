@@ -75,7 +75,7 @@ CDAO provides classes for representing EvolutionaryChanges: speciation and gene 
 RO provides a standardized set of properties.
 SIO provides classes for representing genes, proteins, databases.
 
-Core classes of the orthology ontology
+Core classes of the orthology ontology [(OWL file)](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
 
 ```
 orthology:HierarchicalClusteringTree subClassOf cdao:RootedTree
