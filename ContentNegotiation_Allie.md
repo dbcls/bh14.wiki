@@ -6,12 +6,6 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
 [[D2RQ|https://github.com/d2rq/d2rq]] Surveying tools to RDFize data in RDB
 
 [[http://d2rq.org/images/architecture.png]]
-## Merits
-* Doesn't need to setup a triple store first.
-* Can use reliable and high-performance RDBMSes such as Oracle.
-* Supports Oracle, MySQL, PostgreSQL, SQL Server, HSQLDB, Interbase/Firebird.
-* Can also obtain an RDF dump.
-
 
 
 ## Content negotiation
