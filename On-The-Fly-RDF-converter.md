@@ -1,6 +1,6 @@
 Develop an On The Fly RDF converter to expose files, RDBMS or noSQL databases as SPARQL endpoints.
 
-This will be developed using JRuby, Jena and [Sesame API](http://rdf4j.org/).
+This will be developed using JRuby with [https://github.com/ruby-rdf](Ruby-RDF) libraries and Java with [https://jena.apache.org/](Apache Jena) API.
 
 Working Group:
 
@@ -78,6 +78,7 @@ Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-ot
 
 
 ![](http://i.imgur.com/ZINMuXi.png)
+
 We have created also a Docker image to deploy the full working app easily. Just fetch the folders from the link below, which contains the Dockerfile and all the other required files to run an example.
 
 * [VCF-otf Docker](https://github.com/fstrozzi/dockerfiles/tree/master/VCFotf)
