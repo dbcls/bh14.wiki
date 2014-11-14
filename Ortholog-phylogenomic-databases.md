@@ -157,7 +157,7 @@ Idea: find the last common ancestors (LCA) of gene pairs, and check if they repr
 
 Test environment: Virtuoso 7.1.0
 
-[queries] (https://github.com/dbcls/bh14/wiki/Ortholog-phylogenomic-databases/Queries)
+[[Ortholog/phylogenomic databases queries]]
 
 * Dataset
 ```
