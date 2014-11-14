@@ -144,7 +144,7 @@ Joachim
 *  Toyofumi: D2R and Content-Negotiation for JSON-LD
    *  documented approach ([[D2R & Medline|D2RQ]]) in BioHackathon wiki
    *  documented approach ([[Content-Negotiation for JSON-LD & Allie|ContentNegotiation_Allie]]) in BioHackathon wiki
-*  on-the-fly RDFization
+*  Raoul & Francesco: on-the-fly RDFization
    *  *live demo*
 *  Hongyan: federated SPARQL query benchmarking
    *   Modify the program to facilitate an early branch-and-cut algorithm
