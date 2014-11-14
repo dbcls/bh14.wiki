@@ -12,7 +12,7 @@ Working Group:
 
 We are exploring several approaches to query data in a VCF file using a SPARQL query. 
 
-Approach 1. JRuby
+## Approach 1. JRuby
 
 Main query
 ~~~sparql
@@ -44,7 +44,8 @@ FILTER(?end <= 2755180) .
 }
 ~~~
 
-We need to extract those values, why not query the content of the where clause and extract them ?
+We need to extract those values, why not query the content of the where clause and extract them
+
 ~~~sparql
 prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
 prefix faldo: <http://biohackathon.org/resource/faldo#>
@@ -74,7 +75,10 @@ Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-ot
 * API
 * WebService (Sinatra)
 * WebApp (Sinatra)
-* Docker (Dockerfile, Image) Vcf:File = Docker:Instance
+
+We have created also a Docker image to deploy the full working app easily. Just fetch the folders from here, which contains the Dockerfile and all the other required files to run an example.
+
+* [VCF-otf Docker](https://github.com/fstrozzi/dockerfiles/tree/master/VCFotf)
 
 ![](https://dl.dropboxusercontent.com/u/16636340/Screen%20Shot%202014-11-14%20at%202.35.47%20PM.png)
 
