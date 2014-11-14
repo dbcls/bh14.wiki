@@ -16,7 +16,9 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
 
 ## Content negotiation
 * Sending a HTTP header **Accept: application/ld+json** along with the request
+
 ` curl -IH 'Accept: application/ld+json' 'http://allie.dbcls.jp/pair/SPF;specific+pathogen-free' `
+
 * Supported formats are “TURTLE”, “RDF/XML”, “RDF/XML-ABBREV”, “N3”, and “N-TRIPLE”(default).
 
 
