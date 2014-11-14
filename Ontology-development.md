@@ -29,6 +29,7 @@
     * Virtuoso: http://dev.genome.jp/reactionontology/sparql/
     * GitHub: http://github.com/piero-ontology/piero
     * d3s: http://web.kuicr.kyoto-u.ac.jp/supp/moriya/piero/schema/d3s-piero.html
+    * Developing stanzas using PIERO ontology (e.g. for pathway analysis)
 
 ## Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
