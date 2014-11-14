@@ -94,6 +94,7 @@
       * Mapping of food-web networks and pollination networks onto this tripartite graph needs species data standardization (such as using NCBI taxonomy IDs). 
   * The issues (Day 5)
     * InsectInDB food-web network (gray lines) and the corresponding semiochemical network (pink and green lines) <img src="https://dl.dropboxusercontent.com/u/17348116/InsectInDB-Pherobase.png">
+    * Seeking for the case where insects enzymatically modify plant metabolites using this data source.
     * Preparing for the paper
 
 ## Ontology Mapping / Extension 
