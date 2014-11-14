@@ -231,6 +231,10 @@ FILTER( ?cluster3 != ?cluster4 ).
 * http://mbgd.nibb.ac.jp/sparql/
 * http://mbgd.nibb.ac.jp/sparql/editable/
 
+## 4.5. MBGD stanza
+<script type="text/javascript" src="http://mbgd.genome.ad.jp:8033/stanza/js/import.js"></script>
+<div id="tax_orth" tax="tax"></div> <script type="text/javascript" src="http://mbgd.genome.ad.jp:8033/stanza/taxon_ortholog_profile/tax_orth.js"></script>
+
 ## 5. Summary of the results ##
 * Alignment of Ortho and OGO, which were the ontologies used to represent RDF datasets so far
 * Definition of the core concepts of the common orthology ontology
