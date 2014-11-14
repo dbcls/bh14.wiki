@@ -5,7 +5,7 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 
 ## Action plan
 ### 1. To convert and upload corpora on PubAnnotation
-* CRAFT (Kevin) - Knowtator to PubAnnotation ([link](http://pubannotation.org/projects/BioHackathon%202014/docs))
+* CRAFT (Kevin) - Knowtator to PubAnnotation <span style="color:orange;">Done!</span>([link](http://pubannotation.org/projects/BioHackathon%202014/docs))
 * GRO (JJ) - BioNLP-ST to PubAnnotation ([link](http://pubannotation.org/projects/bionlp-st-gro-2013-development/docs))
 * Allie (Yasunori) ([link](http://pubannotation.org/projects/Allie/docs))
 
