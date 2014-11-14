@@ -17,28 +17,28 @@
 
 Linked Data has become one of the many standard ways of sharing biological data [ref]. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] [EBI RDF]( http://www.ebi.ac.uk/rdf/platform) have made their data available in a linked data form (typically in RDF) since more than 5 years ago [_Note NCBI is also looking into RDF_]. Despite the life science community has a large interest in having data available in the form Linked Data requires, the heterogeneity of ways in which the data providers publish their data conflicts in many ways with the actual linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by the linked data providers for the computational life scientists and in general the linked data consumers. This set of rules are the result of several years of practical experience in providing and modelling linked data resources for the life science as well as making use of them.
 
-#Rules#
+#Possible Rules#
 [_note: the rules order and numbering should be fixed_]
 
-* **Rule 0. Have a use-case before starting** Firstly, converting data from one format to another is the hobby of most of bioinformaticians for many good reasons (e.g. my system is not able to digest that new piece of data so I need to translate it before integrating it for performing further data analysis). Before embarking on yet another conversion exercise, you should think about why you need such a conversion and how you and your potential users plan to use the result. If no clear motivation comes up, then why polluting the data space and making the "big data" even bigger. Secondly, if you are not converting or translating data from an available resource, you fall under the rare category of pure linked data providers (congratulations!); however, you still need a motivation expressed in terms of use-cases which drives your research and the potential use of your data.
+* ** Have a use-case before starting** Firstly, converting data from one format to another is the hobby of most of bioinformaticians for many good reasons (e.g. my system is not able to digest that new piece of data so I need to translate it before integrating it for performing further data analysis). Before embarking on yet another conversion exercise, you should think about why you need such a conversion and how you and your potential users plan to use the result. If no clear motivation comes up, then why polluting the data space and making the "big data" even bigger. Secondly, if you are not converting or translating data from an available resource, you fall under the rare category of pure linked data providers (congratulations!); however, you still need a motivation expressed in terms of use-cases which drives your research and the potential use of your data.
 
-* **Rule 1: publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects or like the booklets you get when you buy a new home appliance. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data. A good scheme should contain all the necessary components needed to be able to browse your data.
+* ** publish the scheme of your data** You have probably heard already that a picture is worth a thousand words. The best way to invite scientists to explore and make use of your data is by giving them a radiography thereof; think of it as the common "Getting started" section offered by software projects or like the booklets you get when you buy a new home appliance. Having the data scheme will enable immediate exploration without getting frustrated by fetching no results while blindly trying querying your data. A good scheme should contain all the necessary components needed to be able to browse your data.
 
-* **Rule 2: make your data available through a SPARQL endpoint** SPARQL can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data which satisfy some defined query conditions.
+* **make your data available through a SPARQL endpoint** SPARQL can be used to query graphs and sets of triples as used in RDF datasets. Making RDF data available through a SPARQL endpoint ensures that users can (easily/directly) query the data without requiring them to download your data and setting up a triple store. In such a way, users can access subsets of the data which satisfy some defined query conditions.
 
-* **Rule 3: provide a set of representative queries on how to use your data in natural language along with the corresponding SPARQL query** Having a series of example queries to navigate through the data will improve enormously its consumability. Typically, examples should go from simple queries, with a few sentences, to complex ones, in which you demonstrate not only how rich your data is but also the benefits of using it. Every example should come along with an short description about the purpose of the query as well as the expected results. Avoid duplicated queries or very similar queries.
+* ** provide a set of representative queries on how to use your data in natural language along with the corresponding SPARQL query** Having a series of example queries to navigate through the data will improve enormously its consumability. Typically, examples should go from simple queries, with a few sentences, to complex ones, in which you demonstrate not only how rich your data is but also the benefits of using it. Every example should come along with an short description about the purpose of the query as well as the expected results. Avoid duplicated queries or very similar queries.
 
-* **Rule 4: Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. Adding new identifiers pollutes the RDF space. If you have already released such type of identifiers, clean your data in the next release. (May be some guidelines for this as well - For example, canonical URIs should be used when existing databases, already provide stable URIs. In cases where no canonical URIs are provided by external resources, the Identifiers.org registry of scientific identifiers should be used to provide a referencing URI.)
+* **Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. Adding new identifiers pollutes the RDF space. If you have already released such type of identifiers, clean your data in the next release. (May be some guidelines for this as well - For example, canonical URIs should be used when existing databases, already provide stable URIs. In cases where no canonical URIs are provided by external resources, the Identifiers.org registry of scientific identifiers should be used to provide a referencing URI.)
 
-* **Rule 5: Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before.
+* ** Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before.
 
-* **Rule 6: Test and validate your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g., annotation pipelines). They will not be happy if the latest version of the data includes changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases! You do not want to break your users' production pipelines and lose consumers, do you? Also, you should validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
+* ** Test and validate your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g., annotation pipelines). They will not be happy if the latest version of the data includes changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases! You do not want to break your users' production pipelines and lose consumers, do you? Also, you should validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
 
-* **Rule 7: Define the scope of your dataset and the use-cases it should support** Data consumers expect a description of the scope and coverage of your data, it should be explicitly stated which domain and subdomains your data relates to. Use-cases complement such description and make the scope even clearer.
+* ** Define the scope of your dataset and the use-cases it should support** Data consumers expect a description of the scope and coverage of your data, it should be explicitly stated which domain and subdomains your data relates to. Use-cases complement such description and make the scope even clearer.
 
-* **Rule 8: Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, etc.)
+* ** Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, etc.)
 
-* **Rule 9: Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
+* ** Have a strategy for long-term sustainability** Nothing is more annoying than a valuable dataset (or SPARQL endpoint) that is no longer maintained, but which is used in a variety of applications and tools. When you publish a dataset, you should consider early on what will happen a few years down the line when you are busy with other projects, have moved to a new job as tenured professor or in industry, etc.
 
 - Option 1: get long-term funding for the resource which allows hiring staff for fixing problems and curating data.
 
@@ -50,39 +50,21 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 * **Rule 10: allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats. Note: This rule is hardly the responsibility of data providers. SPARQL (a.o.) provide XML which can be transformed into 'anything'.
 
 
-
-***
-Pjotr's list:
-
-1. Publish your data as RDF in a public container, preferably with a SPARQL end point
-2. Always use existing URI identifiers for (non-internal) linked data
-3. Re-use existing onthologies and provide an RDF schema for download
-4. Use translators such as SADI and parsers to convert live and existing data to RDF
-5. Put parsers and unit test into public repositorise and abide by the [small tools manifesto](https://github.com/pjotrp/bioinformatics)
-6. When you have SPARQL make it available through VoID service descriptions (SD)
-7. Provide examples of use on a public website
-8. Provide persistent and derefenceable URIs
-9. Have a strategy for long-term sustainability
-10. Provide a way to cite your resource through a digital object identifier (DOI)
+* ** Publish your data as RDF in a public container, preferably with a SPARQL end point **
+* ** Always use existing URI identifiers for (non-internal) linked data**
+* ** Re-use existing onthologies and provide an RDF schema for download**
+* ** Use translators such as SADI and parsers to convert live and existing data to RDF **
+* ** Put parsers and unit test into public repositorise and abide by the [small tools manifesto] **(https://github.com/pjotrp/bioinformatics) **
+* ** When you have SPARQL make it available through VoID service descriptions (SD) **
+* ** Provide examples of use on a public website **
+* ** Provide persistent and derefenceable URIs **
+* ** Have a strategy for long-term sustainability **
+* ** Provide a way to cite your resource through a digital object identifier (DOI) **
 
 
 ***
 
-#References#
 
-- **The RDF foundry: call for an initiative to build enhanced RDF resources for biological data integration** DOI: 10.1145/1988688.1988757 Conference: Proceedings of the International Conference on Web Intelligence, Mining and Semantics, WIMS 2011, Sogndal, Norway, May 25 - 27, 2011
-
-- **Best Practice Recipes for Publishing RDF Vocabularies** W3C Working Group Note 28 August 2008.
-
-- **Linked Data: Evolving the Web into a Global Data Space (1st edition)**. Synthesis Lectures on the Semantic Web: Theory and Technology, 1:1, 1-136. Morgan & Claypool.
-
-- Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
-
-- the UniProt Consortium. (2013). **Update on activities at the Universal Protein Resource (UniProt) in 2013.** Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
-
-- Leigh Dodds and Ian Davis. **Linked Data Patterns**. (URL http://patterns.dataincubator.org)
-
-***
 
 #More ideas and thoughts#
 
@@ -210,3 +192,20 @@ Yasset's ideas:
     design, etc. (http://www.ploscompbiol.org/article/fetchObject.action?uri=info%3Adoi%2F10.1371%2Fjournal.pcbi.1003833&representation=PDF)
 
  ->  One example (http://www.ploscollections.org/article/fetchObject.action?uri=info%3Adoi%2F10.1371%2Fjournal.pcbi.1003285&representation=PDF) 
+
+
+#References#
+
+- **The RDF foundry: call for an initiative to build enhanced RDF resources for biological data integration** DOI: 10.1145/1988688.1988757 Conference: Proceedings of the International Conference on Web Intelligence, Mining and Semantics, WIMS 2011, Sogndal, Norway, May 25 - 27, 2011
+
+- **Best Practice Recipes for Publishing RDF Vocabularies** W3C Working Group Note 28 August 2008.
+
+- **Linked Data: Evolving the Web into a Global Data Space (1st edition)**. Synthesis Lectures on the Semantic Web: Theory and Technology, 1:1, 1-136. Morgan & Claypool.
+
+- Schultheiss SJ (2011) **Ten Simple Rules for Providing a Scientific Web Resource.** PLoS Comput Biol 7(5): e1001126. doi:10.1371/journal.pcbi.1001126
+
+- the UniProt Consortium. (2013). **Update on activities at the Universal Protein Resource (UniProt) in 2013.** Nucleic Acids Research 41(D1): D43-D47. (URL http://nar.oxfordjournals.org/content/41/D1/D43.full)
+
+- Leigh Dodds and Ian Davis. **Linked Data Patterns**. (URL http://patterns.dataincubator.org)
+
+***
