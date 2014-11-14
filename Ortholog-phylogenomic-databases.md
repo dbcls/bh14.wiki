@@ -136,8 +136,7 @@ Semantic Web Integration Tool (SWIT)
 
 ![](http://miuras.inf.um.es/ontologies/swit/mapping.png)
 
-Now the RDF is stored in Virtuoso
-* -> test the SPARQL queries
+The created RDF is directly imported to Virtuoso
 
 ## 3. SPARQL queries for analyzing phylogenetic trees ##
 
