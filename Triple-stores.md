@@ -140,6 +140,9 @@ Joachim
 *  D2R
    * Robert: Sparqlify query generation is much better than D2R's, but is a bit odd in that the SPARQL-to-SQL translation seems partly non-deterministic; the same query structure is translated differently every time.  This can confuse Postgres's query planner and cause unstable performance.
    *  *live demo*
+*  Toyofumi
+   *  documented approach ([[D2R & Medline|D2RQ]]) in BioHackathon wiki
+   *  documented approach ([[Allie & Content-Negotiation for JSON-LD|ContentNegotiation_Allie]]) in BioHackathon wiki
 *  on-the-fly RDFization
    *  *live demo*
 *  Joachim: RDF in NoSQL
@@ -150,4 +153,3 @@ Joachim
    *  [...]
 *  Hongyan: federated SPARQL query benchmarking
    *   Modify the program to facilitate an early branch-and-cut algorithm
-
