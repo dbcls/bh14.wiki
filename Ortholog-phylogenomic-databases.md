@@ -42,15 +42,6 @@ CDAO provides classes for representing EvolutionaryChanges: speciation and gene 
 RO provides a standardized set of properties.
 SIO provides classes for representing genes, proteins, databases.
 
-#### From OrthO to OGO ####
-```
-orth:OrthologGroup owl:equivalentClass ogo:Cluster .
-orth:Gene owl:equivalentClass ogo:Gene .
-orth:Protein owl:equivalentClass ogo:Protein .
-orth:member owl:equivalentProperty ogo:hasHomologous .
-orth:organism owl:equivalentProperty ogo:fromSpecies .
-```
-
 #### From OGO to orthology  ####
 ```
 * ogo:HomologousCluster subClassOf orthology:HomologsCluster
@@ -68,6 +59,15 @@ orth:organism owl:equivalentProperty ogo:fromSpecies .
 * orth:ParalogGroup equivalentClass orthology:ParalogsCluster 
 * orth:taxon subClassOf ro:RO_0002162 ** in taxon
 * orth:Gene equivalentClass orthology:Gene
+```
+
+#### From OrthO to OGO ####
+```
+orth:OrthologGroup owl:equivalentClass ogo:Cluster .
+orth:Gene owl:equivalentClass ogo:Gene .
+orth:Protein owl:equivalentClass ogo:Protein .
+orth:member owl:equivalentProperty ogo:hasHomologous .
+orth:organism owl:equivalentProperty ogo:fromSpecies .
 ```
 
 #### Other relations ####
