@@ -61,7 +61,7 @@ orth:organism owl:equivalentProperty ogo:fromSpecies .
 * orth:Gene equivalentClass orthology:Gene
 ```
 
-#### Others ####
+#### Other relations ####
 ```
 orth:homolog owl:equivalentProperty obo:so_homologous_to . # "homologous_to"
 orth:ortholog owl:equivalentProperty obo:so_orthologous_to . # "orthologous_to"
