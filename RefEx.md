@@ -43,7 +43,6 @@ PREFIX refexo: <http://purl.jp/bio/01/refexo#>
 SELECT ?entry ?sample ?age ?desc ?ev
 FROM <http://refex.dbcls.jp/>
 WHERE {
-
   ?entry refexo:refexSampe ?sample .
   ?sample refexo:sex obo:PATO_0000383 .
   ?sample refexo:age ?age .
