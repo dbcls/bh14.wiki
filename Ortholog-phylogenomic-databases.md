@@ -148,7 +148,7 @@ Q: Which genes are orthologs of X1?
 A: Y1 and Z1. (X2 and Y2 are paralogous to X1.)
 
 ### Inference of pairwise relations from the phylogeny ###
-Idea: find the last common ancestor and recognize the type
+Idea: find the last common ancestor
 
 Test environment: Virtuoso 7.1.0
 
