@@ -11,7 +11,7 @@
 * Sarala Wimalaratne (European Bioinformatics Institute, UK)
  * Identifiers.org: new services to support the Semantic Web community
 * Leyla Jael Garcia Castro (European Bioinformatics Institute, UK)
- * Introduction to BioJS
+ * [Introduction to BioJS](http://www.slideshare.net/LeylaCastro/bio-js2-shortintroduction)
 * Hirokazu Chiba (National Institute for Basic Biology, Japan)
  * [Construction of ortholog database using the Semantic Web technology] (http://mbgd.genome.ad.jp/sparql/docs/presentation10.pdf)
 * Jesualdo Thomas Fernandez Breis (University of Murcia, Spain)
