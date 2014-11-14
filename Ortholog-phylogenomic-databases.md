@@ -1,7 +1,7 @@
 [Back to the Top page] (https://github.com/dbcls/bh14/wiki)
 
 ## Structure ##
-1. Alignment and integration of existing ontologies
+1. Alignment and integration of related ontologies
 
 2. XML and RDF representation of ortholog datasets
 
@@ -13,7 +13,7 @@
 
 6. Further work
 
-## 1. Alignment and integration of existing ontologies ##
+## 1. Alignment and integration of related ontologies ##
 
 ### Existing ontologies ###
 * [OGO](http://miuras.inf.um.es/~ogo/)
