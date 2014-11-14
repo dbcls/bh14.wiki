@@ -35,6 +35,10 @@ Syntax: find all sentences or phrases containing a VP dominating two NPs
 
 Word + term: find all sentences containing "binds" followed by a Sequence Ontology annotation
 
+Example: NCBI Taxonomy within a noun phrase
+
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/organismWithinNP.png)
+
 Lemma + term: find all sentences containing some form of "bind" followed by a Sequence Ontology annotation
 
 Syntax + term: find all VPs dominating any term
