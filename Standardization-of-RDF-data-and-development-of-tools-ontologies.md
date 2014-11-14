@@ -1,5 +1,7 @@
 [working document](https://docs.google.com/document/d/1mYa5zp63ILC2eXWowBD6cXKO-mRXaE1uMY6yxadXYds/edit?usp=sharing)
 
+[final slides](https://docs.google.com/presentation/d/1Ya-ekpy3tnDnAqD6tPKjjqMHaw_IoRG_vpo0J3VGwp4/edit#slide=id.p)
+
 ## Aim 1: Methods for capturing the provenance of assertions
 
 people: Evan, Tore, Michel, Shuichi [interested], Sayaka [interested], Yasunori, Takatomo [interested], Atsuko
