@@ -14,7 +14,7 @@ From [https://github.com/dbcls/bh14/wiki/Standardization-of-RDF-data-and-develop
 
 * PDBx OWL additional classes.
  PDBo:PDBPosition rdfs:subClassOf faldo:Position .
- PDBo:UniProtPositionInPDB rdfs:subClassOf faldo:Position.
+ PDBo:UniProtPositionInPDB rdfs:subClassOf faldo:Position .
 
 == Day 4 ==
 * Sent an e-mail to Jerven asking if the usage of Day 2 was correct. 
