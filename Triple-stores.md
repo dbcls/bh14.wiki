@@ -147,6 +147,7 @@ Joachim
    *  *live demo*
 *  Joachim: RDF in NoSQL
    *  [dev-setup](https://github.com/joejimbo/dev-setup): Elasticsearch, Hive, Virtuoso, 4store, Jena/TDB, etc., installation & config scripts
+   *  add MongoDB, RethinkDB, maybe AllegroGraph (benchmarking restricted by license)
    *  [bh14-notriples](https://github.com/joejimbo/bh14-notriples): Sample data download-convert-load-benchmark scripts (work in progress)
    *  *live demo*
 *  Tazro: Converting Joachim's script into docker file
