@@ -4,7 +4,7 @@ To drive my explorations in running a SPARQL endpoint on top of a relational dat
 
 Here is the more-or-less working technology and configuration stack I eventually arrived at:
 
-* [Tomato genome data (ITAG2.4 release)](http://solgenomics.net/tomato_genome)
+* [Tomato genome data (ITAG2.4 release)](http://solgenomics.net/organism/Solanum_lycopersicum/genome)
 * Loaded into a [Chado schema](http://gmod.org/wiki/Chado) inside [PostgreSQL](http://postgresql.org)
 * Exposed as a SPARQL endpoint using [Sparqlify](http://aksw.org/Projects/Sparqlify.html) with [this mapping configuration](#sparqlify-mapping-configuration)
 * Viewed in [JBrowse](http://jbrowse.org) using [this JBrowse configuration](#jbrowse-tracksconf)
