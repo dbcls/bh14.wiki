@@ -14,8 +14,9 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
       * bio-old-biofetch-emulator http://rubygems.org/gems/bio-old-biofetch-emulator
         * Emulates the behavior of Bio::Fetch with former BioRuby BioFetch server (http://bioruby.org/cgi-bin/biofetch.rb) that have been stopping for years.
         * When the URL is given to set up Bio::Fetch client, the emulator intercepts all queries. Each query is changed to fetch entries from TogoWS, KEGG REST API, NCBI E-Utilities, or GenomeNet (DBGET) depending on database name in the query.
+        * Useful for migrating old codes
   * BioRuby objects from/to RDF conversion
-    * (planned, not yet) Bio::Sequence to RDF output based on https://github.com/dbcls/rdfsummit/tree/master/insdc2ttl
+    * (planned, in progress) Bio::Sequence to RDF output based on https://github.com/dbcls/rdfsummit/tree/master/insdc2ttl
 
 # Biopython
 
