@@ -151,5 +151,6 @@ Joachim
    *  *live demo*
 *  Tazro: Converting Joachim's script into docker file
    *  [bh14-docker-recipes](https://github.com/inutano/bh14-docker-recipes)
+   *  *live demo?*
 *  Hongyan: federated SPARQL query benchmarking
    *   Modify the program to facilitate an early branch-and-cut algorithm
