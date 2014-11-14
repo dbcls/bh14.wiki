@@ -21,7 +21,7 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
  curl -IH 'Accept: application/ld+json' 'http://allie.dbcls.jp/pair/SPF;specific+pathogen-free' 
 ```
 
-* Response:
+* Response
 
 ```
  HTTP/1.1 303 See Other
@@ -30,3 +30,5 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
  Content-Type: application/ld+json
  Location: http://allie.dbcls.jp/pair/SPF%3bspecific+pathogen-free.jsonld
 ```
+
+* The Location header gives the URL of the document that you requested
