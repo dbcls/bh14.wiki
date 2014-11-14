@@ -101,7 +101,9 @@ Here is an example done using [d3sparql](https://github.com/ktym/d3sparql) to pl
 
 Reads through tabix VCF file and filters results based on query to generate RDF triples on the fly.  Current implementation is still too slow. 
 
-## Approach 3. Created second implementation using [Jena property functions]( https://jena.apache.org/documentation/query/writing_propfuncs.html) to query VCF file. Fast query but requires “special predicate”. Potential need for a hybrid approach 
+## Approach 3. Created second implementation using Jena property functions
+
+Use [Jena property functions](https://jena.apache.org/documentation/query/writing_propfuncs.html) to query VCF file. Fast query but requires “special predicate”. Potential need for a hybrid approach 
 
 The code for this two approaches is available here [https://github.com/simonjupp/sparql-vcf](SPARQL-vcf)
 
