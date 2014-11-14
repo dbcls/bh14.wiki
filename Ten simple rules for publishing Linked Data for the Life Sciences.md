@@ -47,7 +47,7 @@ Linked Data has become one of the many standard ways of sharing biological data 
 - Option 3: Provide ideas and incentives to institutes and/or industry to start hosting RDF stores and
 SPARQL endpoints for public biomedical data as a free software managed service. This actually is plumbing and should not be managed by academic research groups.
 
-* **Rule 10: allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats. Note: This rule is hardly the responsibility of data providers. SPARQL (a.o.) provide XML which can be transformed into 'anything'.
+* **allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats. Note: This rule is hardly the responsibility of data providers. SPARQL (a.o.) provide XML which can be transformed into 'anything'.
 
 
 * ** Publish your data as RDF in a public container, preferably with a SPARQL end point **
