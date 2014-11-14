@@ -1,4 +1,4 @@
-# Corals
+# Linked Coral Data (LinCD)
 
 Back to [[ Other organisms (not Homo sapiens) metadata ]]
 
