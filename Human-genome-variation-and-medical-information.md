@@ -192,30 +192,30 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
        * https://drive.google.com/file/d/0B8kt8D1vgvi1cGlWQVRiOEJnYmM/view?usp=sharing
 
 # Brief Summary
-* Simon, Will, James (Ensembl)
+* Simon, Will, James (EBI)
  * Development of Ensembl genome/variation RDF schema
  * RDFization of Ensembl genome/variation
  * Setup of SPARQL endpoint running on Amazon EC2 server
-* Karin
+* Karin (Univ Melbourne)
  * Development of UCSC genome browser track of NLP-derived variant annotations
 * Soichi (ToMMo), Shigemoto-san, Takano-san
  * Knowledge database in Tohoku Medical Megabank Organization (ToMMo)
  * RDFization of Thomson Reuters GVDB
  * SPARQL search and graph visualization
  * Planning to revision of Thomson Reuters GVDB RDF
-* Muzuno-san, Soichi
+* Muzuno-san (Tohoku Univ School Med), Soichi (ToMMo)
  * Development of preeclampsia knowledge RDF schema 
  * Planning to RDFization of preeclampsia knowledge
  * To be imported to knowledge database in Tohoku Medical Megabank Organization (ToMMo)
-* Ito-san
+* Ito-san (NIBIO)
  * Revision of ICD-10 RDFs provided by BioPortal with mapping to WHO ICD-10 XML
-* Yamashita-san, Kawano-san, Komiyama-san
+* Yamashita-san (ToMMo), Kawano-san (DBCLS), Komiyama-san (Univ Tokyo)
  * Development of DBTSS RDF schema
-* Kawamoto-san
+* Kawamoto-san (DBCLS / Kinki Univ)
  * Generating disease data for genetic counselor by using cross-search on life science database.
 * Related works in other groups
  * Raoul - SPARQL on (human genome) VCF data
- * Joachim - Elastic search on   
+ * Joachim - Elastic search  
 
 # Members
 * Soichi Ogishima
