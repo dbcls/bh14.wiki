@@ -11,6 +11,7 @@
 
 ## 1. Review and alignment of existing ontologies ##
 
+### Existing ontologies ###
 * [OGO](http://miuras.inf.um.es/~ogo/)
  * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
 * [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
