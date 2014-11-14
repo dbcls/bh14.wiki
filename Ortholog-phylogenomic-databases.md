@@ -168,8 +168,8 @@ WHERE{
 ?cluster4 orthology:hasHomologous* ?gene2.
 ?gene1 rdf:type orthology:OrthologyGene.
 ?gene2 rdf:type orthology:OrthologyGene.
-?gene1 orthology:identifier ?idgene1.
-?gene2 orthology:identifier ?idgene2.
+?gene1 orthology:identifier* ?idgene1.
+?gene2 orthology:identifier* ?idgene2.
 ?gene1 obo:RO_0002162 ?specie1.
 ?gene2 obo:RO_0002162 ?specie2.
 FILTER(?cluster3 != ?cluster4 && ?specie1 != ?specie2).
@@ -195,8 +195,8 @@ WHERE{
 ?cluster4 orthology:hasHomologous* ?gene2.
 ?gene1 rdf:type orthology:OrthologyGene.
 ?gene2 rdf:type orthology:OrthologyGene.
-?gene1 orthology:identifier ?idgene1.
-?gene2 orthology:identifier ?idgene2.
+?gene1 orthology:identifier* ?idgene1.
+?gene2 orthology:identifier* ?idgene2.
 ?gene1 obo:RO_0002162 ?specie1.
 ?gene2 obo:RO_0002162 ?specie2.
 
@@ -215,8 +215,8 @@ WHERE{
 ?cluster4 orthology:hasHomologous* ?gene2.
 ?gene1 rdf:type orthology:OrthologyGene.
 ?gene2 rdf:type orthology:OrthologyGene.
-?gene1 orthology:identifier ?idgene1.
-?gene2 orthology:identifier ?idgene2.
+?gene1 orthology:identifier* ?idgene1.
+?gene2 orthology:identifier* ?idgene2.
 ?gene1 obo:RO_0002162 ?specie1.
 ?gene2 obo:RO_0002162 ?specie2.
 FILTER( ?cluster3 != ?cluster4 ).
