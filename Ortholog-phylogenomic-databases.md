@@ -3,7 +3,16 @@
 ## Links ##
 * [Quest for Orthologs] (http://questfororthologs.org)
 
-## 1.Review and alignment of existing ontologies ##
+## Summary ##
+1. Review and alignment of existing ontologies
+
+2. RDF representation of ortholog datasets
+
+3. SPARQL and phylogenetic tree
+
+4. Search Interface
+
+## 1. Review and alignment of existing ontologies ##
 
 * [OGO](http://miuras.inf.um.es/~ogo/)
  * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
