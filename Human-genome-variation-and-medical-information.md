@@ -144,7 +144,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
    <br>To structure knowledge about preeclampsia ,classifying relationships of factors associated with pre-eclampsia.
    <br>[Current RDF schema](https://docs.google.com/drawings/d/1OYeWxW6rMQE9tXRRDOw1x0PAMWfxsq8btM0q3rL6Jp8/edit?usp=sharing) and [attributes for predicates](https://docs.google.com/drawings/d/1QxfZX3FFpIuntnf7uSFgBXCKwLFrU2jnEuWs5hFtJ3U/edit?usp=sharing) for representing concepts about pre-eclampsia.
   * Relation with clinical models/archetypes used in Electronic Healthcare Records. Checking related existing models in [openEHR](http://www.openehr.org/ckm/) and [CIMI](http://www.clinicalelement.com/cimi-browser/).
-  * For checking the infomation of hereditary disease via genetic diagnosis.(Onami) -> constructing desease search  
+  * For checking the infomation of hereditary disease via genetic diagnosis.(Onami) -> constructing disease search  
 
 # Transcription start site representation (Riu & Shin & Yusuke)
  * Construction of RDF scheme for TSS information
