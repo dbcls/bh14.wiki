@@ -33,3 +33,24 @@ refex:RFX00000089       refexo:refexSampe       refexs:RES00000090 .
 refex:RFX00000089       refexo:expValue "2.9646523689781"^^refexo:TPM .
 ```
 
+Query example: Select RefEx entries with expressed higher than 5.0 TMP in samples which are derived from "Smooth Muscle Cell" of female with 55 years and upward.
+
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX refexo: <http://purl.jp/bio/01/refexo#>
+ 
+SELECT ?entry ?sample ?age ?desc ?ev
+FROM <http://refex.dbcls.jp/>
+WHERE {
+
+  ?entry refexo:refexSampe ?sample .
+  ?sample refexo:sex obo:PATO_0000383 .
+  ?sample refexo:age ?age .
+  ?sample refexo:refexRefinedDescription ?desc .
+  ?entry refexo:expValue ?ev .
+  FILTER(REGEX(?desc, "Smooth Muscle Cells"))
+  FILTER(xsd:integer(?age) > 55)
+  FILTER(xsd:float(?ev) > 7.0)
+}
+```
