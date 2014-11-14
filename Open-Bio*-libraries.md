@@ -12,8 +12,9 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
       * bio-location-rdfize http://rubygems.org/gems/bio-location-rdfize
         * Bio::Location to RDF, based on Pull Request #96 
       * bio-old-biofetch-emulator http://rubygems.org/gems/bio-old-biofetch-emulator
-        * Emulates the behavior of Bio::Fetch with former BioRuby BioFetch server (http://bioruby.org/cgi-bin/biofetch.rb) that have stopped for years. There is no hope to restart the service.
-        * When the URL is given to set up Bio::Fetch client, the emulator intercepts all queries. Each query is changed to fetch entries from TogoWS, KEGG REST API, NCBI E-Utilities, or GenomeNet (DBGET) depending on database name in the query.
+        * Emulates the behavior of Bio::Fetch with former BioRuby BioFetch server.
+        * The BioRuby BioFetch server (http://bioruby.org/cgi-bin/biofetch.rb) have stopped for years and we have no hope to restart the server service.
+        * With the bio-old-biofetch-emulator, when the URL is given to set up Bio::Fetch client object, the emulator intercepts all queries, and they are changed to fetch entries from TogoWS, KEGG REST API, NCBI E-Utilities, or GenomeNet (DBGET) depending on the database names in the queries.
         * Useful for migrating old codes
   * BioRuby objects from/to RDF conversion
     * (planned, in progress) Bio::Sequence to RDF output based on https://github.com/dbcls/rdfsummit/tree/master/insdc2ttl
