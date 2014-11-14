@@ -44,6 +44,26 @@ orth:ortholog owl:equivalentProperty sio:SIO_000558 . # "is orthologous to"
 orth:paralog owl:equivalentProperty sio:SIO_000630 . # "is paralogous to"
 orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 ```
+
+#### From OGO to orthology  ####
+```
+* ogo:HomologousCluster subClassOf orthology:HomologsCluster
+* ogo:Cluster subClassOf orthology:OrthologsCluster 
+* ogo:ParalogousCluster subClassOf orthology:ParalogsCluster 
+* ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
+* ogo:hasHomologous replaced by orthology:hasHomologous
+* ogo:Gene replaced by orthology:Gene
+```
+
+#### From OrthO to orthology  ####
+```
+* orth:HomologGroup equivalentClass orthology:HomologsCluster
+* orth:OrthologGroup equivalentClass orthology:OrthologsCluster 
+* orth:ParalogGroup equivalentClass orthology:ParalogsCluster 
+* orth:taxon subClassOf ro:RO_0002162 ** in taxon
+* orth:Gene equivalentClass orthology:Gene
+```
+
 * Related entities
 ```
 obo:CDAO_0000077 # owl:Class "geneDuplication"
@@ -91,25 +111,6 @@ orthology:OrthologsCluster subClassOf (orthology:HomologsCluster and has only cd
 sio:SIO_10135 subClassOf ro:RO_0002162 only taxonomy:NCBI_1 ** in taxon
 ```
 
-#### From OGO to orthology  ####
-```
-* ogo:HomologousCluster subClassOf orthology:HomologsCluster
-* ogo:Cluster subClassOf orthology:OrthologsCluster 
-* ogo:ParalogousCluster subClassOf orthology:ParalogsCluster 
-* ogo:fromSpecies subPropertyOf ro:RO_0002162 ** in taxon
-* ogo:hasHomologous replaced by orthology:hasHomologous
-* ogo:Gene replaced by orthology:Gene
-```
-
-#### From OrthO to orthology  ####
-```
-* orth:HomologGroup equivalentClass orthology:HomologsCluster
-* orth:OrthologGroup equivalentClass orthology:OrthologsCluster 
-* orth:ParalogGroup equivalentClass orthology:ParalogsCluster 
-* orth:taxon subClassOf ro:RO_0002162 ** in taxon
-* orth:Gene equivalentClass orthology:Gene
-```
-
 ## 2. RDF representation of ortholog datasets ##
 
 * [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
@@ -123,7 +124,7 @@ OrthoXML
 Semantic Web Integration Tool (SWIT)
 * http://sele.inf.um.es/swit/
 * XML file + mapping file -> RDF
-* [Mapping file](http://miuras.inf.um.es/ontologies/swit/mappingsOrthoXMLOrthologyOntology.xml) (orthoXML2orthologyontology)
+* mapping file
 ```
 <map>
         <type>Arch2Class</type>
