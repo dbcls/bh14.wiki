@@ -18,7 +18,7 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
 * Sending a HTTP header **Accept: application/ld+json** along with the request ([[URL specification of Allie|http://allie.dbcls.jp/help_en.html#sec_4]])
 
 ```
- curl -IH 'Accept: application/ld+json' 'http://allie.dbcls.jp/pair/SPF;specific+pathogen-free' 
+ curl -IH 'Accept: application/ld+json' 'http://allie.dbcls.jp/pair/SPF;suprofen' 
 ```
 
 * Response
@@ -28,13 +28,13 @@ We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
  Date: Fri, 14 Nov 2014 03:16:06 GMT
  Server: Apache/2.2.23 (Unix) Phusion_Passenger/2.2.7
  Content-Type: application/ld+json
- Location: http://allie.dbcls.jp/pair/SPF%3bspecific+pathogen-free.jsonld
+ Location: http://allie.dbcls.jp/pair/SPF%3bsuprofen.jsonld
 ```
 
 * The Location header gives the URL of the document that you requested
 
 ```
- http://allie.dbcls.jp/pair/SPF%3bspecific+pathogen-free.jsonld
+ curl 'http://allie.dbcls.jp/pair/SPF%3bsuprofen.jsonld'
 ```
 
 
