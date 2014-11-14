@@ -2,6 +2,11 @@
 
 Back to [[ Other organisms (not Homo sapiens) metadata ]]
 
+## Participants
+
+* Non-human organism group
+* Takeshi Kawashima, Michel, Robert
+
 ## Aim
 Generate a linked semantic resource with information about corals, including
 * coral traits and biodiversity
@@ -10,12 +15,24 @@ Generate a linked semantic resource with information about corals, including
 * (coral disease)
 
 ## State of the project
-* generate basic ontology/datamodel -> done
-* import taxonomic data
+* generate basic ontology/datamodel -> (partially) done
+* import taxonomic data -> todo
 * import reef data and reef composition -> started
-* import genomic data -> started
-* import environmental data -> started
-* import disease and coral bleaching information -> started
+* import genomic data -> todo
+* import environmental data -> partially done
+* import disease and coral bleaching information -> partially done
+* add metadata and structure to ontology -> started
+
+## Todo
+* ontology: add definitions, axioms, better structure, integration with other ontologies (GO, EnvO)
+* ontology: coral anatomy ontology
+* ontology: coral trait ontology
+* ontology: organism interactions (symbiosis, ...)
+* data: cleanup, fix typos
+* data: linked geodata
+* data: linked taxon data
+* data: add molecular information (per taxon)
+* data model: GBIF
 
 ## Overview of resources
 ### General
