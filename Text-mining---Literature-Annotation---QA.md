@@ -19,11 +19,11 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 
 ## Task 2
 
-To visualize text annotation in JBrowser (Robert B.)
+To visualize text annotation in JBrowser (Robert B.) **DONE**
 
 ## Task 3
 
 To test adaptability of LODQA (an automatic SPARQL generation system from natural language queries) to SPARQL endpoints.
 
-* Bio2RDF (Michel)
-* BioGateWay (Erick)
+* Bio2RDF (Michel) **HALF-DONE**
+* BioGateWay (Erick) **HALF-DONE**
