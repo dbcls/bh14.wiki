@@ -49,26 +49,25 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 
 * **11 allow your data to be converted in other formats** Not everybody and every application can/wants to handle RDF. Set up converters (through SPARQL?) to make your data available in other formats. Note: This rule is hardly the responsibility of data providers. SPARQL (a.o.) provide XML which can be transformed into 'anything'.
 
-
-* **12 Publish your data as RDF in a public container, preferably with a SPARQL end point **
+* **12 Publish your data as RDF in a public container, preferably with a SPARQL end point**
 
 * **13 Always use existing URI identifiers for (non-internal) linked data**
 
 * **14 Re-use existing onthologies and provide an RDF schema for download**
 
-* **15 Use translators such as SADI and parsers to convert live and existing data to RDF **
+* **15 Use translators such as SADI and parsers to convert live and existing data to RDF**
 
-* **16 Put parsers and unit test into public repositorise and abide by the [small tools manifesto] **(https://github.com/pjotrp/bioinformatics) **
+* **16 Put parsers and unit test into public repositorise and abide by the [small tools manifesto]**(https://github.com/pjotrp/bioinformatics) 
 
-* **17 When you have SPARQL make it available through VoID service descriptions (SD) **
+* **17 When you have SPARQL make it available through VoID service descriptions (SD)**
 
-* **18 Provide examples of use on a public website **
+* **18 Provide examples of use on a public website**
 
-* **19 Provide persistent and derefenceable URIs **
+* **19 Provide persistent and derefenceable URIs**
 
-* **20 Have a strategy for long-term sustainability **
+* **20 Have a strategy for long-term sustainability**
 
-* **21 Provide a way to cite your resource through a digital object identifier (DOI) **
+* **21 Provide a way to cite your resource through a digital object identifier (DOI)**
 
 
 ***
