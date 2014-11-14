@@ -75,14 +75,14 @@ http://ruben.verborgh.org/blog/2014/08/22/writing-a-sparql-parser-in-javascript/
 
 https://github.com/RubenVerborgh/SPARQL.js
 
-```
-git clone git@github.com:RubenVerborgh/SPARQL.js.git
+```sh
+% git clone git@github.com:RubenVerborgh/SPARQL.js.git
 ```
 
 or
 
-```
-ktym@9064:~/Documents/2014/20141109 BH14/Visualization/TogoStanza% npm install sparqljs
+% npm install sparqljs
+```sh
 npm http GET https://registry.npmjs.org/sparqljs
 npm http 200 https://registry.npmjs.org/sparqljs
 npm http GET https://registry.npmjs.org/sparqljs/-/sparqljs-1.0.4.tgz
@@ -99,7 +99,7 @@ limit 10
 ```
 
 % node_modules/sparqljs/bin/sparql-to-json query.rq 
-```
+```json
 {
   "type": "query",
   "prefixes": {},
