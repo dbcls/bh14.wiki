@@ -3,7 +3,7 @@
 ## Links ##
 * [Quest for Orthologs] (http://questfororthologs.org)
 
-## Review and alignment of existing ontologies ##
+## 1. Review and alignment of existing ontologies ##
 
 * [OGO](http://miuras.inf.um.es/~ogo/)
  * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
@@ -103,7 +103,7 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 ### Automatic alignment of ontologies ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
-## RDF representation of ortholog datasets ##
+## 2. RDF representation of ortholog datasets ##
 
 * [List of ortholog databases] (https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
 
@@ -130,7 +130,7 @@ Semantic Web Integration Tool (SWIT)
 Now the RDF is stored in Virtuoso
 * -> test the SPARQL queries
 
-## SPARQL and phylogenetic tree ##
+## 3. SPARQL and phylogenetic tree ##
 
 ![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny5.png)
 
@@ -346,6 +346,6 @@ FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
 }
 ```
 
-## Search Interface ##
+## 4. Search Interface ##
 * http://mbgd.nibb.ac.jp/sparql/
 * http://mbgd.nibb.ac.jp/sparql/editable/
