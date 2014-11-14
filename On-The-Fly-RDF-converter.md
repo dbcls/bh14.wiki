@@ -90,7 +90,7 @@ jruby endpoint.rb example.vcf.gz query_parameters.sparql config.yml
 
 ![](http://i.imgur.com/ZINMuXi.png)
 
-We have created also a Docker image to deploy the full working app easily. If you clone the GitHub repository all the docker files are inside the "docker" folder. 
+We have created also a Docker image to develop, test and deploy the web app easily. If you clone the GitHub repository all the docker files are inside the "docker" folder. 
 
 If you want only the Docker stuff, just fetch the content of the link below, which contains the Dockerfile and all the other required files to run an example.
 
