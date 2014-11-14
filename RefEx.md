@@ -7,7 +7,7 @@ RefEx [[http://refex.dbcls.jp/]]
 * RefEx Fantom5 Expression RDF (Human): 51,431,421 triples
 
 
-Sample example
+RefExSample example
 ```
 refexs:RES00000006
     refexo:age "57"^^obo:UO_0000036 ;
@@ -22,7 +22,7 @@ refexs:RES00000006
 ```
 
 
-
+RefExEntry example
 ```
 refex:RFX00000089       a       refexo:RefExEntry .
 refex:RFX00000089       dc:identifier   "RFX00000089" .
