@@ -106,7 +106,7 @@ Here is an example done using [d3sparql](https://github.com/ktym/d3sparql) to pl
 
 ![](http://i.imgur.com/oW97mXy.png)
 
-_Note: VCF must be compressed by > bgzip and a proper > tabix index must be present in the same directory_
+_Note: VCF must be compressed by bgzip and a proper tabix index must be present in the same directory_
 
 ## Approach 2. Modified SPARLQ-BED to create SPARQL-VCF. 
 
