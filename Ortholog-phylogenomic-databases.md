@@ -28,21 +28,14 @@
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
 ### Mappings ###
+
+#### From OrthO to OGO ####
 ```
 orth:OrthologGroup owl:equivalentClass ogo:Cluster .
 orth:Gene owl:equivalentClass ogo:Gene .
 orth:Protein owl:equivalentClass ogo:Protein .
-
 orth:member owl:equivalentProperty ogo:hasHomologous .
 orth:organism owl:equivalentProperty ogo:fromSpecies .
-
-orth:homolog owl:equivalentProperty obo:so_homologous_to . # "homologous_to"
-orth:ortholog owl:equivalentProperty obo:so_orthologous_to . # "orthologous_to"
-orth:paralog owl:equivalentProperty obo:so_paralogous_to . # "paralogous_to"
-orth:homolog owl:equivalentProperty sio:SIO_010302 . # "is homologous to"
-orth:ortholog owl:equivalentProperty sio:SIO_000558 . # "is orthologous to"
-orth:paralog owl:equivalentProperty sio:SIO_000630 . # "is paralogous to"
-orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 ```
 
 #### From OGO to orthology  ####
@@ -64,8 +57,16 @@ orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
 * orth:Gene equivalentClass orthology:Gene
 ```
 
-* Related entities
+* Other relations
 ```
+orth:homolog owl:equivalentProperty obo:so_homologous_to . # "homologous_to"
+orth:ortholog owl:equivalentProperty obo:so_orthologous_to . # "orthologous_to"
+orth:paralog owl:equivalentProperty obo:so_paralogous_to . # "paralogous_to"
+orth:homolog owl:equivalentProperty sio:SIO_010302 . # "is homologous to"
+orth:ortholog owl:equivalentProperty sio:SIO_000558 . # "is orthologous to"
+orth:paralog owl:equivalentProperty sio:SIO_000630 . # "is paralogous to"
+orth:homolog owl:equivalentProperty obo:CDAO_0000181 . # "homologous_to"
+
 obo:CDAO_0000077 # owl:Class "geneDuplication"
 obo:CDAO_0000121 # owl:Class "speciation"
 obo:CDAO_0000181 # owl:ObjectProperty "homologous to", defined in terms of difference in characters, not evolutionary
