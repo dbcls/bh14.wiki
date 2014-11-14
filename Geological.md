@@ -47,3 +47,5 @@ In Japanese
 In Chinese
 * Huang Y/, et al (2009) [paperID=639](http://www.scirp.org/journal/PaperDownload.aspx?paperID=639)
 * Niu et al. 2014 "An Ontology Driven Relational Geochemical Database for the Earth’s Critical Zone: CZchemDB" 
+
+![fig1](https://a2179e62-a-62cb3a1a-s-sites.googlegroups.com/site/kawashima38/home/writingtable/temphoto/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-11-14%2014.15.41.png?attachauth=ANoY7cqUDfOImGdC-6rHtFlErxCa_-oX0_klQfFGfgNnkAzn7hs0v_jL7iqklx7TIHHIS2q8uApQD7K6l1MeA4lPRwX41n8XiHTL-6EyUBHeAkO95p58HB1bnKIlXnnhAR44ivwuuTNy5__JOFNtYnAnqlBGlpzTI9jn06ksVCkV8Q4nXQsOi_O-tgj01qETTPEd-P3BWo5WHx7tbFjHayD05Bm09nB3ZVIrioQycb8onxo7Drj8vxHGolSgBsxJgL55K2HbyuAvh-PGvmq2KUExByw-lAheBSdO12nbE87GdDUcRcU5thxTI4_fIMwttJDCTUZhnG0GDvMF18xVFmV-fSPHtL0Ihw3ytraE-79i4sG4UmcFxmw80UIll0IlgrRAtDJwTycQ&attredirects=0)
