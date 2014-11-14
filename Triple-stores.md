@@ -146,6 +146,8 @@ Joachim
    *  documented approach ([[Content-Negotiation for JSON-LD & Allie|ContentNegotiation_Allie]]) in BioHackathon wiki
 *  on-the-fly RDFization
    *  *live demo*
+*  Hongyan: federated SPARQL query benchmarking
+   *   Modify the program to facilitate an early branch-and-cut algorithm
 *  Joachim: RDF in NoSQL
    *  [dev-setup](https://github.com/joejimbo/dev-setup): Elasticsearch, Hive, Virtuoso, 4store, Jena/TDB, etc., installation & config scripts
    *  add MongoDB, RethinkDB, maybe AllegroGraph (benchmarking restricted by license)
@@ -155,5 +157,3 @@ Joachim
    *  [bh14-docker-recipes](https://github.com/inutano/bh14-docker-recipes)
    *  For instance, `sudo yum update && sudo yum install -y docker && sudo service docker start && sudo docker run -it -p 8890:8890 inutano/virtuoso` to run docker container to launch virtuoso on a plain AWS instance.
    *  *live demo?*
-*  Hongyan: federated SPARQL query benchmarking
-   *   Modify the program to facilitate an early branch-and-cut algorithm
