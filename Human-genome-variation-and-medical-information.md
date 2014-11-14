@@ -185,6 +185,13 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 　* We decided the scheme for TSS information
   https://docs.google.com/drawings/d/1chkDEfMZSufK_cebLHkrnH0X9s1gXfi2y5u4w4ZTHVo/edit?usp=sharing
 
+  * our results
+    * sample data
+       * https://drive.google.com/file/d/0B8kt8D1vgvi1MU5ycElJU2JIR1k/view?usp=sharing
+    * RDF schema diagram
+       * https://drive.google.com/file/d/0B8kt8D1vgvi1cGlWQVRiOEJnYmM/view?usp=sharing
+  
+
 # Members
 * Soichi Ogishima
 * Karin Verspoor
