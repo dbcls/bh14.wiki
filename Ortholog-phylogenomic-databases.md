@@ -1,7 +1,7 @@
 [Back to the Top page] (https://github.com/dbcls/bh14/wiki)
 
 ## Summary ##
-1. Review and alignment of existing ontologies
+1. Review, alignment and integration of existing ontologies
 
 2. RDF representation of ortholog datasets
 
