@@ -141,7 +141,7 @@ Joachim
 *  D2R
    * Robert: Sparqlify query generation is much better than D2R's, but is a bit odd in that the SPARQL-to-SQL translation seems partly non-deterministic; the same query structure is translated differently every time.  This can confuse Postgres's query planner and cause unstable performance.
    *  *live demo*
-*  Toyofumi
+*  Toyofumi: D2R and Content-Negotiation for JSON-LD
    *  documented approach ([[D2R & Medline|D2RQ]]) in BioHackathon wiki
    *  documented approach ([[Content-Negotiation for JSON-LD & Allie|ContentNegotiation_Allie]]) in BioHackathon wiki
 *  on-the-fly RDFization
