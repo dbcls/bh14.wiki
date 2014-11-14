@@ -32,14 +32,19 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
       * InChI Key
       * SMILES
       * Molecular Formula
-|Origin|Service|Destination|
-|------|-------|-----------|
-|KEGG Compound | KEGG REST API | KEGG BRITE |
-|KEGG Compound | KEGG REST API | KEGG Pathway |
-|KEGG Compound | KEGG REST API | KEGG Drug |
-|KEGG Compound | KEGG REST API | KEGG Disease |
-|KEGG Compound | LinkDB SPARQL EP | ChEBI |
-
+| Origin        | Service         | Destination       |
+|---------------|-----------------|-------------------|
+| KEGG Compound | KEGG REST API   | KEGG BRITE        |
+| KEGG Compound | KEGG REST API   | KEGG Pathway      |
+| KEGG Compound | KEGG REST API   | KEGG Drug         |
+| KEGG Compound | KEGG REST API   | KEGG Disease      |
+| KEGG Compound | LinkDB EP       | ChEMBL            |
+| KEGG Compound | LinkDB EP       | ChEBI             |
+| ChEMBL        | EBI ChEMBL EP   | InChI Key         |
+| ChEMBL        | EBI ChEMBL EP   | SMILES            |
+| ChEMBL        | EBI ChEMBL EP   | Molecular Formula |
+| ChEBI         | EBI Reactome EP | Reactome Pathway  |
+| ChEBI         | MetaCyc API     | MetaCyc Compound  |
 
   * Things to do
     * Use CV terms for optional mzTab field if possible
