@@ -9,7 +9,7 @@
 * Simon Jupp (European Bioinformatics Institute, UK)
  * [Embracing Semantic Web Technologies at the European Bioinformatics Institute](https://www.dropbox.com/s/aj7jhfxqdq4nq7h/biohackathon_2014.pptx?dl=0)
 * Sarala Wimalaratne (European Bioinformatics Institute, UK)
- * Identifiers.org: new services to support the Semantic Web community
+ * [Identifiers.org: new services to support the Semantic Web community (http://figshare.com/s/410171426bc711e4bd4306ec4b8d1f61)
 * Leyla Jael Garcia Castro (European Bioinformatics Institute, UK)
  * [Introduction to BioJS](http://www.slideshare.net/LeylaCastro/bio-js2-shortintroduction)
 * Hirokazu Chiba (National Institute for Basic Biology, Japan)
