@@ -16,7 +16,7 @@ Approach 1. JRuby
 
 Main query
 ~~~sparql
-prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
+PREFIX ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
 prefix faldo: <http://biohackathon.org/resource/faldo#>
 prefix taxon: <http://identifiers.org/taxonomy/>
 prefix skos: <http://www.w3.org/2004/02/skos/core#>
@@ -45,7 +45,7 @@ FILTER(?end <= 2755180) .
 ~~~
 
 We need to extract those values, why not query the content of the where clause and extract them ?
-~~~
+~~~sparql
 prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
 prefix faldo: <http://biohackathon.org/resource/faldo#>
 prefix taxon: <http://identifiers.org/taxonomy/>
