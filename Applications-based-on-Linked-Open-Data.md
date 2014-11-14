@@ -129,11 +129,21 @@ As a library,
 var fs = require('fs');
 var sp = new require('sparqljs').Parser()
 fs.readFile('./query.rq', 'utf8', function(err, text) {
-    //console.log(text)
     var query = sp.parse(text)
-    console.log(query.prefixes)
     console.log(require("util").inspect(query, {depth:null}))
 });
+```
+
+% node parse.js
+```json
+{ type: 'query',
+  prefixes: {},
+  queryType: 'SELECT',
+  variables: [ '*' ],
+  where: 
+   [ { type: 'bgp',
+       triples: [ { subject: '?s', predicate: '?p', object: '?o' } ] } ],
+  limit: 10 }
 ```
 
 ### SPARQL Builder + D3SPARQL
