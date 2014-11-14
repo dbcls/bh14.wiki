@@ -83,10 +83,17 @@ We have created also a Docker image to deploy the full working app easily. Just 
 
 * [VCF-otf Docker](https://github.com/fstrozzi/dockerfiles/tree/master/VCFotf)
 
+### Query interface 1: Web App
+
+If you point your browser to http://your.app.address:8080/query you will connect to the web based interface with a nice form to accept incoming queries. The query results will be represented as a table with triples. 
+
 ![](https://dl.dropboxusercontent.com/u/16636340/Screen%20Shot%202014-11-14%20at%202.35.47%20PM.png)
 
+### Query interface 2: SPARQL Endpoint
 
-The OTF converter is a proper endpoint responding to specific SPARQL queries, so it can be queried also from other applications. Here is an example using [d3sparql](https://github.com/ktym/d3sparql) to plot quality values for each variation in the returned query.
+The OTF converter is also a proper endpoint responding to specific SPARQL queries. The endpoint is reachable at http://your.app.address:8080/sparql . 
+
+Here is an example done using [d3sparql](https://github.com/ktym/d3sparql) to plot quality values for each variation in the returned query.
 
 ![](http://i.imgur.com/oW97mXy.png)
 
