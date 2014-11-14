@@ -196,31 +196,23 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
  * Development of Ensembl genome/variation RDF schema
  * RDFization of Ensembl genome/variation
  * Setup of SPARQL endpoint running on Amazon EC2 server
-
 * Karin
  * Development of UCSC genome browser track of NLP-derived variant annotations
-
 * Soichi (ToMMo), Shigemoto-san, Takano-san
  * Knowledge database in Tohoku Medical Megabank Organization (ToMMo)
  * RDFization of Thomson Reuters GVDB
  * SPARQL search and graph visualization
  * Planning to revision of Thomson Reuters GVDB RDF
-
 * Muzuno-san, Soichi
  * Development of preeclampsia knowledge RDF schema 
  * Planning to RDFization of preeclampsia knowledge
  * To be imported to knowledge database in Tohoku Medical Megabank Organization (ToMMo)
-
-
 * Ito-san
  * Revision of ICD-10 RDFs provided by BioPortal with mapping to WHO ICD-10 XML
-
 * Yamashita-san, Kawano-san, Komiyama-san
  * Development of DBTSS RDF schema
-
 * Kawamoto-san
  * Generating disease data for genetic counselor by using cross-search on life science database.
-
 * Related works in other groups
  * Raoul - SPARQL on (human genome) VCF data
  * Joachim - Elastic search on   
