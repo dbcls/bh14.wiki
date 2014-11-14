@@ -90,17 +90,9 @@ ro:RO_HOM0000020 # owl:ObjectProperty "in 1 to 1 orthology relation with" pairwi
 ro:RO_HOM0000036 # owl:ObjectProperty "in many to many homology relation with" pairwise relation, historical homology that involves two members of a larger set of homologs.
 ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" pairwise relation, Orthology that involves two genes that experienced duplications more recent than the species split that created them..
 ```
-### Workplan ###
-1. Build the orthology ontology on top of existing ontologies.
-2. Define global queries for getting orthologs and paralogs using the orthology ontology
-3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
 
-CDAO provides classes for representing Trees, which have Nodes and Edges.
-CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
-RO provides a standardized set of properties.
-SIO provides classes for representing genes, proteins, databases.
-
-Core entities of the orthology ontology [(OWL file)](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
+#### Core entities of the orthology ontology ####
+* [(OWL file)](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
 
 ```
 orthology:HierarchicalClusteringTree subClassOf cdao:RootedTree
@@ -115,6 +107,16 @@ orthology:ParalogsCluster subClassOf (orthology:HomologsCluster and has only cda
 orthology:OrthologsCluster subClassOf (orthology:HomologsCluster and has only cdao:speciation)
 sio:SIO_10135 subClassOf ro:RO_0002162 only taxonomy:NCBI_1 ** in taxon
 ```
+
+### Workplan ###
+1. Build the orthology ontology on top of existing ontologies.
+2. Define global queries for getting orthologs and paralogs using the orthology ontology
+3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
+
+CDAO provides classes for representing Trees, which have Nodes and Edges.
+CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
+RO provides a standardized set of properties.
+SIO provides classes for representing genes, proteins, databases.
 
 ## 2. XML and RDF representation of ortholog datasets ##
 
