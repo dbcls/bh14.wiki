@@ -69,11 +69,10 @@ JSON-LD supports Quads
 
 ### Rewriting SPARQL in JSON
 
-SPARQLjs can convert SPARQL query into JSON and into SPARQL back (using jison -- http://zaach.github.io/jison/docs/ which takes a context-free grammer as input and outputs a JavaScript file like Bison or Yacc)
+SPARQLjs can convert SPARQL query into JSON (using jison -- http://zaach.github.io/jison/docs/ which takes a context-free grammer as input and outputs a JavaScript file like Bison or Yacc)
 
-http://ruben.verborgh.org/blog/2014/08/22/writing-a-sparql-parser-in-javascript/
-
-https://github.com/RubenVerborgh/SPARQL.js
+* http://ruben.verborgh.org/blog/2014/08/22/writing-a-sparql-parser-in-javascript/
+* https://github.com/RubenVerborgh/SPARQL.js
 
 ```sh
 % git clone git@github.com:RubenVerborgh/SPARQL.js.git
