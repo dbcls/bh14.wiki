@@ -95,10 +95,11 @@
       * Mapping of food-web networks and pollination networks onto this tripartite graph needs species data standardization (such as using NCBI taxonomy IDs). 
 
 ### Summary (Day 5)
+  * Literature survery (about 160 until now) for chemical ecology papers and reviews.
+  * food-web networks, pollinator networks, etc.
   * InsectInDB food-web network (gray lines) and the corresponding semiochemical network (pink and green lines) <img src="https://dl.dropboxusercontent.com/u/17348116/InsectInDB-Pherobase.png">
   * Standardization of species names and compound names is needed.
   * Seeking for the case where insects enzymatically modify plant metabolites using this data source.
-  * Literature survery (about 160 until now) for chemical ecology papers and reviews.
   * Preparing for the paper
 
 ## Ontology Mapping / Extension 
