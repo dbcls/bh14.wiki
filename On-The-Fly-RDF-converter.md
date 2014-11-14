@@ -14,6 +14,61 @@ We are exploring several approaches to query data in a VCF file using a SPARQL q
 
 Approach 1. JRuby
 
+~~~
+prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
+prefix faldo: <http://biohackathon.org/resource/faldo#>
+prefix taxon: <http://identifiers.org/taxonomy/>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix ensemblvariation: <http://rdf.ebi.ac.uk/terms/ensemblvariation/>
+prefix dc: <http://purl.org/dc/terms/>
+prefix exon: <http://rdf.ebi.ac.uk/resource/ensembl.exon/>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix transcript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix identifiers: <http://identifiers.org/>
+prefix obo: <http://purl.obolibrary.org/obo/>
+prefix sio: <http://semanticscience.org/resource/>
+prefix term: <http://rdf.ebi.ac.uk/terms/ensembl/>
+prefix protein: <http://rdf.ebi.ac.uk/resource/ensembl.protein/>
+prefix vcf: <http://rdf.ebi.ac.uk/terms/ensemblvariation/vcf/>
+
+select ?s ?quality where {
+?s faldo:location ?location .
+?location faldo:reference [ dc:identifier "Y" ] .
+?location faldo:begin [ faldo:position ?begin ] .
+?location faldo:end [ faldo:position ?end ] .
+?s vcf:quality ?quality .
+FILTER(?begin >= 2749180) .
+FILTER(?end <= 2755180) .
+}
+
+~~~
+
+~~~
+prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
+prefix faldo: <http://biohackathon.org/resource/faldo#>
+prefix taxon: <http://identifiers.org/taxonomy/>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix ensemblvariation: <http://rdf.ebi.ac.uk/terms/ensemblvariation/>
+prefix dc: <http://purl.org/dc/terms/>
+prefix exon: <http://rdf.ebi.ac.uk/resource/ensembl.exon/>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix transcript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix identifiers: <http://identifiers.org/>
+prefix obo: <http://purl.obolibrary.org/obo/>
+prefix sio: <http://semanticscience.org/resource/>
+prefix term: <http://rdf.ebi.ac.uk/terms/ensembl/>
+prefix protein: <http://rdf.ebi.ac.uk/resource/ensembl.protein/>
+SELECT ?chr ?start ?end
+WHERE { 
+  ?s faldo:location [ faldo:reference [ dc:identifier ?chr ] ] . 
+  ?s faldo:location [ faldo:begin [ faldo:position [ <filter_by> ?start ]]].
+  ?s faldo:location [ faldo:end [ faldo:position [ <filter_by> ?end ]]]. 
+}
+
+~~~
+
 Approach 2. Modified SPARLQ-BED to create SPARQL-VCF. Reads through tabix VCF file and filters results based on query to generate RDF triples on the fly.  Current implementation is still too slow. 
 
 Approach 3. Created second implementation using [Jena property functions]( https://jena.apache.org/documentation/query/writing_propfuncs.html) to query VCF file. Fast query but requires “special predicate”. Potential need for a hybrid approach 
