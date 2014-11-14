@@ -157,9 +157,6 @@ Idea: find the last common ancestors (LCA) of gene pairs, and check if they repr
 
 Test environment: Virtuoso 7.1.0
 
-[[Ortholog/phylogenomic databases queries]]
-
-### Using the common ontology ###
 All pairs of orthologs  (using orthology ontology)
 ```
 PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -229,6 +226,8 @@ FILTER( ?cluster3 != ?cluster4 ).
 }
 }
 ```
+
+[[Ortholog/phylogenomic databases queries]]
 
 ## 4. Improvement of SPARQL querying interface ##
 * http://mbgd.nibb.ac.jp/sparql/
