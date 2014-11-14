@@ -17,3 +17,6 @@ Thanks to your strategy and moderation of the google document. The process was d
 # Venue
 
 (Peter Cock): Being in a big hotel has worked well - excellent food and baths, but also unlike being based in a big city this encourages us to stay here and talk or hack in the evenings. This reminded me of BioHackathon 2012 in Toyama.
+
+# Dining Room 
+(Takeshi Kawashima) In this Hackathon, eating place were changed several times. We can choose two breakfast rooms. Dinner style was also changed in everyday. It is very nice system for refreshing. 
