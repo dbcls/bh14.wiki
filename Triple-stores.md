@@ -150,6 +150,6 @@ Joachim
    *  [bh14-notriples](https://github.com/joejimbo/bh14-notriples): Sample data download-convert-load-benchmark scripts (work in progress)
    *  *live demo*
 *  Tazro: Converting Joachim's script into docker file
-   *  [...]
+   *  [bh14-docker-recipes](https://github.com/inutano/bh14-docker-recipes)
 *  Hongyan: federated SPARQL query benchmarking
    *   Modify the program to facilitate an early branch-and-cut algorithm
