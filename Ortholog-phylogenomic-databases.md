@@ -1,8 +1,5 @@
 [Back to the Top page] (https://github.com/dbcls/bh14/wiki)
 
-## Links ##
-* [Quest for Orthologs] (http://questfororthologs.org)
-
 ## Summary ##
 1. Review and alignment of existing ontologies
 
@@ -11,6 +8,9 @@
 3. SPARQL and phylogenetic tree
 
 4. Search Interface
+
+## Links ##
+* [Quest for Orthologs] (http://questfororthologs.org)
 
 ## 1. Review and alignment of existing ontologies ##
 
