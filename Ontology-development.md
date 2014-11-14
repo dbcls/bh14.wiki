@@ -32,7 +32,7 @@
   * d3sparql: http://web.kuicr.kyoto-u.ac.jp/supp/moriya/piero/schema/d3s-piero.html
   * Developing stanzas using PIERO ontology (e.g. for pathway analysis)
 
-## Inter-species interaction ontology - data survey and ontology design 
+# Inter-species interaction ontology - data survey and ontology design 
 (Mas Kot, AI, Sayaka, T Toki, Erick [interested])
   * Mainly focusing on chemical ecology, e.g., insect-plant chemical interactions
     * InsectInDB: Insect Interaction Database http://insect-plant.org/
@@ -93,8 +93,10 @@
     　* Thanks a million! :)
     * Analysis of insect-chemical-plant relationships using InsectInDB and Pherobase
       * Mapping of food-web networks and pollination networks onto this tripartite graph needs species data standardization (such as using NCBI taxonomy IDs). 
-  * The issues (Day 5)
+
+### Summary (Day 5)
     * InsectInDB food-web network (gray lines) and the corresponding semiochemical network (pink and green lines) <img src="https://dl.dropboxusercontent.com/u/17348116/InsectInDB-Pherobase.png">
+    * Standardization of species names and compound names is needed.
     * Seeking for the case where insects enzymatically modify plant metabolites using this data source.
     * Preparing for the paper
 
