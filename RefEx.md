@@ -33,7 +33,7 @@ refex:RFX00000089       refexo:refexSampe       refexs:RES00000090 .
 refex:RFX00000089       refexo:expValue "2.9646523689781"^^refexo:TPM .
 ```
 
-Query example: Select RefEx entries with expressed higher than 5.0 TMP in samples which are derived from "Smooth Muscle Cell" of female with 55 years and upward.
+Query example: Select RefEx entries with expressed higher than 5.0 TMP in samples which are derived from "Smooth Muscle Cell" of female over 55 years old.
 
 
 ```
