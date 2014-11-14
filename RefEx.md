@@ -10,8 +10,8 @@ RefEx [[http://refex.dbcls.jp/]]
     refexo:age "57"^^obo:UO_0000036 ;
     refexo:biosample bs:SAMD00005659 ;
     refexo:fantomSample <http://fantom.gsc.riken.jp/5/sstar/FF:10789-110H6> ;
-    refexo:originalDescription "TPM (tags per million) of acute myeloid leukemia
-    refexo:refexRefinedDescription "acute myeloid leukemia (FAB M0) cell line:Ka
+    refexo:originalDescription "TPM (tags per million) of acute myeloid leukemia (FAB M0) cell line:Kasumi-3.CNhs13241.10789-110H6" ;
+    refexo:refexRefinedDescription "acute myeloid leukemia (FAB M0) cell line:Kasumi-3" ;
     refexo:refexSampleCategory "00cell line" ;
     refexo:sex obo:PATO_0000384 ;
     dc:identifer "RES00000006" ;
