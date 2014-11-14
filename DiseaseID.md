@@ -38,6 +38,7 @@
     * SIDER has a chemical compound information, you can integrate disease and chemical compounds more smoothly.
 * To classify and see non-clinical data from broader concept.
   * ICD-10 has hierarchy, you can see the data from broader concept.
+  * If you map ICD-10 ID once (e.g. stomach cancer, bowel cancer), you can ask following questions. 
   * e.g. How many data is related to Diseases of the digestive system?
 
 ## Progress
