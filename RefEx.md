@@ -6,7 +6,7 @@ RefEx [[http://refex.dbcls.jp/]]
 * RefEx Fantom5 Sample RDF (Human): 51,431,421 triples
 * RefEx Fantom5 Expression RDF (Human): 51,431,421 triples
 
-```RDF:RefEx Fantom5 Sample RDF
+```
 refexs:RES00000006
     refexo:age "57"^^obo:UO_0000036 ;
     refexo:biosample bs:SAMD00005659 ;
