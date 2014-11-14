@@ -217,6 +217,9 @@ FILTER (STRLEN(?parentid) = 9 )
 }
 ```
  
+  * 23 seven-digits are missing, 4 seven-digits have to modify the data.
+  * Check the missing rdfs:subClassOf, 145 three-digits are missing.
+    * Adding completed
 
 ### References
 
