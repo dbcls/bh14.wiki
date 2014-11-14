@@ -70,7 +70,6 @@ WHERE {
   ?s faldo:location [ faldo:begin [ faldo:position [ <filter_by> ?start ]]].
   ?s faldo:location [ faldo:end [ faldo:position [ <filter_by> ?end ]]]. 
 }
-
 ~~~
 
 Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-otf)
@@ -79,12 +78,13 @@ Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-ot
 ~~~
 jruby ruby-otf-vcf.rb Homo_sapiens.vcf.gz query.sparql query_parameters.sparql config.yml
 ~~~
+
 * WebService (Sinatra)
 ~~~
 jruby endpoint.rb example.vcf.gz query_parameters.sparql config.yml
 ~~~
-* WebApp (Sinatra)
 
+### WebService deployment 
 
 ![](http://i.imgur.com/ZINMuXi.png)
 
@@ -116,7 +116,7 @@ Reads through tabix VCF file and filters results based on query to generate RDF 
 
 Use [Jena property functions](https://jena.apache.org/documentation/query/writing_propfuncs.html) to query VCF file. Fast query but requires “special predicate”. Potential need for a hybrid approach 
 
-The code for this two approaches is available here [https://github.com/simonjupp/sparql-vcf](SPARQL-vcf)
+The code for these two approaches is available here [https://github.com/simonjupp/sparql-vcf](SPARQL-vcf)
 
 ~~~
 
