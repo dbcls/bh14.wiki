@@ -76,7 +76,7 @@ Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-ot
 * WebService (Sinatra)
 * WebApp (Sinatra)
 
-We have created also a Docker image to deploy the full working app easily. Just fetch the folders from here, which contains the Dockerfile and all the other required files to run an example.
+We have created also a Docker image to deploy the full working app easily. Just fetch the folders from the link below, which contains the Dockerfile and all the other required files to run an example.
 
 * [VCF-otf Docker](https://github.com/fstrozzi/dockerfiles/tree/master/VCFotf)
 
@@ -87,9 +87,13 @@ The OTF converter is a proper endpoint responding to specific SPARQL queries, so
 
 ![](http://i.imgur.com/oW97mXy.png)
 
-Approach 2. Modified SPARLQ-BED to create SPARQL-VCF. Reads through tabix VCF file and filters results based on query to generate RDF triples on the fly.  Current implementation is still too slow. 
+## Approach 2. Modified SPARLQ-BED to create SPARQL-VCF. 
 
-Approach 3. Created second implementation using [Jena property functions]( https://jena.apache.org/documentation/query/writing_propfuncs.html) to query VCF file. Fast query but requires “special predicate”. Potential need for a hybrid approach 
+Reads through tabix VCF file and filters results based on query to generate RDF triples on the fly.  Current implementation is still too slow. 
+
+## Approach 3. Created second implementation using [Jena property functions]( https://jena.apache.org/documentation/query/writing_propfuncs.html) to query VCF file. Fast query but requires “special predicate”. Potential need for a hybrid approach 
+
+The code for this two approaches is available here [https://github.com/simonjupp/sparql-vcf](SPARQL-vcf)
 
 ~~~
 
