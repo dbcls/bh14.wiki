@@ -22,6 +22,12 @@ Lemma: find all sentences containing any form of "bind"
 
 Term: find all sentences containing a Sequence Ontology annotation
 
+Syntax: find all compound nouns
+
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/queryCompoundNouns.png)
+
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/screenshot3.png)
+
 Syntax: find all sentences or phrases containing a VP dominating two NPs
 
 
