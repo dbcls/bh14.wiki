@@ -52,3 +52,93 @@ Other TODOs
 * YummyData visualization
 * SPARQL endpoint metadata visualization/documentation
   * [Metadata](Metadata-for-current-SPARQL-Builder-system) with SPARQL queries for current SPARQL Builder system .
+
+## 2014-11-14 wrap up
+
+### Tools
+
+ldconvert.gb (RDF format converter including RDF/XML, Turtle, N-Triples, JSON-LD, N-Quads, TriG, TriX)
+
+* https://gist.github.com/ktym/00bf7b0e9280c4ec1962
+
+JSON-LD supports Quads
+
+* http://www.w3.org/TR/json-ld/#named-graphs
+
+***
+
+### Rewriting SPARQL in JSON
+
+SPARQLjs can convert SPARQL query into JSON and into SPARQL back (using jison -- http://zaach.github.io/jison/docs/ which takes a context-free grammer as input and outputs a JavaScript file like Bison or Yacc)
+
+http://ruben.verborgh.org/blog/2014/08/22/writing-a-sparql-parser-in-javascript/
+
+https://github.com/RubenVerborgh/SPARQL.js
+
+```
+git clone git@github.com:RubenVerborgh/SPARQL.js.git
+```
+
+or
+
+```
+ktym@9064:~/Documents/2014/20141109 BH14/Visualization/TogoStanza% npm install sparqljs
+npm http GET https://registry.npmjs.org/sparqljs
+npm http 200 https://registry.npmjs.org/sparqljs
+npm http GET https://registry.npmjs.org/sparqljs/-/sparqljs-1.0.4.tgz
+npm http 200 https://registry.npmjs.org/sparqljs/-/sparqljs-1.0.4.tgz
+sparqljs@1.0.4 node_modules/sparqljs
+```
+% cat query.rq
+```
+select *
+where {
+  ?s ?p ?o .
+}
+limit 10
+```
+
+% node_modules/sparqljs/bin/sparql-to-json query.rq 
+```
+{
+  "type": "query",
+  "prefixes": {},
+  "queryType": "SELECT",
+  "variables": [
+    "*"
+  ],
+  "where": [
+    {
+      "type": "bgp",
+      "triples": [
+        {
+          "subject": "?s",
+          "predicate": "?p",
+          "object": "?o"
+        }
+      ]
+    }
+  ],
+  "limit": 10
+}
+```
+
+As a library,
+
+```javascript
+var fs = require('fs');
+var sp = new require('sparqljs').Parser()
+fs.readFile('./query.rq', 'utf8', function(err, text) {
+    //console.log(text)
+    var query = sp.parse(text)
+    console.log(query.prefixes)
+    console.log(require("util").inspect(query, {depth:null}))
+});
+```
+
+### SPARQL Builder + D3SPARQL
+
+Reactome > Protein - Pathway
+
+* http://biohackathon.org/d3sparql/d3sparql-sparql-builder.html
+
