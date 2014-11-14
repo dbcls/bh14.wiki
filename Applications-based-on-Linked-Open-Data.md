@@ -135,7 +135,7 @@ fs.readFile('./query.rq', 'utf8', function(err, text) {
 ```
 
 % node parse.js
-```json
+```javascript
 { type: 'query',
   prefixes: {},
   queryType: 'SELECT',
