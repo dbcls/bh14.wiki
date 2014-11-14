@@ -21,12 +21,13 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
 * KEGG Pathway, BRITE hierarchy?
 
   * Perl annotation script takes mzTab file and looks for the "opt_global_kegg" field.
-    -> Source code is available as a [public gist](https://gist.github.com/ktnyt/a0053d5699d194edd3a9).
+    -> Source code is available as a [public gist](https://gist.github.com/ktnyt/a0053d5699d194edd3a9). Help text from the script:
+
 ```
 mztab_annotate.pl - Annotate mztab file according to provided metadata
  
 Usage:
-  perl mztab_annotate.pl [options] [-i|--input] <input> [-o|--output] <output>
+  perl mztab_annotate.pl [options] [--input] <input> [--output] <output>
  
 Options:
   --force        Force overwrite the input file.
