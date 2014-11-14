@@ -36,7 +36,7 @@
 * To integrate clinical and non-clinical data more smoothly.
   * e.g. Bio2RDF provides SIDER (Side Effect Resource) RDF and their ID is UMLS CUI.
     * SIDER has a chemical compound information, you can integrate disease and chemical compounds more smoothly.
-    * ![Image](https://docs.google.com/drawings/d/1bknuKxQmrg5uZae74-ZF34cxH6PbrnvSuvYGG4q3tmk/pub?w=960&h=720)
+![Image](https://docs.google.com/drawings/d/1bknuKxQmrg5uZae74-ZF34cxH6PbrnvSuvYGG4q3tmk/pub?w=960&h=720)
 * To classify and see non-clinical data from broader concept.
   * ICD-10 has hierarchy, you can see the data from broader concept.
   * If you map ICD-10 ID once (e.g. stomach cancer, bowel cancer), you can ask following questions. 
