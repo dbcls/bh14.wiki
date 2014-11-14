@@ -136,13 +136,13 @@ Joachim
 
 *  Thierry/Yasunori: SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  Monitoring results: data types refactoring (plain literals -> XML literals) <-> Andrea
-   * evaluating Quartz to replace cron for scheduled monitoring tasks
+   *  evaluating Quartz to replace cron for scheduled monitoring tasks
 *  D2R
-   *  [...]
+   *  *live demo*
 *  on-the-fly RDFization
-   *  [...]
+   *  *live demo*
 *  Joachim: RDF in NoSQL
-   *  [...]
+   *  *live demo*
 *  Tazro: Converting Joachim's script into docker file
    *  [...]
 *  Hongyan: federated SPARQL query benchmarking
