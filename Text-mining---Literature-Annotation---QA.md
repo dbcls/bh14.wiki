@@ -11,7 +11,7 @@ To enable SPARQL search over multiple layers of annotation to PubMed or PMC arti
 
 ### 2. RDFization
 * [[OpenAnnotation]] (Karin)
-* TextAnnotation (Jin-Dong)
+* [[TextAnnotation]] (Jin-Dong)
 
 ### 3. To prepare benchmark questions (Kevin)
 * https://github.com/dbcls/bh14/wiki/Sample-searches-for-PubAnnotation
@@ -26,7 +26,7 @@ To visualize text annotation in JBrowser (Robert B.)
 
 ## Task 3
 
-To test LODQA (an automatic SPARQL generation system from natural language queries)
+To test adaptability of LODQA (an automatic SPARQL generation system from natural language queries) to SPARQL endpoints.
 
 * Bio2RDF (Michel)
 * BioGateWay (Erick)
