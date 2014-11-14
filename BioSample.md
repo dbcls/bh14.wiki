@@ -36,4 +36,14 @@ SAMEA712817
 * DDBJ= No sample found
 * EBI= [[http://www.ebi.ac.uk/biosamples/sample/SAMEA712817]]
 
+##Last Day
+We converted DDBJ BioSample XML data to RDF.
+Example of original XML file
+     
 
+Example of generated RDF file
+     
+
+Most of objects are literal.
+We need to align these literal to some ontologies to clarify concepts of the data.
+ 
