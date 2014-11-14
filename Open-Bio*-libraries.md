@@ -55,7 +55,7 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
            * Data is nominal: Shows boxplot of categories https://dl.dropboxusercontent.com/u/429864/uni-n.png
            * Data is continuous: Shows histogram of distribution https://dl.dropboxusercontent.com/u/429864/uni-c.png
         * For two arrays references:
-           * Both is nominal: Shows cross table with Cramer's  Vhttps://dl.dropboxusercontent.com/u/429864/nvn.png
+           * Both is nominal: Shows cross table with Cramer's  V https://dl.dropboxusercontent.com/u/429864/nvn.png
            * Either is nominal: Shows boxplot of categories and ANOVA https://dl.dropboxusercontent.com/u/429864/nvc.png
            * Both is continuous: Shows correlation matrix https://dl.dropboxusercontent.com/u/429864/multi-c.png
         * For more array references:
