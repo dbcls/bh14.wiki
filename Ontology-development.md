@@ -24,6 +24,7 @@
     * Continuous data curation
     * Joint KEGG BRITE representation
     * PIERO Ver0.3 Schema <img src="https://dl.dropboxusercontent.com/u/17348116/piero20141112_v0.3rel-01.png"> Just a future plan of PIERO. Not all have been implemented at this moment.
+
 ## The issues (Day 5)
     * TopPage: http://dev.genome.jp/reactionontology/
     * Virtuoso: http://dev.genome.jp/reactionontology/sparql/
