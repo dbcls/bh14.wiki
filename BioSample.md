@@ -40,7 +40,7 @@ SAMEA712817
 We have converted DDBJ BioSample XML data to RDF.
 
 Example of original XML file
-     <BioSample access="public" publication_date="2014-04-07T00:00:00+09:00" last_update="2014-09-25T09:58:01+09:00">
+     \<BioSample access="public" publication_date="2014-04-07T00:00:00+09:00" last_update="2014-09-25T09:58:01+09:00">
                 <Ids>
                         <Id is_primary="1" namespace="BioSample">SAMD00000001</Id>
                 </Ids>
