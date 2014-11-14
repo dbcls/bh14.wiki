@@ -32,6 +32,15 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
       * InChI Key
       * SMILES
       * Molecular Formula
+|Origin|Service|Destination|
+|------|-------|-----------|
+|KEGG Compound | KEGG REST API | KEGG BRITE |
+|KEGG Compound | KEGG REST API | KEGG Pathway |
+|KEGG Compound | KEGG REST API | KEGG Drug |
+|KEGG Compound | KEGG REST API | KEGG Disease |
+|KEGG Compound | LinkDB SPARQL EP | ChEBI |
+
+
   * Things to do
     * Use CV terms for optional mzTab field if possible
     * Reactome pathways are organism specific?
