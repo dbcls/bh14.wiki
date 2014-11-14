@@ -98,6 +98,7 @@
   * InsectInDB food-web network (gray lines) and the corresponding semiochemical network (pink and green lines) <img src="https://dl.dropboxusercontent.com/u/17348116/InsectInDB-Pherobase.png">
   * Standardization of species names and compound names is needed.
   * Seeking for the case where insects enzymatically modify plant metabolites using this data source.
+  * Literature survery (about 160 until now) for chemical ecology papers and reviews.
   * Preparing for the paper
 
 ## Ontology Mapping / Extension 
