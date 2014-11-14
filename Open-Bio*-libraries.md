@@ -31,3 +31,20 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
   * In progress or planned:
     * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
     * Merging pure Python SAM/BAM branch https://github.com/peterjc/biopython/tree/SamBam2014a
+
+# G-language Genome Analysis Environment
+  * Version 1.9.0 relased! (14.Nov.14th) http://www.g-language.org/wiki/changelog
+    * 2.5 yr since the previous release … (v.1.8.13, 11.Apr.29)
+    * so many features, but rich statistical analysis features added especially during this hackathon
+    * Key Feature: Summary function http://rest.g-language.org/help/summary
+        * Produces statistical overview for given data or data set
+        * For a single array or array reference:
+           * Data is nominal: Shows boxplot of categories 
+           * Data is continuous: Shows histogram of distribution
+        * For two arrays references:
+           * Both is nominal: Shows cross table with Cramer's V
+           * Either is nominal: Shows boxplot of categories and ANOVA
+           * Both is continuous: Shows correlation matrix
+        * For more array references:
+           * All data is continuous: Shows correlation matrix
+
