@@ -359,5 +359,5 @@ FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
 * http://mbgd.nibb.ac.jp/sparql/
 * http://mbgd.nibb.ac.jp/sparql/editable/
 
-## Links ##
+## References ##
 * [Quest for Orthologs] (http://questfororthologs.org)
