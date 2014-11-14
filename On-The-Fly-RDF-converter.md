@@ -79,6 +79,10 @@ Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-ot
 ![](https://dl.dropboxusercontent.com/u/16636340/Screen%20Shot%202014-11-14%20at%202.35.47%20PM.png)
 
 
+The OTF converter is a proper endpoint responding to specific SPARQL queries, so it can be queried also from other applications. Here is an example using [d3sparql](https://github.com/ktym/d3sparql) to plot quality values for each variation in the returned query.
+
+![](http://i.imgur.com/oW97mXy.png)
+
 Approach 2. Modified SPARLQ-BED to create SPARQL-VCF. Reads through tabix VCF file and filters results based on query to generate RDF triples on the fly.  Current implementation is still too slow. 
 
 Approach 3. Created second implementation using [Jena property functions]( https://jena.apache.org/documentation/query/writing_propfuncs.html) to query VCF file. Fast query but requires “special predicate”. Potential need for a hybrid approach 
