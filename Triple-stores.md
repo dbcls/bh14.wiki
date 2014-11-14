@@ -142,7 +142,7 @@ Joachim
    *  *live demo*
 *  Toyofumi
    *  documented approach ([[D2R & Medline|D2RQ]]) in BioHackathon wiki
-   *  documented approach ([[Allie & Content-Negotiation for JSON-LD|ContentNegotiation_Allie]]) in BioHackathon wiki
+   *  documented approach ([[Content-Negotiation for JSON-LD & Allie|ContentNegotiation_Allie]]) in BioHackathon wiki
 *  on-the-fly RDFization
    *  *live demo*
 *  Joachim: RDF in NoSQL
