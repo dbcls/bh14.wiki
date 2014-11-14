@@ -22,6 +22,9 @@ Generate a linked semantic resource with information about corals, including
 * import disease and coral bleaching information -> partially done
 * add metadata and structure to ontology -> started
 
+Result (data): http://aber-owl.net/aber-owl/coral/coral.ttl (132,526 triples)
+
+
 ## Todo
 * ontology: add definitions, axioms, better structure, integration with other ontologies (GO, EnvO)
 * ontology: coral anatomy ontology
