@@ -66,32 +66,32 @@ ro:RO_HOM0000036 # owl:ObjectProperty "in many to many homology relation with" p
 ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" pairwise relation, Orthology that involves two genes that experienced duplications more recent than the species split that created them..
 ```
 ### Workplan ###
-1. Build the orthology ontology on top of CDAO+RO.
+1. Build the orthology ontology on top of existing ontologies.
 2. Define global queries for getting orthologs and paralogs using the orthology ontology
 3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
-
 
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
 RO provides a standardized set of properties.
+SIO provides classes for representing genes, proteins, databases.
 
-New classes for orthology ontology
-
-* HierarchicalClusterTree and HierarchicalGeneTree to represent trees of homologs
-* GeneTreeNode to describe nodes of HierarchicalGeneTrees (genes, cluster of homologs)
-* HomologsCluster as subclass of GeneTreeNode;
-* OrthologsCluster and ParalogsCluster as subclasses of HomologsCluster, having duplication events associated with.
+Core classes of the orthology ontology
 
 ```
-orthology:HierarchicalGeneTree subClassOf (cdao:HierarchicalClusteringTree and has only  (GeneTreeNode))
-orthology:HomologsCluster subClassOf (cdao:GeneTreeNode and has only cdao:cladogeneticChanges)
-orthology:ParalogsCluster subClassOf (cdao:HomologsCluster and has only cdao:geneDuplication)
-orthology:OrthologsCluster subClassOf (cdao:HomologsCluster and has only cdao:speciation)
-orthology:hasHomologous subPropertyOf ro:RO_0002351 ** has member, relation between cluster and a member (cluster or gene)
-orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
+orthology:HierarchicalClusteringTree subClassOf cdao:RootedTree
+orthology:HierarchicalGeneTree subClassOf (orthology:HierarchicalClusteringTree and has only orthology:GeneTreeNode)
+orthology:OrthologyGene equivalentTo sio:SIO_10100 ** dna_gene
+orthology:hasHomologous subPropertyOf ro:BFO_0000051 ** has part 
+orthology:isHomolog subProperty of ro:BFO_0000050 ** part of
+orthology:OrthologyGene subClass of cdao:CDAO_0000138
+orthology:GeneTreeNode subClassOf orthology:hasHomologous only orthology:GeneTreeNode
+orthology:HomologsCluster subClassOf (orthology:GeneTreeNode and has only cdao:cladogeneticChanges)
+orthology:ParalogsCluster subClassOf (orthology:HomologsCluster and has only cdao:geneDuplication)
+orthology:OrthologsCluster subClassOf (orthology:HomologsCluster and has only cdao:speciation)
+sio:SIO_10135 subClassOf ro:RO_0002162 only taxonomy:NCBI_1 ** in taxon
 ```
 
-#### From OGO to orthology(CDAO,RO)  ####
+#### From OGO to orthology  ####
 ```
 * ogo:HomologousCluster subClassOf orthology:HomologsCluster
 * ogo:Cluster subClassOf orthology:OrthologsCluster 
@@ -101,7 +101,7 @@ orthology:isHomolog subProperty of ro:RO_0002350 ** memberOf
 * ogo:Gene replaced by orthology:Gene
 ```
 
-#### From OrthO to orthology(CDAO,RO)  ####
+#### From OrthO to orthology  ####
 ```
 * orth:HomologGroup equivalentClass orthology:HomologsCluster
 * orth:OrthologGroup equivalentClass orthology:OrthologsCluster 
