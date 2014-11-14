@@ -1,5 +1,9 @@
 You can list here what you think was especially nice at this biohackathon, especially all those things for which we can be grateful to the organisers.
 
+#Symposium
+
+Being able to watch it live and follow along using twitter.
+
 # Opening session
 
 (Jean-Luc Perret): Katayama san the self organising strategy with the google document at the opening session was an extraordinary event for me. I think we could have videotaped this as research material for a social science researcher, or a management strategy researcher: about 60 people in one room, each with different expectations, some newbie members, some with preexisting collaboration experiences, some experienced hackers, others not so much, and the objective of forming groups of shared interests. This is a big challenge. 
