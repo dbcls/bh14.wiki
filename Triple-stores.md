@@ -136,6 +136,7 @@ Joachim
 
 *  Thierry/Yasunori: SPARQL endpoint monitoring/QA - see [[Yummydata]]
    *  Monitoring results: data types refactoring (plain literals -> XML literals) <-> Andrea
+   * evaluating Quartz to replace cron for scheduled monitoring tasks
 *  D2R
    *  [...]
 *  on-the-fly RDFization
