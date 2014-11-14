@@ -17,6 +17,10 @@ Some portions of this page have been translated from [[the Japanese version|http
 * [[db2triples|https://github.com/antidot/db2triples]]
 * [[Triplify|http://triplify.org/Overview]]
 * [[Sparqlify|https://github.com/AKSW/Sparqlify]]
+> For the moment, only the PostgreSQL database system is supported.
+> Only a subset of SPARQL 1.0 + Sub-Queries is supported: For instance, the implementation of aggregate functions including COUNT is still pending.
+> Support for Sparql 1.1 property paths is very unlikely in the near future.
+
 * [[Ultrawrap|http://capsenta.com/architecture/]]
 * [[Virtuoso RDF View|http://virtuoso.openlinksw.com/whitepapers/relational%20rdf%20views%20mapping.html]]
 
