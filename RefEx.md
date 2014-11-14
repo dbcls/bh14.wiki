@@ -1,6 +1,6 @@
 ## Overview of resources
 
-RefEx [[http://refex.dbcls.jp/index.php?lang=en]]
+RefEx (Reference Gene Expression database in DBCLS) [[http://refex.dbcls.jp/index.php?lang=en]]
 
 Developed RDF data are
 
