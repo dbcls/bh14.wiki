@@ -123,7 +123,7 @@ OrthoXML
 Semantic Web Integration Tool (SWIT)
 * http://sele.inf.um.es/swit/
 * XML file + mapping file -> RDF
-* mapping file
+* [Mapping file](http://miuras.inf.um.es/ontologies/swit/mappingsOrthoXMLOrthologyOntology.xml) (orthoXML2orthologyontology)
 ```
 <map>
         <type>Arch2Class</type>
