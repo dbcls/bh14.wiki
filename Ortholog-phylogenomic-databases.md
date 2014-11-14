@@ -3,7 +3,7 @@
 ## Summary ##
 1. Alignment/integration of existing ontologies
 
-2. RDF representation of ortholog datasets
+2. Representation of ortholog datasets
 
 3. SPARQL and phylogenetic tree
 
