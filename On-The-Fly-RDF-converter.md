@@ -5,7 +5,7 @@ This will be developed using JRuby with [https://github.com/ruby-rdf](Ruby-RDF) 
 Working Group:
 
 * [Francesco Strozzi](https://github.com/fstrozzi) 
-* [Raoul Bonnal](https://github.com/helios)
+* [Raoul J.P. Bonnal](https://github.com/helios)
 * [Simon Jupp] (https://github.com/simonjupp)
 
 ![VCF OTF Team](https://dl.dropboxusercontent.com/u/16636340/IMG-20141112-WA0000.jpeg)
