@@ -143,7 +143,7 @@ Now the RDF is stored in Virtuoso
 
 ![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny5.png)
 
-Q: Which ones are orthologs of X1?
+Q: Which genes are orthologs of X1?
 
 A: Y1 and Z1. (X2 and Y2 are paralogous to X1.)
 
