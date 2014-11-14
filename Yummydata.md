@@ -20,9 +20,9 @@ Existing general-purpose sparql endpoint monitoring:
 - [sparqles @ okfn website](http://sparqles.okfn.org/availability) (down as of 2014-11-11) - [paper](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf)
 
 #Things to do
-![BH14 YummyData project](https://www.evernote.com/shard/s8/sh/73b1bc9f-1811-4020-b058-418e8042e94a/2e81b846260fb74a/res/683a41b3-37a1-45d9-b2d0-f575709bf992/IMG_2758.JPGresizeSmall&width=832)
+![BH14 YummyData project](https://www.evernote.com/shard/s8/sh/73b1bc9f-1811-4020-b058-418e8042e94a/2e81b846260fb74a/res/683a41b3-37a1-45d9-b2d0-f575709bf992/IMG_2758.JPGresizeSmall&width=640)
 
-![YummyData Deployment Plan](https://www.evernote.com/shard/s8/sh/49d6c4b3-8337-48ce-a4e1-31f0c5d944b5/b361d3e6de0913a9/res/3d3e6654-59c3-4eb1-89a9-0c5dbe1c7def/IMG_2768.JPG?resizeSmall&width=832)
+![YummyData Deployment Plan](https://www.evernote.com/shard/s8/sh/49d6c4b3-8337-48ce-a4e1-31f0c5d944b5/b361d3e6de0913a9/res/3d3e6654-59c3-4eb1-89a9-0c5dbe1c7def/IMG_2768.JPG?resizeSmall&width=640)
 
 #Code review
 status end bh13:
