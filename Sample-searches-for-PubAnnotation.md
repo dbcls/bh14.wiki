@@ -37,7 +37,7 @@ Word + term: find all sentences containing "binds" followed by a Sequence Ontolo
 
 Example: NCBI Taxonomy within a noun phrase
 
-![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/organismWithinNP.png)
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/queryOrganismWithinNP.png)
 
 Lemma + term: find all sentences containing some form of "bind" followed by a Sequence Ontology annotation
 
