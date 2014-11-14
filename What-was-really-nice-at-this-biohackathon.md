@@ -7,3 +7,11 @@ Thanks to your strategy and moderation of the google document. The process was d
 
 # Hackathon room
 (Kazuharu Arakawa): It was really nice to be able to use the Hackathon room 24h, with liquorthon in the same room. Network connection was also excellent. 
+
+# Location
+
+Matsushima is a stunning setting :)
+
+# Venue
+
+Being in a big hotel has worked well - excellent food and baths, but also unlike being based in a big city this encourages us to stay here and talk or hack in the evenings.
