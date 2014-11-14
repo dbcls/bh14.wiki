@@ -17,11 +17,11 @@
  * TogoTable
 * Visualization / documentation
  * RDF model / schema
-  * LODESTAR
-  * D3SPARQL
+  * LODESTAR http://www.ebi.ac.uk/fgpt/sw/lodestar/
+  * D3SPARQL http://biohackathon.org/d3sparql/
 * Metadata
  * extraction from SPARQL endpoint
- * SPARQL builder
+ * SPARQL builder http://sparqlbuilder.org/
 
 ## 2014-11-10 tentative goals
 
@@ -142,3 +142,9 @@ Reactome > Protein - Pathway
 
 * http://biohackathon.org/d3sparql/d3sparql-sparql-builder.html
 
+### Other visualizations in BH14
+
+* D3 + ToMMo (Thomson Reuters data)
+* D3SPARQL + YummyData
+* D3SPARQL + GeoMap
+*  :
