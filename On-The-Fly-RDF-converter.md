@@ -8,6 +8,8 @@ Working Group:
 * [Raoul Bonnal](https://github.com/helios)
 * [Simon Jupp] (https://github.com/simonjupp)
 
+![VCF OTF Team](https://dl.dropboxusercontent.com/u/16636340/IMG-20141112-WA0000.jpeg)
+
 # Querying VCF files
 
 We are exploring several approaches to query data in a VCF file using a SPARQL query. 
