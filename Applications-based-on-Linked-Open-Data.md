@@ -40,7 +40,7 @@
 
 Picture of Easel Pad [sparql_builder.js, rdf minder](https://www.evernote.com/shard/s1/sh/12a38794-e6ef-4395-a6e2-3c5d253d1fbb/a9c6bd0c4b7d6d7e8e1a2e60e9e91b31)
 
-## 2014-11-11 hack hack hack
+## 2014-11-11 to 14 hack hack hack
 
 * improvement of JS for SPARQL Builder (http://www.sparqlbuilder.org/dist/)
 * BioJS + D3SPARQL + TogoStanza plan
