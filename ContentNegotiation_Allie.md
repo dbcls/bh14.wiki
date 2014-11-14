@@ -5,7 +5,7 @@ Supporting Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]]
 
 * The combination of Content-negotiation and JSON-LD works like this
 
-[[http://data.allie.dbcls.jp/images/CN_Allie2.png]]
+[[http://data.allie.dbcls.jp/images/CN_Allie3.png]]
 
 
 ## Content negotiation
