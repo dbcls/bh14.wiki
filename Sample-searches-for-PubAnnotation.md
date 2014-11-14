@@ -14,6 +14,10 @@ Arranged in order of complexity:
 
 Word: find all sentences containing the word "binds"
 
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/queryWord.png)
+
+![](http://compbio.ucdenver.edu/Hunter_lab/Cohen/screenshot11.png)
+
 Lemma: find all sentences containing any form of "bind"
 
 Term: find all sentences containing a Sequence Ontology annotation
