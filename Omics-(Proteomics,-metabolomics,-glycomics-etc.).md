@@ -4,7 +4,6 @@
 Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
          Hidetoshi Itaya  (celery@g-language.org)
 
- * introductory slide for wrap-up https://www.dropbox.com/s/dmcf9xl3j0lgb06/biohack.pdf?dl=0
 
    * Review of file standards for metabolomics data.
 
