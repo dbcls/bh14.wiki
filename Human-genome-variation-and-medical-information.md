@@ -119,6 +119,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 * Thomson Reuters GVDB (commercial) -- completion of RDFization in Tohoku Medical Megabank but revision is required. (Shigemoto-san, Takano-san, Soichi)
  * sharing current Ensembl variation schema: [https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit](https://docs.google.com/drawings/d/1rNMPYPZlWlIhbdhE6GdNrU5-g2F2YpA_wLLsipAzSNs/edit) -- variant-disease model is now missing.
  * [GVDB variation schema](https://docs.google.com/drawings/d/1dPQPktjwHrgJ9szVvVVL4hssNLeIphESrduCYhgmroc/edit?usp=sharing)
+ * [GVDB variation Graph (Phenotype)](https://docs.google.com/presentation/d/1tDJoffuG9XTWYBHy1pvMxgGj6ZSRxYEt85fV48V5mhA/edit?usp=sharing)
  * RDFization of Thomson Reuters GVDB
  * Usecase of RDF of Thomson Reuters GVDB
    * find shared variations among disease?<br>
