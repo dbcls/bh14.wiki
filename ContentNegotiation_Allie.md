@@ -1,7 +1,7 @@
 ### Overview
 
-We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]].
-(Allie is a search service for abbreviations and long forms utilized in the life science domain)
+We enable Content Negotiation for JSON-LD in [[Allie|http://allie.dbcls.jp]] 
+(Allie is a search service for abbreviations and long forms utilized in the life science domain) .
 
 [[D2RQ|https://github.com/d2rq/d2rq]] Surveying tools to RDFize data in RDB
 
