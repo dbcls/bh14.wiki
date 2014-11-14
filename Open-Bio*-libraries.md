@@ -19,19 +19,20 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
 
 # Biopython
 
-  * Done:
+  * Issues resolved or pull requests merged:
     * GitHub issue tracker triage (e.g. closing already resolved issues)
     * Cope with UniProt format changes https://github.com/biopython/biopython/issues/369
     * CodonAlign updates https://github.com/biopython/biopython/pull/417
     * KEGG REST API https://github.com/biopython/biopython/pull/152
     * Fixed dead link https://github.com/biopython/biopython/issues/404
     * reStructuredText docstrings https://github.com/biopython/biopython/pull/376
-    * PEP8 style conformance https://github.com/biopython/biopython/pull/414 https://github.com/biopython/biopython/pull/415 https://github.com/biopython/biopython/pull/417 https://github.com/biopython/biopython/pull/420 https://github.com/biopython/biopython/pull/422 https://github.com/biopython/biopython/pull/423 (etc?)
+    * PEP8 style conformance https://github.com/biopython/biopython/pull/414 https://github.com/biopython/biopython/pull/415 https://github.com/biopython/biopython/pull/417 https://github.com/biopython/biopython/pull/420 https://github.com/biopython/biopython/pull/422 https://github.com/biopython/biopython/pull/423 https://github.com/biopython/biopython/pull/427 (etc?)
     * BLAST+ wrapper update https://github.com/biopython/biopython/pull/328
     * BioSQL fix for mysql-connector-python v2 https://github.com/biopython/biopython/issues/370
     * Relative paths in sequence indexes https://github.com/biopython/biopython/pull/381
     * Split LaTeX file for Tutorial https://github.com/biopython/biopython/pull/419
     * MedLine parser fix for MESH terms https://github.com/biopython/biopython/issues/286
+    * URL problem with hevea documentation https://github.com/biopython/biopython/pull/426
   * Reviewed but not resolved:
     * Restriction Enzyme rewrite https://github.com/biopython/biopython/pull/268
     * NCBI Entrez elink https://github.com/biopython/biopython/issues/361
