@@ -188,6 +188,8 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
   * our results
     * sample data
        * https://drive.google.com/file/d/0B8kt8D1vgvi1MU5ycElJU2JIR1k/view?usp=sharing
+    * ongolog
+       * https://drive.google.com/file/d/0B8kt8D1vgvi1UlNBQVpYSVJ1UzA/view?usp=sharing
     * RDF schema diagram
        * https://drive.google.com/file/d/0B8kt8D1vgvi1SXh1OHNmX2VSWWM/view?usp=sharing
 
