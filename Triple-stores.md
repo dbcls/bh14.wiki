@@ -14,9 +14,9 @@ Hongyan
 *  federated SPARQL queries
 *  Bio2RDF
 
-Raoul & Francesco
+Raoul & Francesco & Simon
 
-*  on-the-fly RDF generation
+*  [On-The-Fly RDF converter for VCF files](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter)
 *  Sesame interfacing with a NoSQL database
 
 Thierry & Yasunori
