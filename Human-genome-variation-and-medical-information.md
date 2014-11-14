@@ -91,7 +91,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 * [H-InvDB](http://www.h-invitational.jp/) and converted to RDF
  * SPARQL end point: http://h-invitational.jp/sparql/hinv/ (dysfunctional)
  * https://kaigi.org/jsai/webprogram/2013/pdf/471.pdf
- current [OWL file](http://www.cloud.teu.ac.jp/public/BTF/murakamikh/index-pub.html) 
+ * current [OWL file](http://www.cloud.teu.ac.jp/public/BTF/murakamikh/index.html) 
 * [GEMINI](https://github.com/arq5x/gemini) -- a database framework that associates variant calls with many sources of variant annotations. The [variant table schema](http://gemini.readthedocs.org/en/latest/content/database_schema.html#the-variants-table) defines all of the associated annotations and [scripts automate the retrieval and preparation of these inputs](https://github.com/arq5x/gemini/tree/master/gemini/annotation_provenance).
 * Ensembl variation data definition is [here](http://asia.ensembl.org/info/genome/variation/index.html).  
  * ["source" comes from several databases](http://asia.ensembl.org/info/genome/variation/sources_documentation.html).  
