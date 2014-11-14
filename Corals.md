@@ -4,8 +4,7 @@ Back to [[ Other organisms (not Homo sapiens) metadata ]]
 
 ## Participants
 
-* Non-human organism group
-* Takeshi Kawashima, Michel, Robert
+* Non-human organism group (esp. Takeshi Kawashima, Michel, Robert)
 
 ## Aim
 Generate a linked semantic resource with information about corals, including
