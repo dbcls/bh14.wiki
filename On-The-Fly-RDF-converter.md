@@ -76,6 +76,8 @@ Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-ot
 * WebService (Sinatra)
 * WebApp (Sinatra)
 
+
+![](http://i.imgur.com/ZINMuXi.png)
 We have created also a Docker image to deploy the full working app easily. Just fetch the folders from the link below, which contains the Dockerfile and all the other required files to run an example.
 
 * [VCF-otf Docker](https://github.com/fstrozzi/dockerfiles/tree/master/VCFotf)
