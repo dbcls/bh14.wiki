@@ -104,7 +104,7 @@
   * Standardization of species names and compound names is needed.
   * Seeking for the case where insects enzymatically modify plant metabolites using this data source.
   * Preparing for the paper
-  * Link to SRA
+  * Link to SRA and PubChem?
 
 ## Ontology Mapping / Extension 
 (Jung-jae)
