@@ -160,6 +160,5 @@ Drug Space
 * D3 + ToMMo (Thomson Reuters data)
 * D3SPARQL + YummyData
 * D3SPARQL + GeoMap
-* D3 + FJQS Customaization
-* [Example = GVDB variation Graph (Phenotype)](https://docs.google.com/presentation/d/1tDJoffuG9XTWYBHy1pvMxgGj6ZSRxYEt85fV48V5mhA/edit?usp=sharing)
+* D3 + FJQS Customaization [Example = GVDB variation Graph (Phenotype)](https://docs.google.com/presentation/d/1tDJoffuG9XTWYBHy1pvMxgGj6ZSRxYEt85fV48V5mhA/edit?usp=sharing)
  
