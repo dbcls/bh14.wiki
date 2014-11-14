@@ -38,12 +38,14 @@ SAMEA712817
 
 ##Last Day
 We have converted DDBJ BioSample XML data to RDF.
+
 Example of original XML file
      
 
 Example of generated RDF file
      
 
-Most of objects are literal.
-We need to align these literal to some ontologies to clarify concepts of the data.
+Most of attributes are literal.
+
+We need to align these literal to some ontologies/vocabularies to clarify concepts of the attributes.
  
