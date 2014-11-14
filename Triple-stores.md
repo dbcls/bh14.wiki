@@ -26,7 +26,7 @@ Thierry & Yasunori
 
 Robert & Toyofumi, Yasunori
 
-*  [SPARQL on GMOD Chado] (Robert B)
+*  [SPARQL on GMOD Chado](JBrowse-on-Sparqlify-on-Chado) (Robert B)
 *  MEDLINE (Toyofumi)
 *  D2R mapping (relational database to RDF mapping) ( [[project page|D2RQ]], [D2RQ info. (in Japanese)](ttp://wiki.lifesciencedb.jp/mw/BH13.13/D2RQ))
 *  JBrowse on PubAnnotation (Robert B)
