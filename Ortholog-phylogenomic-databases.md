@@ -139,7 +139,7 @@ Semantic Web Integration Tool (SWIT)
 Now the RDF is stored in Virtuoso
 * -> test the SPARQL queries
 
-## 3. SPARQL and phylogenetic tree ##
+## 3. SPARQL queries for analyzing phylogenetic trees ##
 
 ![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny5.png)
 
@@ -355,7 +355,7 @@ FILTER(?gene1!=?gene2 && ?cluster3 != ?cluster4 ).
 }
 ```
 
-## 4. Search Interface ##
+## 4. Improvement of SPARQL querying interface ##
 * http://mbgd.nibb.ac.jp/sparql/
 * http://mbgd.nibb.ac.jp/sparql/editable/
 
