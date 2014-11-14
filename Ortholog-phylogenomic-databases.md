@@ -176,7 +176,7 @@ GROUP BY ?gene1
 ORDER BY asc(?gene1)
 
 ```
-![](http://miuras.inf.um.es/ontologies/swit/mapping.png)
+![](http://miuras.inf.um.es/ontologies/swit/query.png)
 
 
 Within species paralogs (using orthology ontology)
