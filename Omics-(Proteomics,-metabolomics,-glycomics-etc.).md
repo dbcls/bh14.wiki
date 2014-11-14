@@ -48,7 +48,6 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
 | ChEMBL        | EBI ChEMBL EP   | InChI Key         |
 | ChEMBL        | EBI ChEMBL EP   | SMILES            |
 | ChEMBL        | EBI ChEMBL EP   | Molecular Formula |
-| ChEBI         | EBI Reactome EP | Reactome Pathway  |
 | ChEBI         | MetaCyc API     | MetaCyc Compound  |
 
   * Things to do
