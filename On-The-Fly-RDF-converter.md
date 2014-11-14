@@ -75,7 +75,14 @@ WHERE {
 
 Everything is on GitHub [bio-sparql-otf](https://github.com/helios/bio-sparql-otf)
 * API
+* CLI 
+~~~
+jruby ruby-otf-vcf.rb Homo_sapiens.vcf.gz query.sparql query_parameters.sparql config.yml
+~~~
 * WebService (Sinatra)
+~~~
+jruby endpoint.rb example.vcf.gz query_parameters.sparql config.yml
+~~~
 * WebApp (Sinatra)
 
 
@@ -118,3 +125,8 @@ SELECT * WHERE {
 
 
 ~~~
+
+# Further work
+* Support complex SPARQL queries
+* Scalability (we want to serve many files concurrently)
+* Support multiple strategies to query data (hybrid/smart indexing systems)
