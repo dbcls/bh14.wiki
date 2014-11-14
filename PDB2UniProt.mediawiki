@@ -9,7 +9,7 @@ PDBe's [http://www.ebi.ac.uk/pdbe/docs/sifts/ SIFTS] uses author-based residue n
 
 This problem of SIFTS makes it impossible to convert SIFTS XML files into RDF by XSLT. So what I did were:
 # Ask the SIFTS developer to include the PDBx/mmCIF-based numbering scheme.
-# Write an [http://caml.inria.org OCaml] code to parse the contents of SIFTS and convert them "manually" into wwPDB/RDF-compatible format.
+# Write an [http://caml.inria.fr OCaml] code to parse the contents of SIFTS and convert them "manually" into wwPDB/RDF-compatible format.
 
 ==== Residue-wise meta data are currently omitted in wwPDB/RDF ====
 Since PDBx/mmCIF categories for residue-wise annotations such as [http://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v40.dic/Categories/pdbx_poly_seq_scheme.html pdbx_poly_seq_scheme] and [http://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v40.dic/Categories/entity_poly_seq.html entity_poly_seq] contain a lot of items of little usefulness, they are not included in the current wwPDB/RDF. But with PDB-UniProt mapping, they can be useful. 
