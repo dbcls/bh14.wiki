@@ -121,7 +121,8 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
  * [GVDB variation schema](https://docs.google.com/drawings/d/1dPQPktjwHrgJ9szVvVVL4hssNLeIphESrduCYhgmroc/edit?usp=sharing)
  * RDFization of Thomson Reuters GVDB
  * Usecase of RDF of Thomson Reuters GVDB
-   * find shared variations among disease?
+   * find shared variations among disease? -> 8 shared variations were found by using part of Thomson Reuters GVDB RDF and SPARQL.
+   * find related variations from specific disease? -> 53 variations which is related to specific disease were found.
 
 ## Representation of clinically-relevant concepts
 
