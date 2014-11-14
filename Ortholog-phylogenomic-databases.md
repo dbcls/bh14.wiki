@@ -100,7 +100,7 @@ CDAO provides classes for representing EvolutionaryChanges: speciation and gene 
 RO provides a standardized set of properties.
 SIO provides classes for representing genes, proteins, databases.
 
-Core classes of the orthology ontology [(OWL file)](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
+Core entities of the orthology ontology [(OWL file)](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
 
 ```
 orthology:HierarchicalClusteringTree subClassOf cdao:RootedTree
@@ -234,7 +234,7 @@ FILTER( ?cluster3 != ?cluster4 ).
 * http://mbgd.nibb.ac.jp/sparql/editable/
 
 ## 5. Summary of the results ##
-* Alignment Ortho and OGO, which were the ontologies used to represent RDF datasets so far
+* Alignment of Ortho and OGO, which were the ontologies used to represent RDF datasets so far
 * Definition of the core concepts of the common orthology ontology
 * Definition of the mappings from OrthoXML to the orthology ontology
 * Test and evaluation of sample OrthoXML files and automatic creation of RDF datasets in Virtuoso
