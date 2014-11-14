@@ -3,7 +3,7 @@
 ## Links ##
 * [Quest for Orthologs] (http://questfororthologs.org)
 
-## 1. Review and alignment of existing ontologies ##
+## 1.Review and alignment of existing ontologies ##
 
 * [OGO](http://miuras.inf.um.es/~ogo/)
  * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
