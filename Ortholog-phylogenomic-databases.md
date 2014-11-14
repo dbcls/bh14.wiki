@@ -33,6 +33,15 @@
 
 ### Mappings ###
 
+1. Build the orthology ontology on top of existing ontologies.
+2. Define global queries for getting orthologs and paralogs using the orthology ontology
+3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
+
+CDAO provides classes for representing Trees, which have Nodes and Edges.
+CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
+RO provides a standardized set of properties.
+SIO provides classes for representing genes, proteins, databases.
+
 #### From OrthO to OGO ####
 ```
 orth:OrthologGroup owl:equivalentClass ogo:Cluster .
@@ -107,16 +116,6 @@ orthology:ParalogsCluster subClassOf (orthology:HomologsCluster and has only cda
 orthology:OrthologsCluster subClassOf (orthology:HomologsCluster and has only cdao:speciation)
 sio:SIO_10135 subClassOf ro:RO_0002162 only taxonomy:NCBI_1 ** in taxon
 ```
-
-### Workplan ###
-1. Build the orthology ontology on top of existing ontologies.
-2. Define global queries for getting orthologs and paralogs using the orthology ontology
-3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
-
-CDAO provides classes for representing Trees, which have Nodes and Edges.
-CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
-RO provides a standardized set of properties.
-SIO provides classes for representing genes, proteins, databases.
 
 ## 2. XML and RDF representation of ortholog datasets ##
 
