@@ -35,6 +35,8 @@ Members: Kazuharu Arakawa (gaou@sfc.keio.ac.jp)
       * SMILES
       * Molecular Formula
 
+  * Table of ID conversion/annotation schemes:
+
 | Origin        | Service         | Destination       |
 |---------------|-----------------|-------------------|
 | KEGG Compound | KEGG REST API   | KEGG BRITE        |
