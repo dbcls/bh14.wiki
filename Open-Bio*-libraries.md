@@ -32,6 +32,12 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
     * FALDO RDF from locations https://github.com/biopython/biopython/pull/346
     * Merging pure Python SAM/BAM branch https://github.com/peterjc/biopython/tree/SamBam2014a
 
+# G-Links: ID conversion service
+  * http://link.g-language.org
+    * Example: http://link.g-language.org/BRCA1_HUMAN
+  * Manuscript submitted! https://dl.dropboxusercontent.com/u/429864/submitted.png
+  * Acknowledgements https://dl.dropboxusercontent.com/u/429864/acknowledgements.png
+
 # G-language Genome Analysis Environment
   * Version 1.9.0 relased! (14.Nov.14th) http://www.g-language.org/wiki/changelog
     * 2.5 yr since the previous release … (v.1.8.13, 11.Apr.29)
@@ -47,4 +53,3 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
            * Both is continuous: Shows correlation matrix
         * For more array references:
            * All data is continuous: Shows correlation matrix
-
