@@ -17,6 +17,7 @@ Metadata accompanying to the rock samples, isotope analyses, etc.
 Example: Specimens excavated from ruins, tombs, etc.
 
 **DONE:** Listing example metadata category to describe them.
+
 **TODO:** Making example datasets
 
 [[museomics]]
