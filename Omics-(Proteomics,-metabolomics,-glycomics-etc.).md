@@ -108,7 +108,17 @@ https://dl.dropboxusercontent.com/u/429864/3dplot.png
       -> Working in first version of PRIDE2RDF
 
       -> PRIDE RDF in Virtuoso server (http://data.togotable.dbcls.jp/sparql)
- 
+       -> PRIDE RDF in Virtuoso server (http://data.togotable.dbcls.jp/sparql)
+
+Example SPARQL query: identified proteins in an experiment
+ ```
+SELECT ?protein
+WHERE {
+<http://www.ebi.ac.uk/pride/archive/projects/PXD001328/assays/39777> ?p ?o . 
+?o <http://www.ebi.ac.uk/pride/rdf/accession> ?protein .
+}
+LIMIT 10
+ ```
 
 # Discussions about new PROJECt The proteomics expression database project:
   https://docs.google.com/document/d/1mRW3U3k_cHHMvc6CZJljzfWeA1lpMUU4Ppa-pZOMtIw/edit?usp=sharing
