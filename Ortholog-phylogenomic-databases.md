@@ -24,7 +24,7 @@
 * [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
 * [COG Analysis Ontology](http://bioportal.bioontology.org/ontologies/CAO)
 
-### Automatic alignment of ontologies ###
+### Automatic alignment ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
 ### Mappings ###
