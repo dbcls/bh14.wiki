@@ -108,7 +108,6 @@ https://dl.dropboxusercontent.com/u/429864/3dplot.png
       -> Working in first version of PRIDE2RDF
 
       -> PRIDE RDF in Virtuoso server (http://data.togotable.dbcls.jp/sparql)
-       -> PRIDE RDF in Virtuoso server (http://data.togotable.dbcls.jp/sparql)
 
 Example SPARQL query: identified proteins in an experiment
  ```
