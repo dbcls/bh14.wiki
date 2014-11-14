@@ -129,7 +129,7 @@ FILTER(!bound(?parent))
     * Confirm the patterns and correspondence ID.
     * IDs shown below are the example.
 
-![hierarchy between ID](http://www.fastpic.jp/images.php?file=4537988354.png)
+![hierarchy between ID](http://www.fastpic.jp/images.php?file=7276441772.png)
 
  * Added dcterms:hasVersion "2010" and bf:classification  "three-character_categories" to all three digits data.
 ```
