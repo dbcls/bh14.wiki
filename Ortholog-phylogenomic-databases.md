@@ -42,23 +42,6 @@
 
 ### Manual alignment ###
 
-#### Core entities of the orthology ontology ####
-* [orthology.owl](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
-
-```
-orthology:HierarchicalClusteringTree subClassOf cdao:RootedTree
-orthology:HierarchicalGeneTree subClassOf (orthology:HierarchicalClusteringTree and has only orthology:GeneTreeNode)
-orthology:OrthologyGene equivalentTo sio:SIO_10100 ** dna_gene
-orthology:hasHomologous subPropertyOf ro:BFO_0000051 ** has part 
-orthology:isHomolog subProperty of ro:BFO_0000050 ** part of
-orthology:OrthologyGene subClass of cdao:CDAO_0000138
-orthology:GeneTreeNode subClassOf orthology:hasHomologous only orthology:GeneTreeNode
-orthology:HomologsCluster subClassOf (orthology:GeneTreeNode and has only cdao:cladogeneticChanges)
-orthology:ParalogsCluster subClassOf (orthology:HomologsCluster and has only cdao:geneDuplication)
-orthology:OrthologsCluster subClassOf (orthology:HomologsCluster and has only cdao:speciation)
-sio:SIO_10135 subClassOf ro:RO_0002162 only taxonomy:NCBI_1 ** in taxon
-```
-
 #### From OGO to orthology  ####
 ```
 * ogo:HomologousCluster subClassOf orthology:HomologsCluster
@@ -115,6 +98,23 @@ ro:RO_HOM0000011 # owl:ObjectProperty "in paralogy relation with"
 ro:RO_HOM0000020 # owl:ObjectProperty "in 1 to 1 orthology relation with" pairwise relation
 ro:RO_HOM0000036 # owl:ObjectProperty "in many to many homology relation with" pairwise relation, historical homology that involves two members of a larger set of homologs.
 ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" pairwise relation, Orthology that involves two genes that experienced duplications more recent than the species split that created them..
+```
+
+### Core entities of the orthology ontology ###
+* [orthology.owl](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
+
+```
+orthology:HierarchicalClusteringTree subClassOf cdao:RootedTree
+orthology:HierarchicalGeneTree subClassOf (orthology:HierarchicalClusteringTree and has only orthology:GeneTreeNode)
+orthology:OrthologyGene equivalentTo sio:SIO_10100 ** dna_gene
+orthology:hasHomologous subPropertyOf ro:BFO_0000051 ** has part 
+orthology:isHomolog subProperty of ro:BFO_0000050 ** part of
+orthology:OrthologyGene subClass of cdao:CDAO_0000138
+orthology:GeneTreeNode subClassOf orthology:hasHomologous only orthology:GeneTreeNode
+orthology:HomologsCluster subClassOf (orthology:GeneTreeNode and has only cdao:cladogeneticChanges)
+orthology:ParalogsCluster subClassOf (orthology:HomologsCluster and has only cdao:geneDuplication)
+orthology:OrthologsCluster subClassOf (orthology:HomologsCluster and has only cdao:speciation)
+sio:SIO_10135 subClassOf ro:RO_0002162 only taxonomy:NCBI_1 ** in taxon
 ```
 
 ## 2. XML and RDF representation of ortholog datasets ##
