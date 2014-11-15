@@ -8,7 +8,7 @@ Post BioHackathon 2014 meeting will be held in DBCLS on Nov 15th.
 * Sarala Wimalaratne
 * Leyla Garcia
 
-## Topics
+## Tentative topics
 
 * Future collaborations
 * Documentation on RDF apps
