@@ -14,9 +14,9 @@
 
 ## 1. Alignment and integration of related ontologies ##
 
-1) Build the orthology ontology on top of existing ontologies.
-2) Define global queries for getting orthologs and paralogs using the orthology ontology
-3) Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
+1. Build the orthology ontology on top of existing ontologies.
+2. Define global queries for getting orthologs and paralogs using the orthology ontology
+3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
 
 ### Ontologies ###
 * [OGO](http://miuras.inf.um.es/~ogo/)
