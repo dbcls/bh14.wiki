@@ -27,15 +27,15 @@
  * [orth.owl](http://mbgd.genome.ad.jp/owl/orth.owl)
 * [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
  * CDAO provides classes for representing Trees, which have Nodes and Edges. CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
-* [SO](http://bioportal.bioontology.org/ontologies/SO)
-* [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
-* [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
-* [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM) ==> Not clear if the concepts do not refer only to pairwise relations.
 * [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
+ * RO provides a standardized set of properties.
+* [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
+ * SIO provides classes for representing genes, proteins, databases.
+* [SO](http://bioportal.bioontology.org/ontologies/SO)
+* [Homology Ontology](http://bioportal.bioontology.org/ontologies/HOM) ==> Not clear if the concepts do not refer only to pairwise relations.
+* [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
 * [COG Analysis Ontology](http://bioportal.bioontology.org/ontologies/CAO)
 
-RO provides a standardized set of properties.
-SIO provides classes for representing genes, proteins, databases.
 
 ### Automatic alignment ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
