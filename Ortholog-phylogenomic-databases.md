@@ -36,12 +36,12 @@
 ### Automatic alignment ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
-### Mappings ###
-
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
 RO provides a standardized set of properties.
 SIO provides classes for representing genes, proteins, databases.
+
+### Manual alignment ###
 
 #### Core entities of the orthology ontology ####
 * [orthology.owl](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
