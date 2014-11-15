@@ -14,6 +14,10 @@
 
 ## 1. Alignment and integration of related ontologies ##
 
+1) Build the orthology ontology on top of existing ontologies.
+2) Define global queries for getting orthologs and paralogs using the orthology ontology
+3) Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
+
 ### Ontologies ###
 * [OGO](http://miuras.inf.um.es/~ogo/)
  * [OGO.owl](http://sele.inf.um.es/swit/ortho/OGO.owl)
@@ -31,10 +35,6 @@
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
 ### Mappings ###
-
-1. Build the orthology ontology on top of existing ontologies.
-2. Define global queries for getting orthologs and paralogs using the orthology ontology
-3. Test the queries on the aligned OGO and Ortho ontologies to the orthology ontology
 
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
