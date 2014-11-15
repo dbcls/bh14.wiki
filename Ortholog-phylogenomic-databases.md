@@ -33,13 +33,13 @@
 * [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
 * [COG Analysis Ontology](http://bioportal.bioontology.org/ontologies/CAO)
 
-### Automatic alignment ###
-[Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
-
 CDAO provides classes for representing Trees, which have Nodes and Edges.
 CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
 RO provides a standardized set of properties.
 SIO provides classes for representing genes, proteins, databases.
+
+### Automatic alignment ###
+[Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
 ### Manual alignment ###
 
