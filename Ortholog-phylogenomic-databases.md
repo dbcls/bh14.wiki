@@ -26,6 +26,7 @@
 * [Ortholog Ontology (OrthO)](http://mbgd.genome.ad.jp/ontology/)
  * [orth.owl](http://mbgd.genome.ad.jp/owl/orth.owl)
 * [Comparative Data Analysis Ontology (CDAO)](http://bioportal.bioontology.org/ontologies/CDAO)
+* CDAO provides classes for representing Trees, which have Nodes and Edges. CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
 * [SO](http://bioportal.bioontology.org/ontologies/SO)
 * [SIO](https://code.google.com/p/semanticscience/wiki/SIO)
 * [National Cancer Institute Thesaurus (NCIT)](http://bioportal.bioontology.org/ontologies/NCIT)
@@ -33,8 +34,6 @@
 * [Relations Ontology](https://code.google.com/p/obo-relations/) ==> It includes the concepts from HOM as properties.
 * [COG Analysis Ontology](http://bioportal.bioontology.org/ontologies/CAO)
 
-CDAO provides classes for representing Trees, which have Nodes and Edges.
-CDAO provides classes for representing EvolutionaryChanges: speciation and gene duplication.
 RO provides a standardized set of properties.
 SIO provides classes for representing genes, proteins, databases.
 
