@@ -12,7 +12,9 @@ Thanks to your strategy and moderation of the google document. The process was d
 (Peter Cock): You're right someone out there would be fascinated to study the dynamics of a BioHackathon. We had a student from [James Herbsleb](http://www.herbsleb.org)'s group join as at the [BOSC 2014 Codefest](http://www.open-bio.org/wiki/Codefest_2014) to study this (with video, questionnaires, etc) at a much smaller meeting but also self organising.
 
 # Hackathon room
-(Kazuharu Arakawa): It was really nice to be able to use the Hackathon room 24h, with liquorthon in the same room. Network connection was also excellent. 
+(Kazuharu Arakawa): It was really nice to be able to use the Hackathon room 24h, with liquorthon in the same room. Network connection was also excellent.
+
+(Peter Cock): Yes, the organisers did a great job with the internet access (high speed optical fibre internet via the hotel, plus multiple wifi routers). Also there was no problem with electrical power (nicely laid out extension cables to all the desks).
 
 # Location
 
