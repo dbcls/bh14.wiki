@@ -4,7 +4,7 @@
  
 #Before adding your rule:#
 
-**Everybody** is invited to edit this page and add comments on this page. By the end of this week (**14th of Nov 2014**) we will narrow down the list to 10 rules.
+**Everybody** is invited to edit this page and add comments on this page. We expect to finish soon the edition of this document.
 
 * Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF (do not forget to add your name/contact details!)
 * We aim at publishing these rules in PLoS CB
