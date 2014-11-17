@@ -103,7 +103,7 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 
 JM: So these articles are intended for a general audience but specific to the topic in hand. Anything which can generally apply such as get funding to keep it going or don't let the API go down are out of scope/na for the article; this applies to all resources (even if sparql endpoints are one of the worst offenders). 
 
-LJGC: Not sure about rule 7. This is not particular for RDF data publication but for any data publication. It actually comes before publishing, when you are designing you data model.
+LJGC: Not sure about rule 7. This is not particular for RDF data publication but for any data publication. It actually comes before publishing, when you are designing you data model. JB: not sure about rule 7 either due to practical reasons -- how would you test & validate a dataset? Check RDF syntax (note that Turtle, N-triples and N-quads have subtle differences)? Checking a data model (should be done before publishing, as LJGC noted)? The latter is particularly tricky (Bio2RDF pushes corrections occasionally, i.e. would it fail #7? PubChemRDF required talking to Evan about validity, because I could swear there was an error, but it turned out to be a deliberate design choice -- how would that be dealt with #7?)
 
 * provide a VoID dataset description 
  -> see HCLS profile
