@@ -99,7 +99,7 @@ ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" 
 ### Automatic alignment ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
-Alignment against 234 among 402 BioPortal ontologies, which are in owl formats.
+234 among 402 BioPortal ontologies, which are in owl formats.
 
 Alignment between OGO.owl and BioPortal ontologies
 ```
