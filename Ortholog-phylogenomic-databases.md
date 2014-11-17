@@ -99,6 +99,34 @@ ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" 
 ### Automatic alignment ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
+234 among 402 BioPortal ontologies were downloaded, which are in owl formats.
+
+Automatic alignment between OGO.owl and BioPortal ontologies
+```
+Defense mechanisms ['RH-MESH:Defense Mechanisms']
+Cellular Process ['CBO:CellProcess', 'EFO:cellular process', 'GRO:cellular process', 'NCIT:Cellular Process', 'NEMO:cellular_process', 'NIFSUBCELL:Cell Process', 'NPO:cellular process', 'OBI:cellular process', 'SAO:Cell Process']
+Lipid metabolism ['ADO:Lipid metabolism', 'ATOL:lipid metabolism', 'NCIT:Lipid Metabolism', 'RH-MESH:Lipid Metabolism']
+Transcription ['GRO:transcription', 'HINO:Transcription', 'HIVO004:Transcription', 'INO:gene transcription', 'NCIT:Transcription', 'NPO:transcription', 'PHARE:transcript', 'RH-MESH:Transcription, Genetic', 'SIO:transcription', 'SO:transcript', 'SYN:transcript']
+Information storage and processing ['CSEO:Storage', 'ICO:storage', 'NCIT:Storage', 'OBI:storage', 'SYN:Storage']
+Cytoskeleton ['ADO:cytoskeleton', 'EFO:cytoskeleton', 'NCIT:Cytoskeleton', 'RB:cytoskeleton', 'RH-MESH:Cytoskeleton', 'SYN:Cytoskeleton']
+Gene ['ADO:gene', 'BDO:Gene', 'BT:gene', 'CAO:gene', 'CSEO:gene', 'EFO:gene', 'GRO:gene', 'HIVO004:Gene', 'HRDO:gene', 'MHC:gene', 'NCIT:Gene', 'NEOMARK3:Gene', 'OGG:gene', 'ONSTR:gene', 'ORDO:gene', 'PHARE:gene', 'PMA:Genes', 'RB:gene', 'RH-MESH:Genes', 'SIO:gene', 'SO:gene', 'SYN:gene', 'TMO:gene']
+Nuclear structure ['NCIT:Nuclear Structure', 'SYN:Nuclear Structure']
+Metabolism ['ATOL:metabolism ', 'HINO:Metabolism', 'IFAR:Metabolic', 'NCIT:Metabolism', 'NPO:metabolic process', 'ONSTR:metabolic process', 'PHARE:metabolism', 'PMA:Metabolism', 'RH-MESH:Metabolism', 'SIO:metabolism', 'SSE:Metabolic']
+Extracellular structures ['NCIT:Extracellular Structure', 'NIFSUBCELL:Extracellular Structure', 'SAO:Extracellular Structure', 'SYN:Extracellular Structure’]
+```
+
+Automatic alignment between orth.owl and BioPortal ontologies
+```
+orth:Resource ['CANCO:Resources', 'ECG:Resource', 'PTSDO:health resources']
+orth:Transcript ['GRO:transcript', 'HIVO004:Transcription', 'NCIT:Transcript', 'NPO:transcription', 'PHARE:transcript', 'SIO:transcription', 'SO:transcript', 'SYN:transcript']
+orth:Taxon ['BCO:Taxon', 'BIOMO:Taxon', 'NCIT:Taxon']
+orth:Dataset ['BIRNLEX:Data set', 'CANCO:Dataset', 'CAO:data set', 'DDI:data set', 'EFO:data set', 'IAO:data set', 'NCIT:Data Set', 'NEMO:data_set', 'OBCS:data set', 'OBI:data set', 'OBIWS:data set', 'ONSTR:data set', 'RH-MESH:Dataset', 'SIO:data set']
+orth:Group ['ERO:group', 'GPML:Group', 'NCIT:Group', 'NPO:group', 'suicideo:Group', 'SuicidO:group']
+orth:Protein ['ADO:protein', 'BCO:protein', 'BDO:Protein', 'BIRNLEX:Protein', 'CANCO:Protein', 'CAO:protein', 'CSEO:Protein\n', 'EFO:protein', 'ERO:protein sequencing ', 'GFVO:Protein Sequence', 'GRO:protein', 'HIVO004:Protein', 'MHC:protein', 'NCIT:Protein', 'NPO:protein', 'OBI:protein', 'ONSTR:protein', 'PHARE:protein', 'RB:protein', 'RH-MESH:Proteins', 'SAO:Protein', 'SIO:protein', 'SYN:protein', 'TMO:protein']
+orth:Gene ['ADO:gene', 'BDO:Gene', 'BT:gene', 'CAO:gene', 'CSEO:gene', 'EFO:gene', 'GRO:gene', 'HIVO004:Gene', 'HRDO:gene', 'MHC:gene', 'NCIT:Gene', 'NEOMARK3:Gene', 'OGG:gene', 'ONSTR:gene', 'ORDO:gene', 'PHARE:gene', 'PMA:Genes', 'RB:gene', 'RH-MESH:Genes', 'SIO:gene', 'SO:gene', 'SYN:gene', 'TMO:gene']
+orth:Organism ['ATOL:organ\xc2\xb0\xc2\xb0\xc2\xb0', 'BCO:organization', 'BDO:Organ', 'BIRNLEX:Organism', 'BT:organ', 'CANCO:Organism', 'CAO:organism', 'CPRO:organism', 'CSEO:Organism', 'ECG:Organ', 'EFO:organism', 'ERO:organism', 'GRO:organism', 'HIVO004:OrganOfBody', 'ICO:organism', 'MEO:organ', 'MHC:organism', 'NCIT:Organism', 'NPO:organic', 'OBCS:organism', 'OBI:organism', 'OBIWS:organism', 'OBOE-SBC:Organism', 'OGG:organism', 'OMRSE:organism', 'ONSTR:Organ', 'OPL:organism', 'PHARE:organism', 'PROVO:Organization', 'RB:organ', 'RH-MESH:Organizations', 'ROLEO:organizer', 'SDO:organism', 'SIO:organism', 'SYN:organism', 'TMO:organism']
+```
+
 ### Core entities of the orthology ontology ###
 * [orthology.owl](http://miuras.inf.um.es/ontologies/swit/orthology.owl)
 
