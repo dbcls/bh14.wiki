@@ -99,9 +99,9 @@ ro:RO_HOM0000048 # owl:ObjectProperty "in many to many orthology relation with" 
 ### Automatic alignment ###
 [Biomedical Ontologies Alignment Technique (BOAT)] (http://www.sciencedirect.com/science/article/pii/S1532046411001985)
 
-234 among 402 BioPortal ontologies were downloaded, which are in owl formats.
+Alignment against 234 among 402 BioPortal ontologies, which are in owl formats.
 
-Automatic alignment between OGO.owl and BioPortal ontologies
+Alignment between OGO.owl and BioPortal ontologies
 ```
 Defense mechanisms ['RH-MESH:Defense Mechanisms']
 Cellular Process ['CBO:CellProcess', 'EFO:cellular process', 'GRO:cellular process', 'NCIT:Cellular Process', 'NEMO:cellular_process', 'NIFSUBCELL:Cell Process', 'NPO:cellular process', 'OBI:cellular process', 'SAO:Cell Process']
@@ -115,7 +115,7 @@ Metabolism ['ATOL:metabolism ', 'HINO:Metabolism', 'IFAR:Metabolic', 'NCIT:Metab
 Extracellular structures ['NCIT:Extracellular Structure', 'NIFSUBCELL:Extracellular Structure', 'SAO:Extracellular Structure', 'SYN:Extracellular Structure’]
 ```
 
-Automatic alignment between orth.owl and BioPortal ontologies
+Alignment between orth.owl and BioPortal ontologies
 ```
 orth:Resource ['CANCO:Resources', 'ECG:Resource', 'PTSDO:health resources']
 orth:Transcript ['GRO:transcript', 'HIVO004:Transcription', 'NCIT:Transcript', 'NPO:transcription', 'PHARE:transcript', 'SIO:transcription', 'SO:transcript', 'SYN:transcript']
