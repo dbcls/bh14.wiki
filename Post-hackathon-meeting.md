@@ -7,6 +7,7 @@ Post BioHackathon 2014 meeting will be held in DBCLS on Nov 15th.
 * Raoul Bonnal
 * Sarala Wimalaratne
 * Leyla Garcia
+* Atsuko Yamaguchi
 
 ## Tentative agenda
 
