@@ -47,8 +47,7 @@ Miscellaneous work on Open Bioinformatics Libraries, including:
 # G-Links: ID conversion service
   * http://link.g-language.org
     * Example: http://link.g-language.org/BRCA1_HUMAN
-  * Manuscript submitted! https://dl.dropboxusercontent.com/u/429864/submitted.png
-  * Acknowledgements https://dl.dropboxusercontent.com/u/429864/acknowledgements.png
+  * Manuscript submitted! http://f1000research.com/articles/3-285/v1
 
 # G-language Genome Analysis Environment
   * Version 1.9.0 relased! (14.Nov.14th) http://www.g-language.org/wiki/changelog
