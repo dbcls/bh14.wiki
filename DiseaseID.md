@@ -226,7 +226,6 @@ FILTER (STRLEN(?parentid) = 9 )
   * Check the missing rdfs:subClassOf.
     * Complemented the data.
 ![Schema Image](https://docs.google.com/drawings/d/1vJs907QouxSgx1FXwaeDbOdeUi0Ltais16BRrB0PWD0/pub?w=960&h=720)
-
 ### Future work
   * Integrate ICD-10 RDF and experimental Data.
   * Report BioPortal and share the results.
