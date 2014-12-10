@@ -4,7 +4,7 @@
  
 #Before adding your rule:#
 
-**Everybody** is invited to edit this page and add comments on this page. We expect to finish soon the edition of this document.
+**Everybody** is invited to edit this page and add comments on this page. We expect to finish soon (after new year) the edition of this document.
 
 * Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF (do not forget to add your name/contact details!)
 * We aim at publishing these rules in PLoS CB
@@ -30,11 +30,11 @@ Linked Data has become one of the many standard ways of sharing biological data 
 
 * **5 Link to other datasets by using their URIs (and don't make your own!)** We all love to create our own identifiers for various reasons and we are always able to find excellent excuses to do it so; however, this selfish behaviour should be stopped. Adding new identifiers pollutes the RDF space. If you have already released such type of identifiers, clean your data in the next release. (May be some guidelines for this as well - For example, canonical URIs should be used when existing databases, already provide stable URIs. In cases where no canonical URIs are provided by external resources, the Identifiers.org registry of scientific identifiers should be used to provide a referencing URI.)
 
-* **6 Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before.
+* **6 Communicate your data release cycle properly.** If possible, fix a release schedule so your users will know when to expect changes. Data model updates are inevitable, as the world evolves, so will your model and data; however, try as much as possible to keep your model stable. Whenever a new release introduces changes in your dataset model, make sure to communicate in advanced those changes, at least one release before. [suggest release tools]
 
 * **7 Test and validate your dataset to ensure the new version will not break!** As a data provider, you are expected to regularly produce new versions of your data. Your data consumers will typically have established infrastructures making use of your data (e.g., annotation pipelines). They will not be happy if the latest version of the data includes changes which break their systems. A set of queries and the expected results should be provided to minimise such an impact on your users systems. When you extend your dataset, always make sure that the original use-cases are still supported: your user-base will center around these use-cases! You do not want to break your users' production pipelines and lose consumers, do you? Also, you should validate RDF files to ensure the users use it without getting errors** Before releasing publicly your RDF data, make sure it passed your tests so that users don't get angry by discovering inconsistent RDF. Validation should not only involve syntactical checks but also semantic checks.
 
-* **8 Define the scope of your dataset and the use-cases it should support** Data consumers expect a description of the scope and coverage of your data, it should be explicitly stated which domain and subdomains your data relates to. Use-cases complement such description and make the scope even clearer.
+* **8 Define the scope of your dataset and the use-cases it should support** Data consumers expect a description of the scope and coverage of your data, it should be explicitly stated which domain and subdomains your data relates to. Use-cases complement such description and make the scope even clearer. [give examples of scopes and use cases]
 
 * **9 Provide a license and a way to cite your resource** It has to be clear how your data could be used . Also, you might be interested in getting recognition about your work, so a way to cite it will be great to have (either a publication, url in sourceforge, GitHub supported DOI, etc.)
 
