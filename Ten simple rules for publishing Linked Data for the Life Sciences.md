@@ -1,6 +1,6 @@
 **Tentative title:** _Ten simple rules for publishing Linked Data for the Life Sciences_
 
-**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, Sarala Wimalaratne, ..., ..., Tim Lee-Berners (not to be confused with Sir Tim Berners-Lee)
+**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, Sarala Wimalaratne, Michel Dumontier, ..., ..., Tim Lee-Berners (not to be confused with Sir Tim Berners-Lee)
  
 #Before adding your rule:#
 
