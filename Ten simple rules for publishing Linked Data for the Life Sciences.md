@@ -239,6 +239,7 @@ In our experience, triple store servers and web applications for linked data ten
 
 
 **Engage the community**
+
 In most cases, life science linked data are interesting to a varied community of users and potential users, which includes software developers, bioinformaticians, and providers of related data sets. Collaborating with such community before publishing your data greatly help in defining highly sought-after use cases and best ways to model the data. Keeping to engage with them after publication allows for your data to have maximal visibility and be credited for their usefulness in development of applications, as well as research and data analysis activities. All of this, in turn, inspires improvements and extensions, closing a positive feedback loop, which everyone can benefit from. Needless to say, that is also a good strategy to pursue funding opportunities and keeping your linked data sets thriving. In addition to traditional dissemination activities, hackathons[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4255748/, http://www.biomedcentral.com/content/pdf/2041-1480-5-5.pdf, http://link.springer.com/article/10.1186/2041-1480-4-6], interactive workshops[http://tinyurl.com/m3pe58p] and interest groups are examples of how such engagement can happen.
 
 
