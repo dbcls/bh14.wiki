@@ -226,6 +226,21 @@ Yasset's ideas:
 
  ->  One example (http://www.ploscollections.org/article/fetchObject.action?uri=info%3Adoi%2F10.1371%2Fjournal.pcbi.1003285&representation=PDF) 
 
+***
+A couple of points by Marco Brandizi, EBI-EMBL (brandizi _a_t ebi_ ac uk)
+
+**Aim at offering production-level Linked Data**
+  
+Although things are changing, the semantic web is still perceived as related to academia and not mature enough for ‘real’, widely used applications, wether this is for providing public services or in the commercial domain. While unfortunately this is still partially true [http://link.springer.com/chapter/10.1007/978-3-642-41338-4_18], it is definitely possible to offer quality services about linked data.
+
+In addition to keep testing quality and consistency of data themselves (see point 7), ensure you have efficient-enough SPARQL endpoints with an high percentage of uptime. As it is common for web applications, both performance and availability can be improved by redundant architectures, such as cluster or cloud systems. Service availability can be monitored with well-established web monitoring tools, such as Nagios [http://www.nagios.org/], or Zabbix [http://www.zabbix.com/]. Such tools can be specifically configured to check the results returned by SPARQL ASK queries, so that it is possible to monitor data integrity as well, which is particularly important after data updates. 
+
+In our experience, triple store servers and web applications for linked data tend to have memory leaks and software crashes more often than other types of service applications. For that reason, it is important to have automatic procedures in place that promptly restart dead and hung-up servers. You should also notice that one cause of these problems is the flexibility that SPARQL gives to potentially many users of your services. In fact, complex queries, or queries returning a big amount of results can challenge endpoints and working with your triple store’s configuration, to introduce limits on what the end user can do and how much data he or she can get back from a query might be a reasonable strategy to protect your services. That is particularly relevant to the life science domain, which often involves big and complex data sets, both at instance and ontology class levels [http://link.springer.com/chapter/10.1007/978-3-642-35173-0_12].
+
+
+**Engage the community**
+In most cases, life science linked data are interesting to a varied community of users and potential users, which includes software developers, bioinformaticians, and providers of related data sets. Collaborating with such community before publishing your data greatly help in defining highly sought-after use cases and best ways to model the data. Keeping to engage with them after publication allows for your data to have maximal visibility and be credited for their usefulness in development of applications, as well as research and data analysis activities. All of this, in turn, inspires improvements and extensions, closing a positive feedback loop, which everyone can benefit from. Needless to say, that is also a good strategy to pursue funding opportunities and keeping your linked data sets thriving. In addition to traditional dissemination activities, hackathons[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4255748/, http://www.biomedcentral.com/content/pdf/2041-1480-5-5.pdf, http://link.springer.com/article/10.1186/2041-1480-4-6], interactive workshops[http://tinyurl.com/m3pe58p] and interest groups are examples of how such engagement can happen.
+
 
 #References#
 
