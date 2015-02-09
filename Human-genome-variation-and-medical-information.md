@@ -102,7 +102,7 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
 ## Existing databases & tools
 ### Databases
 * NCBI ClinVar -- 
-   the relationships among human variations and phenotypes (human health status).
+   the relationships among human (genetic) variations and phenotypes (human health status), with supporting evidence.
   * [TOP] http://www.ncbi.nlm.nih.gov/clinvar/
   * [HELP] http://www.ncbi.nlm.nih.gov/clinvar/docs/help/
 * [OMIM](http://omim.org/) (just gene-disease)
@@ -215,6 +215,9 @@ dbNSFP (84,586,164), dbSNP (13,392,111), ClinVar (169,475), MutDB (420,246), GWA
  * Development of DBTSS RDF schema
 * Kawamoto-san (DBCLS / Kinki Univ), Onami-san (NBDC)
  * Generating documents for genetic counselor by using cross-search on life science database.
+* Murakami (TUT)
+ * Extension of H-InvDB (RDFization of human gene database)
+ * Study of ClinVar (DB of relationships among genotype/phenotype)
 
 # Members
 * Soichi Ogishima
