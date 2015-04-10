@@ -54,3 +54,6 @@ Next discussion will be held at Wed. night (before dinner).
 * maskot
 * robert H.
 * ...
+
+<dr>
+Summary for this Project in BH2014
