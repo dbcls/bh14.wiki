@@ -1,16 +1,16 @@
 **Tentative title:** _Ten simple rules for publishing Linked Data for the Life Sciences_
 
-**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, Sarala Wimalaratne, Michel Dumontier, ..., ..., Tim Lee-Berners (not to be confused with Sir Tim Berners-Lee)
+**Authors:** Erick Antezana, Robert Hoehndorf, Leyla Jael García Castro, Jerven Bolleman, James Malone, Simon Jupp, Sarala Wimalaratne, Michel Dumontier, BioHackthon 2014 participants
  
 #Before adding your rule:#
 
-**Everybody** is invited to edit this page and add comments on this page. We expect to finish soon (after new year) the edition of this document.
+**Everybody** is invited to edit this page and add comments on this page. We expect to finish soon (before the summer holidays 2015) the edition of this document. The BH2013 and BH2014 manuscript is now available for everybody's consideration. Some bits of this page will be reported there (if not all).
 
 * Use this wiki to collect ideas(rules) for a 10-simple-rules paper on publishing RDF (do not forget to add your name/contact details!)
 * We aim at publishing these rules in PLoS CB
 * Try to follow the 10 rules paper series style: http://www.ploscollections.org/downloads/TenSimpleRulesCollection_Small.pdf
 * There may be some overlap with the "Ten Simple Rules for Providing a Scientific Web Resource" paper.
-* if you do not agree with a rule, please elaborate why you disagree.
+* If you do not agree with a rule, please elaborate why you disagree.
 * In case you find your rule already in the proposal, please merge it with your proposal
 
 #Introduction#
@@ -231,7 +231,7 @@ A couple of points by Marco Brandizi, EBI-EMBL (brandizi _a_t ebi_ ac uk)
 
 **Aim at offering production-level Linked Data**
   
-Although things are changing, the semantic web is still perceived as related to academia and not mature enough for ‘real’, widely used applications, wether this is for providing public services or in the commercial domain. While unfortunately this is still partially true [http://link.springer.com/chapter/10.1007/978-3-642-41338-4_18], it is definitely possible to offer quality services about linked data.
+Although things are changing, the semantic web is still perceived as related to academia and not mature enough for ‘real’, widely used applications, whether this is for providing public services or in the commercial domain. While unfortunately this is still partially true [http://link.springer.com/chapter/10.1007/978-3-642-41338-4_18], it is definitely possible to offer quality services about linked data.
 
 In addition to keep testing quality and consistency of data themselves (see point 7), ensure you have efficient-enough SPARQL endpoints with an high percentage of uptime. As it is common for web applications, both performance and availability can be improved by redundant architectures, such as cluster or cloud systems. Service availability can be monitored with well-established web monitoring tools, such as Nagios [http://www.nagios.org/], or Zabbix [http://www.zabbix.com/]. Such tools can be specifically configured to check the results returned by SPARQL ASK queries, so that it is possible to monitor data integrity as well, which is particularly important after data updates. 
 
