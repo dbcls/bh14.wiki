@@ -12,20 +12,24 @@
 * There may be some overlap with the "Ten Simple Rules for Providing a Scientific Web Resource" paper.
 * If you do not agree with a rule, please elaborate why you disagree.
 * In case you find your rule already in the proposal, please merge it with your proposal
-
 * Rules should be *simple* and focused on Life Science data; avoid technicalities
+* The current strategy (April 2015) to get the rules: identify 10 keywords (see list below) around which the rules will be spelled out.
+
+#Keywords#
+- 1. interoperability
+- 2. accessibility
+- 3. shareability
+- 4. sustainability
+- 5. reproducibility
+- 6.
+- 7.
+- 8.
+- 9.
+- 10.
 
 #Introduction#
 
 Linked Data has become one of the many standard ways of sharing biological data [ref]. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] [EBI RDF]( http://www.ebi.ac.uk/rdf/platform) have made their data available in a linked data form (typically in RDF) since more than 5 years ago [_Note NCBI is also looking into RDF_]. Despite the life science community has a large interest in having data available in the form Linked Data requires, the heterogeneity of ways in which the data providers publish their data conflicts in many ways with the actual linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by the linked data providers for the computational life scientists and in general the linked data consumers. This set of rules are the result of several years of practical experience in providing and modelling linked data resources for the life science as well as making use of them.
-
-#Keywords#
-- interoperability
-- accessibility
-- shareability
-- sustainability
-- reproducibility
-
 
 #Possible Rules#
 [_note: the rules order and numbering should be fixed_]
