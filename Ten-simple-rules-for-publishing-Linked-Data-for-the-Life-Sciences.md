@@ -17,6 +17,14 @@
 
 Linked Data has become one of the many standard ways of sharing biological data [ref]. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] [EBI RDF]( http://www.ebi.ac.uk/rdf/platform) have made their data available in a linked data form (typically in RDF) since more than 5 years ago [_Note NCBI is also looking into RDF_]. Despite the life science community has a large interest in having data available in the form Linked Data requires, the heterogeneity of ways in which the data providers publish their data conflicts in many ways with the actual linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by the linked data providers for the computational life scientists and in general the linked data consumers. This set of rules are the result of several years of practical experience in providing and modelling linked data resources for the life science as well as making use of them.
 
+#Keywords#
+- interoperability
+- accessibility
+- shareability
+- sustainability
+- documentation
+
+
 #Possible Rules#
 [_note: the rules order and numbering should be fixed_]
 
@@ -53,7 +61,7 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 
 * **13 Always use existing URI identifiers for (non-internal) linked data**
 
-* **14 Re-use existing onthologies and provide an RDF schema for download**
+* **14 Re-use existing ontologies and provide an RDF schema for download**
 
 * **15 Use translators such as SADI and parsers to convert live and existing data to RDF**
 
@@ -65,10 +73,7 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 
 * **19 Provide persistent and derefenceable URIs**
 
-* **20 Have a strategy for long-term sustainability**
-
 * **21 Provide a way to cite your resource through a digital object identifier (DOI)**
-
 
 * **22 Use shared reference ontologies where possible**
 
@@ -76,7 +81,7 @@ SPARQL endpoints for public biomedical data as a free software managed service. 
 
 * **24 Maintain stable identifiers for the same entities over time**
 
-* **25 Minimise blank nodes**
+* **25 Minimise blank nodes** <- too technical
 
 * **26 Documentation and examples are critical**
 
