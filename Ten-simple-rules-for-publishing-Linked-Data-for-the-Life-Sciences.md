@@ -13,6 +13,8 @@
 * If you do not agree with a rule, please elaborate why you disagree.
 * In case you find your rule already in the proposal, please merge it with your proposal
 
+* Rules should be *simple* and focused on Life Science data; avoid technicalities
+
 #Introduction#
 
 Linked Data has become one of the many standard ways of sharing biological data [ref]. Major data resource providers, such as UniProt [ref], PDBj [ref], KEGG [ref], PubChemRDF [ref], CheMBL [ref] [EBI RDF]( http://www.ebi.ac.uk/rdf/platform) have made their data available in a linked data form (typically in RDF) since more than 5 years ago [_Note NCBI is also looking into RDF_]. Despite the life science community has a large interest in having data available in the form Linked Data requires, the heterogeneity of ways in which the data providers publish their data conflicts in many ways with the actual linked data aims [refs]. Here, we propose a list of 10 rules aiming to alleviate the extra burden created by the linked data providers for the computational life scientists and in general the linked data consumers. This set of rules are the result of several years of practical experience in providing and modelling linked data resources for the life science as well as making use of them.
@@ -22,7 +24,7 @@ Linked Data has become one of the many standard ways of sharing biological data 
 - accessibility
 - shareability
 - sustainability
-- documentation
+- reproducibility
 
 
 #Possible Rules#
@@ -169,9 +171,13 @@ Also, if you are going to create your own identifiers, how about using identifie
 
 I think these two rules are somewhat contrived and look more like software development rules. Not saying they should not be rules, but we should rethink it in terms of the data provider, rather than the data-consumer (pjotrp).
 
+--> indeed, rules shouldn't be that technical but strategic
+
 * More on Rule #6 
 
 In research reproducibility is key. I think this could be part of rule 6, i.e.; Always ensure that old versioned graphs remain available to ensure reproducibility (jdeligt).
+
+--> true!
 
 ***
 Great initiative! Personally, I think there's some merit in keeping the rules from being purely about software/datasource-development. This will enlarge the target-group (i.e. a little bit less CS, a little bit more life science).
