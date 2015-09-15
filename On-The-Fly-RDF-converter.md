@@ -43,8 +43,8 @@ select ?s ?quality where {
 ?location faldo:begin [ faldo:position ?begin ] .
 ?location faldo:end [ faldo:position ?end ] .
 ?s vcf:quality ?quality .
-FILTER(?begin >= 2749180) .
-FILTER(?end <= 2755180) .
+FILTER(?begin >= 2749180)
+FILTER(?end <= 2755180)
 }
 ~~~
 
